@@ -42,6 +42,9 @@ credit:
   - official: antonio-reynoso
     role: secured-funding
     note: Allocated $1 million in capital funding as Brooklyn Borough President
+  - official: maria-torres-springer
+    role: issued
+    note: Led HPD when it selected the project's development team through a competitive RFP in 2018
   - official: ahmed-tigani
     role: issued
     note: Acting HPD commissioner when HPD and HDC provided $88.1 million in housing subsidies
@@ -61,9 +64,13 @@ credit:
     role: implemented
     note: Mayor whose administration brought the city financing to closing and construction
 sources:
+  - title: City Announces Plans for Nearly 900 Affordable Homes and Technology Upgrades in Brownsville, Brooklyn
+    publisher: NYC Department of Housing Preservation and Development
+    url: https://www.nyc.gov/site/hpd/news/056-18/city-plans-nearly-900-affordable-homes-technology-upgrades-brownsville-
+    date: 2018-07-26
   - title: Committee on Land Use transcript, March 19, 2024
     publisher: New York City Council
-    url: https://legistar.council.nyc.gov/View.ashx?GUID=F07F3B85-73B9-475C-BF1B-C2AC65E3E1E9&ID=12815160&M=F
+    url: https://legistar.council.nyc.gov/View.ashx?GUID=0132A4C1-E8E9-4D3D-9447-B6901F29B88B&ID=12815162&M=F
     date: 2024-03-19
   - title: Approval of an Authorizing Resolution, 2025 Series CDEF
     publisher: New York City Housing Development Corporation
@@ -73,9 +80,19 @@ sources:
     publisher: NYC Office of the Mayor
     url: https://www.nyc.gov/mayors-office/news/2025/07/most-pro-housing-administration-city-history-mayor-adams-gilbane-development-blue-sea
     date: 2025-07-10
+  - title: MCB4 Affordable Housing Plan Update July 2025
+    publisher: Manhattan Community Board 4
+    url: https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2025/08/74-HHHS-MCB4-Affordable-Housing-Plan-2025.pdf
+  - title: Brooklyn Community Board 16 public meeting minutes, September 23, 2025
+    publisher: Brooklyn Community Board 16
+    url: https://www.nyc.gov/assets/brooklyncb16/downloads/pdf/minutes/2025/CB16BK%209.23.25%20PUBLIC%20HEARING%20MINUTES.pdf
+    date: 2025-09-23
   - title: NYCHDC 2025 Annual Report
     publisher: New York City Housing Development Corporation
     url: https://2025annual.nychdc.com/
+  - title: NYC Housing Connect
+    publisher: NYC Department of Housing Preservation and Development
+    url: https://www.nyc.gov/site/hpd/services-and-information/nyc-housing-connect.page
   - title: Brownsville Plan Updates
     publisher: NYC Department of Housing Preservation and Development
     url: https://www.nyc.gov/assets/hpd/downloads/pdfs/services/brownsville-plan-april-2026-presentation.pdf
@@ -88,16 +105,16 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
+    date: 2026-11-26
   verdict: corrected
-  notes: Confirmed the project, financing, affordability and construction status. Corrected the unit breakdown, action date, current status and credits for the officials who changed, approved or funded the project.
+  notes: Confirmed the project, unit breakdown, affordability, funding, land-use approvals, and construction status. Corrected the application instructions, restored a missing HPD credit, and replaced a dead Council transcript link.
 source_key: nyc-mayor-2025-09-most-pro-housing-administration-in-city-history-mayor-adams-gi
 ---
 
 A new building is going up on a vacant city-owned lot at 366 Rockaway Avenue in Brownsville, Brooklyn. It will contain 283 homes: 282 income-restricted rental apartments and one superintendent’s unit. The rentals range from studios to three-bedrooms for households earning 30% to 70% of area median income. In 2025, that was $43,740 to $102,060 for a family of three. Forty-three apartments are set aside for formerly homeless households. The building will also have a 28,000-square-foot community arts center.
 
-To rent an income-restricted apartment, you will need to apply when the city opens its housing lottery, generally through NYC Housing Connect. The building is expected to be finished in December 2027.
+Most apartments will be offered through a city housing lottery, generally through NYC Housing Connect. The 43 apartments set aside for formerly homeless households will be filled through Department of Homeless Services referrals. The building is expected to be finished in December 2027.
 
-The project grew out of the city’s Brownsville Plan, and HPD selected the developers through a competitive process. Council Member Darlene Mealy pushed HPD to remove a planned 80%-of-AMI tier, keeping every income-restricted apartment at or below 70% of AMI. Former Council Member Alicka Ampry-Samuel provided $2 million in Council capital money, and Brooklyn Borough President Antonio Reynoso provided $1 million.
+The project grew out of the city’s Brownsville Plan. In 2018, HPD, led by Commissioner Maria Torres-Springer, selected the developers through a competitive process. Council Member Darlene Mealy pushed HPD to remove a planned 80%-of-AMI tier, keeping every income-restricted apartment at or below 70% of AMI. Former Council Member Alicka Ampry-Samuel provided $2 million in Council capital money, and Brooklyn Borough President Antonio Reynoso provided $1 million.
 
 Financing closed in July 2025. HPD, then led by Acting Commissioner Ahmed Tigani, and the Housing Development Corporation, led by Eric Enderlin, provided $88.1 million in housing subsidies. The Department of Cultural Affairs under Laurie Cumbo provided $8.2 million for the arts center; Empire State Development under Hope Knight and NYSERDA under Doreen Harris also funded the project. Mayor Eric Adams’s administration brought the city financing to closing, and construction began that month.

@@ -18,8 +18,8 @@ impact:
     label: city money for staff, beds and equipment at Sulzbacher's Downtown center
 status:
   state: phasing-in
-  as_of: 2026-08-14
-  note: The newest public report we found said the city and Sulzbacher were still finalizing the agreement on Aug. 14, 2026. Sulzbacher said the dorm would start taking women about 60 days after the agreement was signed; we found no later public confirmation that the beds had opened.
+  as_of: 2026-11-26
+  note: The latest public report on the project we found said the city and Sulzbacher were still finalizing the agreement on Aug. 14, 2026. Sulzbacher said the dorm would start taking women about 60 days after the agreement was signed; searches through Nov. 26 found no reliable confirmation that the beds had opened or that the funding was cancelled.
   source: https://jaxtoday.org/2026/08/14/400k-expand-beds-for-unhoused-women/
 credit:
   - official: donna-deegan
@@ -75,9 +75,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
-  verdict: pass
-  notes: Confirmed the ordinance, funding breakdown, contract term, 32-bed plan, credits, parties, and 17–0 vote. A search through Nov. 25 found no reliable confirmation that the dorm opened or that the funding was cancelled, so the cautious phasing-in status remains appropriate.
+    date: 2026-11-26
+  verdict: corrected
+  notes: Confirmed the ordinance, funding, 32-bed plan, credits, parties, and 17–0 vote. Updated the stale status check through Nov. 26; no reliable opening or cancellation report was found.
 source_key: jacksonville-2026-0542-e
 ---
 

@@ -18,12 +18,16 @@ impact:
     label: city money committed to start the program
 status:
   state: in-effect
-  as_of: 2026-02-18
-  note: A February 2026 public-service guide listed NYC Baby Boxes as available to families delivering at all four hospitals. We found no later source showing that the program was ended or cut.
+  as_of: 2026-11-26
+  note: The Fiscal 2027 budget kept $2.8 million for Baby Boxes. The November 2026 financial-plan update did not identify a program-specific cancellation or cut, and we found no later source showing that distributions had ended.
+  source: https://www.nyc.gov/assets/omb/downloads/pdf/nov26/nov26-fprecon.pdf
 credit:
   - official: eric-adams
     role: proposed
     note: Announced the program in his 2025 State of the City address and put $2.6 million of city money behind it
+  - official: george-sarkissian
+    role: led
+    note: Led the NYC Innovation Team that interviewed families, researched their financial pressures and helped develop the program
   - official: mitchell-katz
     role: implemented
     note: President and CEO of NYC Health + Hospitals, whose four hospitals hand out the boxes
@@ -44,6 +48,14 @@ sources:
     publisher: Alexandra Lange (Bloomberg Opinion)
     url: https://www.alexandralange.net/articles/804/finnish-style-baby-boxes-get-a-new-york-twist
     date: 2025-11-12
+  - title: February 2026 Departmental Estimates, Fiscal Year 2027
+    publisher: New York City Mayor's Office of Management and Budget
+    url: https://www.nyc.gov/assets/omb/downloads/pdf/feb26/de2-26.pdf
+    date: 2026-02-11
+  - title: November 2026 Financial Plan Reconciliation
+    publisher: New York City Mayor's Office of Management and Budget
+    url: https://www.nyc.gov/assets/omb/downloads/pdf/nov26/nov26-fprecon.pdf
+    date: 2026-11-12
 verification:
   writer:
     model: claude-opus-5-5
@@ -52,9 +64,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
+    date: 2026-11-26
   verdict: corrected
-  notes: Confirmed the hospitals, eligibility, contents, funding, credits, and impact figures. Removed the unsupported October 14 effective date and updated the status with the newest confirmation found.
+  notes: Confirmed the hospitals, eligibility, contents, funding, launch, and current status. Added the official who led the program’s research and development, and updated the status through November 2026.
 source_key: nyc-mayor-2025-03-mayor-adams-new-baby-boxes-initiative-send-families-home-hospital-vital
 ---
 
@@ -62,4 +74,4 @@ If you give birth at one of four New York City public hospitals, you go home wit
 
 You don't need to apply or pay. Every family that delivers at these hospitals gets a box, and more than 7,000 babies are born there each year. The goal is to take some of the cost and worry out of a family's first weeks at home.
 
-Mayor Eric Adams announced the program in his 2025 State of the City address. In March 2025 the city put $2.6 million of its own money behind it. NYC Health + Hospitals, led by Dr. Mitchell Katz, formally launched the program in October 2025. The work was done with United Way of New York City and the nonprofit Welcome Baby USA, which supplies the boxes. Mayor Zohran Mamdani has since proposed giving a basket of baby supplies to every newborn in the city.
+Mayor Eric Adams announced the program in his 2025 State of the City address. In March 2025 the city put $2.6 million of its own money behind it. The Mayor's Innovation Team, led by George Sarkissian, interviewed pregnant and postpartum mothers, researched the financial pressures families face and studied other programs to help design it. NYC Health + Hospitals, led by Dr. Mitchell Katz, launched the program in October 2025 with United Way of New York City and the nonprofit Welcome Baby USA, which supplies the boxes. Mayor Zohran Mamdani has since proposed giving a basket of baby supplies to every newborn in the city.

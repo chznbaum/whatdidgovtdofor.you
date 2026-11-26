@@ -69,9 +69,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
-  verdict: corrected
-  notes: Confirmed the project’s scope, funding, impact figures, and 2029 schedule. Updated the status evidence and corrected the credits to match the city’s account of who proposed and will implement the work.
+    date: 2026-11-26
+  verdict: pass
+  notes: Confirmed the project’s $390 million funding, scope, impact figures, credit roles, and 2029 construction schedule. Current reporting through Nov. 25, 2026 still describes the project as active and years from construction.
 source_key: nyc-mayor-2025-02-mayor-adams-invests-390-million-revamp-infrastructure-reduce-flooding-replace-lead
 ---
 
