@@ -5,7 +5,7 @@ level: local
 jurisdiction: columbus-ga
 action:
   type: grant
-  name: Memorandum of understanding with Columbus Housing Initiative, d/b/a NeighborWorks Columbus, for workforce housing at Newman's Crossing
+  name: Resolution authorizing the execution of a memorandum of understanding with Columbus Housing Initiative, d/b/a NeighborWorks Columbus, for the development of workforce housing at Newman's Crossing utilizing State of Georgia Department of Community Affairs Equity Fund Rural Workforce Housing Initiative funding
   identifier: Resolution 128-26
   date: 2026-05-26
 topics:
@@ -19,7 +19,7 @@ impact:
     label: share of the homes reserved for households at or below 80% of area median income
 status:
   state: phasing-in
-  as_of: 2026-09-10
+  as_of: 2026-11-26
   note: NeighborWorks Columbus took bids for the subdivision's infrastructure in March 2026. In September 2026, NeighborWorks Capital announced a $1.472 million construction loan for streets, water, sewer and drainage, and said all 62 homes were expected to be built and sold within three years. This is the latest progress report found.
   source: https://neighborworkscapital.org/neighborworks-columbus-newmans-crossing-construction-loan/
 credit:
@@ -63,9 +63,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
-  verdict: pass
-  notes: Confirmed the 62-home plan, 51% income set-aside, $2.5 million state award, infrastructure financing, 10–0 approval, attribution, and September 2026 status; no later cancellation or conflicting update was found.
+    date: 2026-11-26
+  verdict: corrected
+  notes: Confirmed the 62 homes, 51% income set-aside, $2.5 million award, infrastructure loan, unanimous vote, attribution, and ongoing status. Updated the status check date and restored the official resolution name.
 source_key: columbus-ga-council-cg-meeting-minutes-05-26-2026-resolution-128-26
 ---
 

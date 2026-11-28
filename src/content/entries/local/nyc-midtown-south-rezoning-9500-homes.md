@@ -184,9 +184,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
-  verdict: corrected
-  notes: Confirmed the rezoning, housing estimates, adoption documents, credits, and affordability rules. Corrected the official vote and credit roles, qualified the affordability claim, and updated the last confirmed status for a lawsuit seeking to annul the plan.
+    date: 2026-11-26
+  verdict: pass
+  notes: Confirmed the rezoning, housing projections, affordability rules, adoption date, sponsors, 44–0 roll call, and credited roles. The December 16, 2025 lawsuit report remains the latest confirmable status evidence.
 source_key: nyc-mayor-2025-08-most-pro-housing-administration-in-city-history-mayor-adams-cel0
 ---
 

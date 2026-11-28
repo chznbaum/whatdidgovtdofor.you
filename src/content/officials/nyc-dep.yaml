@@ -1,0 +1,7 @@
+name: NYC Department of Environmental Protection
+kind: body
+office: Department of Environmental Protection
+level: local
+jurisdiction: nyc
+current: true
+url: https://www.nyc.gov/site/dep/index.page

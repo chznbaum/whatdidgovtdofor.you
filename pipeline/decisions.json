@@ -35874,10 +35874,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2024-04-mayor-adams-celebrates-largest-all-affordable-housing-project-40-years-city-s-first": {
-  "decision": "promising",
-  "reason": "triage: Willets Point all-affordable housing approved; check public cost/subsidy",
+  "decision": "drafted",
+  "reason": "On April 11, 2024 the City Council voted 47-1 to approve Willets Point Phase 2, which puts 1,400 more 100% affordable homes on public land, along with a school and open space. The entry counts what it costs: the stadium pays no property tax.",
+  "file": "src/content/entries/local/nyc-willets-point-phase-2-1400-affordable-homes.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2024-07006": {
   "decision": "skip",
@@ -36347,10 +36348,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2024-04-mayor-adams-speaker-adams-protect-500-million-key-education-programs-previously-funded": {
-  "decision": "promising",
-  "reason": "triage: Funds kept for school and early childhood programs",
+  "decision": "drafted",
+  "reason": "The $514 million to replace expiring COVID aid for 15 school programs was proposed in April 2024 and became law in the FY2025 budget, adopted 46–3 on June 30, 2024. It paid for school social workers, community schools, 3-K and special education pre-K, which existing entries cover only in part (the June 2024 Summer Rising add-on and the 2025 3-K baselining).",
+  "file": "src/content/entries/local/nyc-fy2025-budget-stimulus-cliff-school-programs.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2024-07838": {
   "decision": "skip",
@@ -36419,10 +36421,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2024-04-mayor-adams-nyc-health-hospitals-open-16-mental-health-clinics-new-york-city-public-schools": {
-  "decision": "promising",
-  "reason": "triage: New school mental health clinics",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry nyc-mayor-2025-03-mayor-adams-nyc-health-hospital-president-ceo-dr-katz-public-schools-chancellor (\"Students at 16 Bronx and Brooklyn schools can get therapy at school\"). That entry covers the same 16 clinics run by NYC Health + Hospitals, which this April 2024 release announced and the March 2025 release said were all open.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2024-04-mayor-adams-new-details-skyline-shaping-office-tower-bolsters-ongoing-resurgence-of": {
   "decision": "skip",
@@ -37809,10 +37811,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2024-02-mayor-adams-launches-program-create-1-500-permanent-affordable-homes-new-yorkers-shelter": {
-  "decision": "promising",
-  "reason": "triage: Funded program moving shelter families to permanent homes; writer verifies",
+  "decision": "drafted",
+  "reason": "This is a city program that is running, not just announced. The Department of Social Services (DSS) launched it with an emergency declaration and signed contracts with nonprofits, and by October 2025 it had 835 permanent apartments open for New Yorkers in shelter who hold CityFHEPS vouchers.",
+  "file": "src/content/entries/local/nyc-shelter-voucher-holders-nonprofit-building-homes.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2024-02-mayor-adams-recommends-deputy-mayor-meera-joshi-department-city-planning-director-dan-garodnick": {
   "decision": "skip",
@@ -38136,10 +38139,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2024-02-mayor-adams-takes-steps-help-support-working-families-expands-paid-parental-family-leave-for": {
-  "decision": "promising",
-  "reason": "triage: paid parental leave for city employees, ordered",
+  "decision": "drafted",
+  "reason": "A mayoral personnel order doubled fully paid parental leave, from 6 to 12 weeks, for more than 10,000 non-union NYC employees and enrolled them in state paid family leave: a direct, lasting benefit to working people.",
+  "file": "src/content/entries/local/nyc-non-union-city-workers-12-weeks-paid-parental-leave.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2024-01693": {
   "decision": "drafted",
@@ -38717,16 +38721,17 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2024-01-mayor-adams-chancellor-banks-30-million-federal-funding-create-nyc-s-first-ever": {
-  "decision": "promising",
-  "reason": "triage: Funded magnet high schools; federal grant, moderate group",
+  "decision": "drafted",
+  "reason": "Two federal grants worth nearly $30 million paid for courses, teacher training, and after-school and summer programs at six high-need Bronx and Manhattan schools; Trump's Education Department cut them off in 2025 and the court fight is still going.",
+  "file": "src/content/entries/local/nyc-six-bronx-manhattan-magnet-schools-federal-grants.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2024-01-mayor-adams-restores-funding-community-schools-makes-new-investments-summer-rising-for": {
-  "decision": "promising",
-  "reason": "triage: Restores community schools, Summer Rising funding",
+  "decision": "skip",
+  "reason": "This January 2024 announcement only reversed the mayor's own November 2023 cut of about $10 million to community schools and moved Summer Rising's roughly $80 million Education Department share from federal pandemic aid onto city money in the preliminary budget; the cut to the program's other agency stayed in place, middle school hours could still be cut, and the outcome is already covered by existing entries on the FY2025 budget replacing expiring pandemic aid (nyc-mayor-2024-04, $514 million) and Summer Rising's restored hours (nyc-mayor-2024-06).",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2024-00519": {
   "decision": "skip",
@@ -39405,10 +39410,11 @@
   "date": "2026-11-14"
  },
  "nyc-mayor-2023-12-mayor-adams-nearly-30-million-federal-funding-queens-boulevard-safety-improvements": {
-  "decision": "promising",
-  "reason": "triage: funding announced for Queens Blvd safety; funded",
+  "decision": "drafted",
+  "reason": "A $29.75 million federal Safe Streets and Roads for All award is paying to rebuild Queens Boulevard in Woodside with a raised pedestrian walkway, a separate bike path and safer crossings. No existing entry covers it.",
+  "file": "src/content/entries/federal/queens-boulevard-woodside-safe-streets-grant.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2023-27178": {
   "decision": "skip",
@@ -39890,10 +39896,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-11-mayor-adams-launches-new-effort-make-thousands-nyc-intersections-safer-of-broad-new": {
-  "decision": "promising",
-  "reason": "triage: Street safety redesigns at intersections; check funded/enacted",
+  "decision": "skip",
+  "reason": "This is a Nov. 2023 announcement of yearly targets (upgrade 2,000 intersections a year, daylight 1,000) plus pilots and an executive order still to come, not an enacted action; how much was actually delivered is unclear and disputed (DOT reported about 300 to 460 daylighted locations in 2024, and Streetsblog found the counts inflated); and the daylighting requirement already has an entry, nyc-int-2022-0854.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2023-26399": {
   "decision": "skip",
@@ -40483,10 +40489,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-11-mayor-adams-dohmh-commissioner-dr-vasan-launch-teenspace-tele-mental-health-service-nyc": {
-  "decision": "promising",
-  "reason": "triage: launched free teen tele-mental health service",
+  "decision": "skip",
+  "reason": "This is the November 2023 launch of TeenSpace, which the site already covers in the entry \"NYC teens 13 to 17 can get free therapy by text, phone or video\" (nyc-mayor-2024-05-mayor-adams-celebrates-early-success-nyc-teenspace-free-tele-mental-health-service-nyc), so a new entry would be a duplicate.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-11-mayor-adams-union-film-tv-industry-partners-break-ground-new-production-campus-queens": {
   "decision": "skip",
@@ -40820,10 +40826,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-10-marking-11-years-since-superstorm-sandy-mayor-adams-celebrates-completion-110-million-new": {
-  "decision": "promising",
-  "reason": "triage: Completed $110M flood-prevention Bluebelt on Staten Island",
+  "decision": "drafted",
+  "reason": "The city finished a $110 million flood-control project of wetlands and storm sewers serving Staten Island neighborhoods that flood. It is built infrastructure, not an announcement, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-staten-island-new-creek-bluebelt-wetlands-curb-flooding.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-10-mayor-adams-marks-major-milestone-city-yes-proposal-next-step-bolstering-nyc-s-economy": {
   "decision": "skip",
@@ -41253,10 +41260,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-11-mayor-adams-governor-hochul-initial-95-million-emergency-rental-assistance-nycha": {
-  "decision": "promising",
-  "reason": "triage: funded rental aid for NYCHA residents",
+  "decision": "drafted",
+  "reason": "New York's FY2024 budget paid $94.8 million in pandemic back rent for 14,863 NYCHA households, a delivered benefit that protects them from eviction; no existing entry covers it.",
+  "file": "src/content/entries/state/ny-nycha-tenants-95-million-pandemic-back-rent-paid.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-int-2022-0102": {
   "decision": "skip",
@@ -41824,10 +41832,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-10-mayor-adams-ddc-nyc-parks-break-ground-141-million-shirley-chisholm-recreation-center-east": {
-  "decision": "promising",
-  "reason": "triage: Funded $141M rec center under construction; local service",
+  "decision": "drafted",
+  "reason": "A $141 million city-built public rec center with a pool and gym, free for anyone 24 and under, is a direct, tangible service for working families, and it opened in February 2026.",
+  "file": "src/content/entries/local/nyc-east-flatbush-shirley-chisholm-rec-center.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-10-mayor-adams-releases-first-of-its-kind-plan-responsible-artificial-intelligence-use-nyc": {
   "decision": "skip",
@@ -41964,10 +41973,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-10-mayor-adams-launches-historic-greenway-expansion-more-40-miles-new-greenways-five": {
-  "decision": "promising",
-  "reason": "triage: funded 40 miles of greenways; check funding/status",
+  "decision": "skip",
+  "reason": "The Oct. 2023 release starts a planning and community-engagement process for five greenway corridors, paid for by a $7.25 million federal RAISE grant for planning, and says long-term construction still needs future capital money, so it's an announcement of intent with nothing built or funded for riders yet.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2023-21291": {
   "decision": "skip",
@@ -41988,10 +41997,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-10-mayor-adams-dsny-commissioner-tisch-open-new-front-war-rats-strategy-containerize": {
-  "decision": "promising",
-  "reason": "triage: trash containerization rule requiring buildings; plausible enacted rule, check",
+  "decision": "skip",
+  "reason": "The press release announces a plan and rule timeline. Its concrete effect is a rule making owners of small buildings buy official bins of up to $50, so working people may not come out ahead. The part that clearly helps them, the city paying for that bin, is already covered by nyc-int-2024-1126.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-10-mayor-adams-second-annual-trick-or-streets-expansion-car-free-streets-across-five": {
   "decision": "skip",
@@ -42085,10 +42094,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-10-mayor-adams-hpd-commissioner-carri-n-take-action-connect-new-yorkers-affordable-housing-more": {
-  "decision": "promising",
-  "reason": "triage: ends credit checks for voucher holders; concrete housing access",
+  "decision": "drafted",
+  "reason": "HPD and HDC changed the Housing Connect rules so that applicants with Section 8, CityFHEPS or other rental subsidies no longer face credit checks. The change is concrete and took effect right away. The existing nyc-int-2019-1603 entry covers a different, narrower 2020 law on how credit scores and debt can be used.",
+  "file": "src/content/entries/local/nyc-voucher-holders-no-credit-check-affordable-housing.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-10-mayor-adams-on-strong-growth-2023-math-english-language-arts-test-scores-closing": {
   "decision": "skip",
@@ -42139,10 +42149,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-10-mayor-adams-makes-abortion-care-available-via-telehealth-new-yorkers-nyc-health": {
-  "decision": "promising",
-  "reason": "triage: new public health service launched",
+  "decision": "drafted",
+  "reason": "NYC Health + Hospitals launched a working telehealth abortion service that mails abortion pills to people in the city, which is a direct health service. No existing entry covers it, and an active federal lawsuit to bring back in-person dispensing threatens it.",
+  "file": "src/content/entries/local/nyc-abortion-pills-by-mail-telehealth-public-hospitals.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-10-mayor-adams-record-breaking-6-billion-spending-nyc-s-m-wbe-firms-first-fiscal": {
   "decision": "skip",
@@ -42417,10 +42428,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-09-mayor-adams-gives-new-yorkers-ability-use-city-funded-rental-assistance-vouchers-across-new-york": {
-  "decision": "promising",
-  "reason": "triage: voucher holders can use city rental aid statewide",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry nyc-rule-use-of-cityfheps-vouchers-outside-of-new-york-city (\"Your CityFHEPS voucher can be used anywhere in New York State\"), which already covers this action: the September 2023 CityFHEPS rule that lets city-funded rent vouchers be used anywhere in New York State.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-09-what-they-saying-new-yorkers-back-mayor-adams-historic-effort-build-a-little-more-housing": {
   "decision": "skip",
@@ -42845,10 +42856,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-09-mayor-adams-olr-commissioner-campion-contract-cwa-provide-fair-wage-increases": {
-  "decision": "promising",
-  "reason": "triage: Contract with wage raises for 8,000 workers",
+  "decision": "drafted",
+  "reason": "A ratified city union contract that gave about 8,200 NYC city workers retroactive raises compounding to about 16%, a $3,000 bonus and bigger welfare-fund payments, paid for from money the city had already set aside for labor costs.",
+  "file": "src/content/entries/local/nyc-cwa-1180-city-supervisors-raises-2021-2027.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-09-mayor-adams-sanitation-commissioner-tisch-next-phase-war-rats-all-businesses-must": {
   "decision": "skip",
@@ -44314,10 +44326,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-08-mayor-adams-expands-big-apple-connect-17-new-sites-free-broadband-now-available-150-000": {
-  "decision": "promising",
-  "reason": "triage: Free broadband for 150,000 NYCHA households; funded city program",
+  "decision": "skip",
+  "reason": "This is another expansion of Big Apple Connect, which already has an entry (nyc-mayor-2023-03-…big-apple-connect…, \"Free home internet and cable TV for NYCHA residents\"); the 17 new sites and the 150,000-household total belong in that entry, not in a separate one.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-08-mayor-adams-successful-enforcement-action-against-four-landlords-protect-children-from": {
   "decision": "skip",
@@ -46097,10 +46109,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-06-mayor-adams-fund-crisis-management-system-record-level-86-million-next-fiscal-year": {
-  "decision": "promising",
-  "reason": "triage: funded violence prevention service in budget",
+  "decision": "drafted",
+  "reason": "The adopted FY2024 budget put a record $86 million into NYC's Crisis Management System, which runs community violence-intervention programs in 31 high-shooting neighborhoods. That is a direct public-safety service, and no existing entry covers this funding year.",
+  "file": "src/content/entries/local/nyc-record-86-million-violence-interrupters-2023-24.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-06-mayor-adams-placement-new-humanitarian-emergency-response-relief-center-june-27": {
   "decision": "skip",
@@ -46249,10 +46262,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-06-mayor-adams-signs-legislation-increasing-health-care-pricing-transparency": {
-  "decision": "promising",
-  "reason": "triage: signed law on health price transparency",
+  "decision": "drafted",
+  "reason": "Local Law 78 of 2023 led to a free, working city tool. It lets New Yorkers compare hospital prices for common services and estimate their own costs, insured or not, and the tool is still running in 2026.",
+  "file": "src/content/entries/local/nyc-compare-hospital-prices-before-care.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-06-mayor-adams-vetoes-four-city-council-bills-exceed-council-s-legal-authority-would-make-it": {
   "decision": "skip",
@@ -46357,10 +46371,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-06-mayor-adams-ends-90-day-rule-all-populations-expands-eligibility-city-funded-rental": {
-  "decision": "promising",
-  "reason": "triage: Ordered: shelter residents get rental assistance eligibility",
+  "decision": "skip",
+  "reason": "This repeats an existing entry: nyc-rule-emergency-rule-amending-the-cityfheps-rules (\"No more 90-day shelter wait to get an NYC rent voucher\") covers the same June 16, 2023 CityFHEPS emergency rule that this press release announces.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-06-mayor-adams-partnership-lisa-project-nyc-create-50-murals-celebrating-50-years-of": {
   "decision": "skip",
@@ -46478,10 +46492,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-06-mayor-adams-signs-executive-order-protecting-access-gender-affirming-health-care-new-york-city": {
-  "decision": "promising",
-  "reason": "triage: Signed order protecting health care access",
+  "decision": "drafted",
+  "reason": "Executive Order 32 of 2023 is an enacted rights protection: city agencies under the mayor can't use city resources to detain people over gender-affirming care that's legal in New York, or to help other states investigate them for it, and Mamdani's Executive Order 1 of 2026 kept it in force.",
+  "file": "src/content/entries/local/nyc-agencies-wont-help-other-states-pursue-gender-affirming-care.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-06-what-they-saying-new-yorkers-support-mayor-adams-executive-order-protecting-access-to": {
   "decision": "skip",
@@ -46642,10 +46657,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-06-mayor-adams-enrollment-nation-s-largest-free-municipal-broadband-program-surpasses": {
-  "decision": "promising",
-  "reason": "triage: enrollment milestone for existing free broadband program; writer can check program",
+  "decision": "skip",
+  "reason": "This June 2023 press release reports an enrollment milestone for Big Apple Connect, which the site already covers in \"Free home internet and cable TV for NYCHA residents\" (nyc-mayor-2023-03-mayor-adams-expands-big-apple-connect-deliver-free-internet-tv-more-300-000-new), so it's a duplicate and not a new action.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-06-mayor-adams-nyc-faith-leaders-launch-faith-based-shelter-program-houses-worship-support": {
   "decision": "skip",
@@ -47357,10 +47372,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-05-mayor-adams-extends-successful-water-bill-debt-forgiveness-program-saved-new-yorkers-12": {
-  "decision": "promising",
-  "reason": "triage: Water debt forgiveness extended; writer checks who benefits and cost",
+  "decision": "drafted",
+  "reason": "NYC's 2023 water bill amnesty delivered more than $22 million in interest forgiveness to over 100,000 customers, plus $5.2 million in credits to low-income homeowners, without cutting any service. The site has no entry for it yet.",
+  "file": "src/content/entries/local/nyc-water-bill-amnesty-22-million-interest-forgiven.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-05-mayor-adams-governor-hochul-launch-new-15-million-effort-build-all-electric-affordable-homes": {
   "decision": "skip",
@@ -47561,10 +47577,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-04-mayor-adams-invest-up-10-million-repair-rent-stabilized-homes-providing-roofs-heads": {
-  "decision": "promising",
-  "reason": "triage: funded repairs to house homeless families",
+  "decision": "skip",
+  "reason": "The Unlocking Doors pilot launched in Dec. 2023, but by fall 2025 it had awarded no money and housed no one, according to The Real Deal and Commercial Observer (citing Gothamist), and HPD's program page reports no results, so it has no direct effect on people yet.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-04-mayor-adams-recognizes-impact-volunteerism-service-new-york-city": {
   "decision": "skip",
@@ -47850,10 +47866,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-04-mayor-adams-olr-commissioner-campion-hail-dc-37-s-overwhelming-ratification-contract-providing": {
-  "decision": "promising",
-  "reason": "triage: ratified raises for ~quarter of city workforce",
+  "decision": "drafted",
+  "reason": "The ratified DC 37 contract gave nearly 90,000 NYC city workers compounded raises of 16.21%, a $3,000 bonus and an $18-an-hour pay floor, which is money in working people's pockets, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-dc-37-city-workers-raises-2021-2026.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "ny-2023-a5057": {
   "decision": "skip",
@@ -48255,10 +48272,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-03-mayor-adams-epa-break-ground-1-6-billion-project-protect-gowanus-canal-sewage": {
-  "decision": "promising",
-  "reason": "triage: groundbreaking of funded sewage overflow project, public waterfront",
+  "decision": "drafted",
+  "reason": "NYC began building two EPA-ordered underground tanks that will keep up to 12 million gallons of storm sewage out of the Gowanus Canal and add 3.6 acres of public waterfront. This is funded construction with a direct effect on residents, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-gowanus-canal-sewage-overflow-tanks.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-int-2022-0436": {
   "decision": "skip",
@@ -49550,10 +49568,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-01-mayor-adams-tlc-senator-schumer-celebrate-350-million-debt-relief-delivered-taxi-medallion": {
-  "decision": "promising",
-  "reason": "triage: Debt relief for taxi drivers who owned medallions; real money, check scope",
+  "decision": "drafted",
+  "reason": "The city-backed Medallion Relief Program Plus wrote down crushing taxi medallion loans for nearly 1,800 small owners, using federal relief money for the grants. No existing entry covers the debt relief itself; the existing medallion entry covers only the 2026 family-transfer rule.",
+  "file": "src/content/entries/local/nyc-taxi-medallion-debt-cut-to-170000.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-fr-2022-27957": {
   "decision": "drafted",
@@ -49887,10 +49906,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-01-mayor-adams-helps-new-yorkers-save-up-150-million-overdue-water-bills": {
-  "decision": "promising",
-  "reason": "triage: Water debt relief; ownership/ratepayer mix unclear, check who benefits and funding",
+  "decision": "skip",
+  "reason": "This is the January 2023 launch of NYC's water bill amnesty program, which already has an entry: nyc-mayor-2023-05-mayor-adams-extends-successful-water-bill-debt-forgiveness-program-saved-new-yorkers-12, titled \"NYC forgave $22 million in interest on overdue water bills\".",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-01-mayor-s-office-criminal-justice-director-logan-nypd-chief-department-maddrey-testify-at": {
   "decision": "skip",
@@ -49899,10 +49918,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-01-nyc-kicks-off-tax-season-free-tax-preparation-services-now-tailored-self-employed-new": {
-  "decision": "promising",
-  "reason": "triage: Free tax prep service for filers plus enhanced EITC; writer to verify enacted details",
+  "decision": "drafted",
+  "reason": "In 2023 NYC started a year-round free tax preparation service for gig workers, freelancers and small business owners, and city pages from 2026 show it still runs. The enhanced EITC in the same release is already covered by two existing entries, so this entry is only about the self-employed service.",
+  "file": "src/content/entries/local/nyc-free-tax-prep-gig-workers-freelancers-self-employed.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "ny-2023-a1003": {
   "decision": "skip",
@@ -50043,10 +50063,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-01-mayor-adams-construction-new-cloudburst-resiliency-projects-better-manage-intense": {
-  "decision": "promising",
-  "reason": "triage: Funded construction of flood projects in flood-prone neighborhoods",
+  "decision": "skip",
+  "reason": "The January 2023 release announced plans and earmarked funds for cloudburst hubs in Corona, Kissena Park, Parkchester and East New York, but DEP's current page shows all four still in design with no construction or contracts, and FEMA BRIC money for two of them is in doubt, so nothing has been delivered yet.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-01-mayor-adams-orders-flags-lowered-half-staff-honor-victims-twin-park-fire-one-year": {
   "decision": "skip",
@@ -50341,10 +50361,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2023-01-mayor-adams-governor-hochul-nycha-undertake-effort-replace-elevators-developments-serving": {
-  "decision": "promising",
-  "reason": "triage: Funded elevator replacement for 34,000 NYCHA residents; not demolition",
+  "decision": "skip",
+  "reason": "The $300 million state-funded plan (335 elevators at 20 NYCHA developments) is real, but no source I could open says what that program has delivered or whether it's still on track, and its scope has since changed: Nostrand Houses moved to the Public Housing Preservation Trust, Sheepshead Houses' 36 elevators went into a separate 2026 contract, and a later NYCHA fact sheet reportedly gives 227 elevators at 18 developments, so the core claim can't be checked.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2023-01-mayor-adams-lawsuits-against-three-landlords-whose-buildings-have-dangerous-conditions": {
   "decision": "skip",
@@ -51913,10 +51933,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-12-el-alcalde-adams-lanza-promise-nyc-para-brindar-asistencia-con-cuidado-infantil-familias-de": {
-  "decision": "promising",
-  "reason": "triage: Promise NYC child care aid launched (Spanish version); same action as English one",
+  "decision": "drafted",
+  "reason": "Promise NYC is a funded city program that pays for child care for low-income families whose children can't get federally funded subsidies because of their immigration status, and its $25 million a year has since been made permanent in the city budget.",
+  "file": "src/content/entries/local/nyc-promise-nyc-child-care-undocumented-children.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-12-mayor-adams-governor-hochul-release-making-new-york-work-everyone-action-plan": {
   "decision": "skip",
@@ -51925,16 +51946,18 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-12-mayor-adams-rolls-out-promise-nyc-provide-childcare-assistance-low-income-families-with": {
-  "decision": "promising",
-  "reason": "triage: Launched child care aid for low-income families",
+  "decision": "error",
+  "reason": "Error: src/content/entries/local/nyc-promise-nyc-child-care-undocumented-children.md already exists",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26",
+  "attempts": 1
  },
  "nyc-mayor-2022-12-mayor-adams-chancellor-banks-historic-investment-preschool-special-education": {
-  "decision": "promising",
-  "reason": "triage: Funded preschool special-ed supports and expanded access",
+  "decision": "drafted",
+  "reason": "A funded program ($130 million over two years) added more than 800 preschool special education seats, a longer school day and higher teacher pay for NYC 3- and 4-year-olds with disabilities, and city money has kept it going since. Existing entries cover only the later 2024–2026 follow-ups.",
+  "file": "src/content/entries/local/nyc-800-more-preschool-special-education-seats.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-12-mayor-adams-establishes-first-ever-office-engagement-streamlines-city-s-civic-engagement-efforts": {
   "decision": "skip",
@@ -52350,10 +52373,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-11-mayor-adams-signs-two-bills-providing-support-survivors-domestic-gender-based-violence": {
-  "decision": "promising",
-  "reason": "triage: Announces signing of housing program bill",
+  "decision": "skip",
+  "reason": "The press release covers Intro 153-A, already on the site as nyc-int-2022-0153 (housing grants for survivors), and Intro 154-A, which only requires an online services portal and printed guide, an informational resource with no direct tangible effect of its own.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-11-mayor-adams-sweeping-plan-holiday-season-car-free-open-streets-midtown-manhattan": {
   "decision": "skip",
@@ -52713,10 +52736,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-11-mayor-adams-health-commissioner-vasan-opening-abortion-access-hub-ensure-nyc": {
-  "decision": "promising",
-  "reason": "triage: opened abortion access hub; service created",
+  "decision": "drafted",
+  "reason": "NYC opened a city-funded hotline that connects people to abortion providers and to help with cost, travel and lodging. It has served more than 12,000 people, is still running, and was expanded in 2026. The existing telehealth abortion entry covers a different service.",
+  "file": "src/content/entries/local/nyc-abortion-access-hub-hotline.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-int-2022-0206": {
   "decision": "skip",
@@ -52737,10 +52761,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-10-mayor-adams-dot-commissioner-rodriguez-that-city-has-exceeded-commitment-improve-1-000": {
-  "decision": "promising",
-  "reason": "triage: intersection safety upgrades completed; may qualify",
+  "decision": "drafted",
+  "reason": "In 2022, NYC DOT finished physical and signal safety work at 1,400 intersections, which directly protects people walking, biking and driving; no existing entry covers it (nyc-int-2022-0854 is a separate sightline law).",
+  "file": "src/content/entries/local/nyc-1400-intersections-safety-upgrades-2022.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "ny-2021-s3448": {
   "decision": "promising",
@@ -52827,10 +52852,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-10-mayor-adams-governor-hochul-major-actions-keep-subways-safe-address-transit": {
-  "decision": "promising",
-  "reason": "triage: subway safety actions; unclear what enacted",
+  "decision": "skip",
+  "reason": "The release is mostly a temporary NYPD overtime surge, more fare-evasion enforcement and subway cameras. No source shows these left working riders better off, and how long they lasted can't be confirmed. The 50 psychiatric beds also announced are a small piece that belongs in its own entry, sourced from the state Office of Mental Health, not under this press release.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-10-adams-administration-hold-high-level-summit-find-common-ground-public-safety-efforts": {
   "decision": "skip",
@@ -52839,10 +52864,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-10-mayor-adams-governor-hochul-completion-62-million-affordable-housing-development-in": {
-  "decision": "promising",
-  "reason": "triage: completed affordable housing in Bronx",
+  "decision": "drafted",
+  "reason": "A finished, city- and state-financed building in Morrisania with 148 income-restricted apartments, including 90 supportive homes for formerly homeless adults and youth leaving foster care, is a tangible housing win and isn't already an entry.",
+  "file": "src/content/entries/local/nyc-morrisania-el-borinquen-148-affordable-homes.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-10-mayor-adams-blocpower-significant-expansion-precision-employment-initiative-provide": {
   "decision": "promising",
@@ -53025,10 +53051,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-11-mayor-adams-signs-legislation-fight-rats-build-cleaner-city": {
-  "decision": "promising",
-  "reason": "triage: Signed rat laws: mitigation zones, construction abatement",
+  "decision": "drafted",
+  "reason": "The November 2022 Rat Action Plan laws (Local Laws 108–111 of 2022) are enacted, still in effect, and have a direct public health effect. They require rat-proof bins at buildings with repeat rodent violations, exterminators before major construction, and four rat mitigation zones with proactive inspections. No existing entry covers them.",
+  "file": "src/content/entries/local/nyc-repeat-rat-violation-buildings-rat-proof-trash-bins.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-11-mayor-adams-on-city-council-subcommittees-three-votes-advance-thousands-of": {
   "decision": "skip",
@@ -53380,10 +53407,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-11-mayor-adams-consolidates-citywide-cleaning-functions-get-stuff-clean-14-5-million": {
-  "decision": "promising",
-  "reason": "triage: Funded cleaning services; writer checks details",
+  "decision": "drafted",
+  "reason": "The money was actually budgeted, and it set up a lasting city service: a Sanitation task force that now regularly cleans about 1,500 public spots no agency used to clean. The plan also brought back highway ramp cleaning and added work on parks and rats, and the task force's funding was made permanent in 2025.",
+  "file": "src/content/entries/local/nyc-1500-neglected-spots-get-regular-cleaning.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-11-mayor-adams-placement-humanitarian-emergency-response-relief-center-assist-november-10": {
   "decision": "skip",
@@ -53566,16 +53594,16 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-09-mayor-adams-celebrates-city-council-passage-major-affordable-housing-project-astoria": {
-  "decision": "promising",
-  "reason": "triage: Council approved affordable housing; check not displacement",
+  "decision": "skip",
+  "reason": "The Council's Sept. 29, 2022 vote (43-1) approved a private developer's rezoning for Halletts North (1,340 apartments, 335 affordable) with no city funding or program, and I found no source showing construction has started four years later, so I can't verify that anyone has gained or will gain anything concrete.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-09-mayor-adams-tlc-senator-schumer-nytwa-marblegate-asset-management-more-225": {
-  "decision": "promising",
-  "reason": "triage: Taxi medallion debt relief for drivers, real money",
+  "decision": "skip",
+  "reason": "This is a progress update on the taxi medallion debt relief program, which the existing entry nyc-mayor-2023-01-mayor-adams-tlc-senator-schumer-celebrate-350-million-debt-relief-delivered-taxi-medallion already covers (\"NYC taxi owners' medallion debt was cut to $170,000 at most\").",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "us-eo-14084": {
   "decision": "skip",
@@ -53903,10 +53931,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-09-mayor-adams-signs-legislation-providing-doula-services-across-five-boroughs-strengthen-maternal": {
-  "decision": "promising",
-  "reason": "triage: Same action as doula program law; best source for it",
+  "decision": "skip",
+  "reason": "The core benefit, Intro 472-A's 2022 codification of the city's free doula program, is already covered by the existing entry nyc-int-2025-1285 (Local Law 170 of 2025 made that same Citywide Doula Initiative permanent), and the package's other six bills only create education campaigns and data reports, with no direct tangible effect on people.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-09-mayor-adams-stops-additional-ghost-gun-retailer-selling-ghost-gun-kits-nyc-residents": {
   "decision": "skip",
@@ -53945,10 +53973,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-09-mayor-adams-dep-honor-first-anniversary-hurricane-ida-suite-stormwater": {
-  "decision": "promising",
-  "reason": "triage: Stormwater initiatives; funded and enacted unclear, writer can check",
+  "decision": "drafted",
+  "reason": "The release is mostly a roundup marking Ida's anniversary, but one item is concrete and finished: 2,300 new curbside rain gardens in Queens and the Bronx that soak up street runoff. The entry covers that item.",
+  "file": "src/content/entries/local/nyc-2300-rain-gardens-queens-bronx-2022.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "ny-2021-a10221": {
   "decision": "skip",
@@ -53999,10 +54028,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-10-mayor-adams-invites-more-36-000-families-apply-affordable-child-care-after-fully": {
-  "decision": "promising",
-  "reason": "triage: Cleared child care waitlist; writer checks funding",
+  "decision": "skip",
+  "reason": "This is an invitation for 36,000 waitlisted children to apply, not a count of vouchers delivered, and no source gives how many families got one. The real benefit, raising voucher eligibility to $83,250 for a family of four, already has an entry (nyc-mayor-2022-04-…), and the city closed new enrollment again in May 2025, so the waitlist this release cleared has since come back.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-10-mayor-adams-new-york-city-s-libraries-partner-google-org-best-buy-joly-family-foundation-to": {
   "decision": "skip",
@@ -54017,10 +54046,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-10-mayor-adams-signs-legislation-prevent-overdoses-nightlife-venues": {
-  "decision": "promising",
-  "reason": "triage: Signed law; overdose safety in venues",
+  "decision": "drafted",
+  "reason": "Local Law 92 of 2022 created a permanent city program that gives NYC bars and clubs free naloxone kits and staff training to reverse overdoses, and the program is still running.",
+  "file": "src/content/entries/local/nyc-free-naloxone-kits-training-bars-clubs.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-int-2022-0518": {
   "decision": "skip",
@@ -54198,10 +54228,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-10-mayor-adams-majority-leader-schumer-first-in-nation-street-deliveristas-hubs-serve": {
-  "decision": "promising",
-  "reason": "triage: Funded rest hubs for delivery workers",
+  "decision": "drafted",
+  "reason": "The 2022 Street Deliveristas Hubs pilot led to a real, working benefit: a $1 million federally funded rest, repair and e-bike charging hub for delivery workers at City Hall Park, fully running since June 2026.",
+  "file": "src/content/entries/local/nyc-deliverista-hub-city-hall-park-rest-charging.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-09-mayor-adams-comptroller-lander-issuance-nyc-s-first-social-bonds": {
   "decision": "skip",
@@ -54228,10 +54259,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-09-mayor-adams-chief-technology-officer-fraser-nation-s-largest-free-municipal-broadband": {
-  "decision": "promising",
-  "reason": "triage: free broadband for NYCHA residents",
+  "decision": "skip",
+  "reason": "This is the September 2022 launch of Big Apple Connect, the city's free home internet and cable TV program for NYCHA residents, and the site already has an entry for that same program (nyc-mayor-2023-03-mayor-adams-expands-big-apple-connect-deliver-free-internet-tv-more-300-000-new, \"Free home internet and cable TV for NYCHA residents\").",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-09-mayor-adams-on-tragic-death-asylum-seeker-yesterday": {
   "decision": "skip",
@@ -54270,10 +54301,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-09-mayor-adams-35-million-investment-phase-one-new-linear-park-queens": {
-  "decision": "promising",
-  "reason": "triage: funded park project for residents",
+  "decision": "drafted",
+  "reason": "The city committed $35 million, including $2.5 million from the City Council, to design and build the QueensWay's first phase, a public park and greenway. It was later fully funded and is heading into construction, so it qualifies as a funded infrastructure project with a direct local benefit.",
+  "file": "src/content/entries/local/nyc-forest-hills-queensway-park-first-phase.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-09-mayor-adams-city-connected-10-000-households-stable-affordable-housing-fiscal-year": {
   "decision": "skip",
@@ -54645,10 +54677,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-08-mayor-adams-tlc-marblegate-asset-management-nytwa-historic-taxi-medallion-debt-relief": {
-  "decision": "promising",
-  "reason": "triage: Enacted debt relief deal for driver-owners; check cost",
+  "decision": "skip",
+  "reason": "This duplicates an existing entry. The August 2022 Marblegate/NYTWA deal is the enhanced Medallion Relief Program, which the site already covers in \"NYC taxi owners' medallion debt was cut to $170,000 at most\" (nyc-mayor-2023-01-...-350-million-debt-relief-delivered-taxi-medallion).",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-26"
  },
  "nyc-mayor-2022-08-emergency-executive-order-184": {
   "decision": "skip",
@@ -82512,11 +82544,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-announces-key-initiatives-support-students-and-increase-access-higher": {
-  "decision": "error",
-  "reason": "Error: src/content/entries/state/ny-tap-college-grants-income-limit-125000.md already exists",
+  "decision": "skip",
+  "reason": "This release's one concrete benefit, the FY 2025 TAP expansion (minimum award doubled to $1,000 and dependent-student income limit raised to $125,000), already has an entry: \"TAP college grants now reach New York families earning up to $125,000\". Everything else in it is general operating and capital money for SUNY, CUNY and private colleges, or a mandate that schools get seniors to file the FAFSA (with an opt-out waiver), which helps students only indirectly.",
   "impact": 3,
-  "date": "2026-11-25",
-  "attempts": 1
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-announces-key-mental-health-investments-all-new-yorkers-part-fy-2025-budget": {
   "decision": "drafted",
@@ -82679,10 +82710,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-survivors-hold-perpetrators-accountable-rape": {
-  "decision": "promising",
-  "reason": "triage: signed law modernizing rape statute",
+  "decision": "drafted",
+  "reason": "The Rape is Rape law (S.3161/A.3340, Ch. 777 of 2023) was signed and is in effect. It lets New York prosecute forced oral and anal sex, and rape without penetration by a penis, as rape. That is a concrete safety and rights protection for survivors, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-rape-is-rape-oral-anal-sexual-contact.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-laboratory-reporting-requirements-health-code-article-13": {
   "decision": "skip",
@@ -82787,10 +82819,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-expand-patient-access-and-tackle-rising-cost-prescription": {
-  "decision": "promising",
-  "reason": "triage: signed drug cost and access laws",
+  "decision": "drafted",
+  "reason": "Chapter 746 of 2023 (A.6779-A/S.6337-A) is enacted and in effect since April 1, 2024; it lets New Yorkers get their long-acting mental health and addiction injections at a pharmacy, a direct gain in access to care with no offsetting cost to working people.",
+  "file": "src/content/entries/state/ny-pharmacists-give-long-acting-mental-health-addiction-shots.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-wildlife": {
   "decision": "skip",
@@ -82805,22 +82838,25 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-strengthen-protections-rent-stabilized-tenants-throughout": {
-  "decision": "promising",
-  "reason": "triage: signed rent stabilization protections; may overlap existing rent entries, writer checks",
+  "decision": "drafted",
+  "reason": "Chapter 760 of 2023 is an enacted state law, still in effect, that stops landlords from merging rent-stabilized apartments to get out of rent limits, raises the fine for not registering units, and makes overcharge fraud easier to prove. No existing entry covers it.",
+  "file": "src/content/entries/state/ny-rent-stabilized-combined-apartments-rent-capped.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-voting-rights-legislation-expand-access-ballot-box-and-improve-voter": {
-  "decision": "promising",
-  "reason": "triage: signed law; likely NY Voting Rights Act local elections, a basic right",
+  "decision": "drafted",
+  "reason": "The 2023 Even Year Election Law (Ch. 741, S3505-B/A4282-B) is an enacted law that moves most county and town elections outside NYC onto the higher-turnout even-year November ballot. Courts have upheld it, and it is in effect, but a federal GOP lawsuit to block it is still pending.",
+  "file": "src/content/entries/state/ny-town-county-elections-move-to-even-years.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-takes-action-protect-public-health-signs-legislative-package-support-patients": {
-  "decision": "promising",
-  "reason": "triage: signed package incl. breast screening access",
+  "decision": "drafted",
+  "reason": "Of the six bills in the package, the revived Adult Cystic Fibrosis Assistance Program gives adults with CF direct money toward care and premiums; it isn't covered elsewhere on the site, and the current statute shows it in force through March 31, 2027 (the biomarker bill is already covered by ny-2023-a8502).",
+  "file": "src/content/entries/state/ny-adults-cystic-fibrosis-help-paying-care-premiums.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-establish-task-force-missing-bipoc-women-and-girls": {
   "decision": "skip",
@@ -82835,10 +82871,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-lead-pipe-right-know-act": {
-  "decision": "promising",
-  "reason": "triage: signed law giving residents lead pipe info",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2023-s5512 (\"You can look up your home's lead-pipe status in New York\"): the governor's release covers the same Lead Pipe Right to Know Act, S.5512/A.6115, and only its body text misnumbers the bill as S.5112.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-continues-new-yorks-leadership-racial-equity-signs-legislation-establishing": {
   "decision": "skip",
@@ -82859,10 +82895,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-four-new-laws-protect-consumers-price-gouging-medical-debt-and-unfair": {
-  "decision": "promising",
-  "reason": "triage: includes medical debt and unfair practices already covered, but price-gouging law may be new; writer checks",
+  "decision": "drafted",
+  "reason": "The release covers four laws. Three already have entries (ny-2023-s608, ny-2023-s4907a-medical-debt-reporting, ny-2023-s5941), so this entry covers the fourth, S1048A/A2672B (Chapter 723 of 2023): stores that add a credit card fee must post the full card price up front, and the fee can't be more than the card company charges them.",
+  "file": "src/content/entries/state/ny-credit-card-surcharge-full-price-posted.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-national-day-horse-governor-hochul-signs-legislation-prevent-equine-cruelty": {
   "decision": "skip",
@@ -82955,10 +82992,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-rights-freelance-workers": {
-  "decision": "promising",
-  "reason": "triage: statewide Freelance Isn't Free Act, nonpayment recourse",
+  "decision": "skip",
+  "reason": "This is a duplicate. The statewide Freelance Isn't Free Act, which Hochul signed on Nov. 22, 2023, is already on the site as ny-2023-s8039 (\"Freelancers in New York get written contracts and payment deadlines\").",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislative-package-strengthen-worker-rights-new-york": {
   "decision": "promising",
@@ -82991,10 +83028,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-protect-new-york-tenants": {
-  "decision": "promising",
-  "reason": "triage: signed tenant safety package during emergencies",
+  "decision": "drafted",
+  "reason": "Of the four tenant bills Hochul signed on Nov. 17, 2023, the keyless-lock bill is already on the site (ny-2023-s8036), so this entry covers Chapter 632, which lets a deceased renter's estate end the lease instead of owing rent for the rest of the term. It is in effect, and the current law text was checked.",
+  "file": "src/content/entries/state/ny-deceased-tenant-estate-can-end-lease.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-expands-economic-opportunity-new-yorkers-protects-public-safety-signing-clean": {
   "decision": "skip",
@@ -83033,10 +83071,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-new-york-homeowners-deed-theft": {
-  "decision": "promising",
-  "reason": "triage: signed law protecting homeowners from deed theft",
+  "decision": "skip",
+  "reason": "The press release covers the signing of S.6577/A.6656 on Nov. 14, 2023, and the site already has an entry for that bill (ny-2023-s6577, \"If your home's deed is stolen, prosecutors can pause your eviction\").",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislative-package-provide-resources-and-support-veterans-and-their": {
   "decision": "promising",
@@ -83075,10 +83113,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-support-homeowners-manufactured-home-parks": {
-  "decision": "promising",
-  "reason": "triage: signed law protecting manufactured home owners",
+  "decision": "drafted",
+  "reason": "Chapter 593 of 2023 (S5881A) gives homeowners in New York manufactured home parks the right to match any offer to buy their park, not only offers from buyers planning to change how the land is used, and the law is in effect.",
+  "file": "src/content/entries/state/ny-manufactured-home-park-residents-can-match-any-sale-offer.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-build-and-preserve-more-affordable-sustainable-housing-new": {
   "decision": "skip",
@@ -83165,10 +83204,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-takes-action-improve-traffic-safety-and-protect-new-yorkers": {
-  "decision": "promising",
-  "reason": "triage: Signed traffic safety laws; tangible safety, writer checks specifics",
+  "decision": "drafted",
+  "reason": "One of the five bills in this signing, the Move Over Law expansion (Chapter 517 of 2023), is in effect now and requires drivers to slow down or change lanes for any vehicle stopped on a highway or parkway shoulder, which directly protects stranded drivers. The four camera bills only let localities set up programs, and no existing entry covers this law.",
+  "file": "src/content/entries/state/ny-move-over-law-all-stopped-vehicles.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-requirements-for-inspection-of-parapets": {
   "decision": "skip",
@@ -83195,16 +83235,18 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-consumers-surprise-price-increases-energy-bills": {
-  "decision": "promising",
-  "reason": "triage: Signed law protecting energy bill payers",
+  "decision": "drafted",
+  "reason": "Chapter 482 of 2023 (A703-A/S683-A) is a signed law, in effect since March 18, 2024. It gives New Yorkers who buy energy from an ESCO a direct protection: the company needs their express consent before changing their price or rate type. No existing entry covers it (ny-2025-s3876 covers a separate billing-disclosure law).",
+  "file": "src/content/entries/state/ny-esco-needs-your-consent-to-change-energy-price.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislative-package-strengthen-democracy-and-protect-voting-rights": {
-  "decision": "promising",
-  "reason": "triage: Signed voting rights package; writer to find specifics",
+  "decision": "drafted",
+  "reason": "The package's main bill, early voting by mail, already has an entry (ny-2023-s7394), so this entry covers another enacted bill in it: the \"Golden Day\" law (Chapter 479 of 2023). That law lets unregistered New Yorkers register and vote in one visit on the first day of early voting, and it was still in use in October 2026.",
+  "file": "src/content/entries/state/ny-register-and-vote-same-day-first-day-early-voting.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-celebrates-new-yorks-statewide-pay-transparency-law-groundbreaking-legislation": {
   "decision": "skip",
@@ -83237,22 +83279,24 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-strengthen-workers-rights-new-york-state": {
-  "decision": "promising",
-  "reason": "triage: Three signed worker rights laws",
+  "decision": "drafted",
+  "reason": "Of the three bills in this release, Chapter 367 of 2023 gives the clearest new right: since March 12, 2024 it has barred New York employers from demanding workers' or applicants' personal-account logins.",
+  "file": "src/content/entries/state/ny-employers-cant-demand-personal-account-passwords.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-support-new-yorkers-disabilities": {
-  "decision": "promising",
-  "reason": "triage: Signed disability support laws; check specifics",
+  "decision": "skip",
+  "reason": "The three bills rename a state advisory council, change who sits on it, and replace outdated disability terms in state law; that has no direct, tangible effect on working people's lives.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-crack-down-telemarketers": {
-  "decision": "promising",
-  "reason": "triage: Signed law limiting unwanted calls",
+  "decision": "drafted",
+  "reason": "Chapter 365 of 2023 almost doubled New York's top fine for telemarketers who break the state's do-not-call and telemarketing rules, from $11,000 to $20,000 per violation. It's a working consumer protection, not the 2022 law the site already covers, and it is still the law today.",
+  "file": "src/content/entries/state/ny-telemarketer-do-not-call-fines-20000.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-open-restaurants-enforcement-emergency-rule": {
   "decision": "skip",
@@ -83261,10 +83305,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-support-911-victims-first-responders-and-their-loved-ones-0": {
-  "decision": "promising",
-  "reason": "triage: Signed 9/11 support laws for survivors",
+  "decision": "drafted",
+  "reason": "Of the five bills signed, only the 9/11 Notice Act (S2946B/A75B, Ch. 364 of 2023) has a broad, direct effect: under its 2025 rules, employers must tell current and former workers exposed near Ground Zero that they may be eligible for federal 9/11 health care and compensation. The other four bills name bridges and a highway or give relief to one widow.",
+  "file": "src/content/entries/state/ny-911-notice-act-employers-tell-workers-health-compensation.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-declare-lunar-new-year-school-holiday": {
   "decision": "skip",
@@ -83346,10 +83391,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-ensuring-prevailing-wage-construction-workers-performing": {
-  "decision": "promising",
-  "reason": "triage: Prevailing wage for utility road work enacted",
+  "decision": "drafted",
+  "reason": "An enacted 2023 law (Ch. 278) that makes utility contractors pay the prevailing wage to the workers who dig up New York streets under permit, and the statute is still in force unchanged.",
+  "file": "src/content/entries/state/ny-utility-street-excavation-workers-prevailing-wage.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-property-tax-abatement-application-for-the-installation-of-electric-energy-storage-equipment": {
   "decision": "skip",
@@ -83468,16 +83514,17 @@
   "date": "2026-11-18"
  },
  "ny-gov-ahead-annual-nyc-pride-march-governor-hochul-signs-nation-leading-legislation-protect-and": {
-  "decision": "promising",
-  "reason": "triage: Signed LGBTQ+ protections package; writer to identify bills",
+  "decision": "drafted",
+  "reason": "The signing package's main bill, the gender-affirming care shield law, already has an entry (ny-2023-s2475). Chapter 141 of 2023, also in the package, adds a new patient right: LGBTQ New Yorkers can get addiction care that matches their gender identity, gender expression and sexual orientation. It is enacted, in effect, and not covered by any existing entry.",
+  "file": "src/content/entries/state/ny-addiction-treatment-respects-gender-identity.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-eve-dobbs-decision-anniversary-governor-hochul-signs-legislation-strengthening-access": {
-  "decision": "promising",
-  "reason": "triage: Signed telehealth abortion access protections",
+  "decision": "skip",
+  "reason": "The only bill signed in this release, S.1066B/A.1709B (the telehealth abortion shield law), is already covered by the existing entry ny-2023-s1066, \"New York protects doctors who send abortion pills across state lines\".",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-announces-warehouse-worker-protection-act-now-effect": {
   "decision": "skip",
@@ -83492,10 +83539,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-announces-law-expanding-rights-parents-workplace-now-effect": {
-  "decision": "promising",
-  "reason": "triage: Employers must provide breast milk expression accommodations",
+  "decision": "skip",
+  "reason": "This duplicates existing entry ny-2021-s4844 (\"Your New York job must give you a private place to pump breast milk\"), which covers the same 2022 law on lactation accommodations that took effect June 7, 2023, the date of this press release.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-amendment-to-mwbe-noncompetitive-small-purchase-mechanism-dollar-threshold": {
   "decision": "skip",
@@ -83504,10 +83551,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-announces-500-million-investment-fy-2024-budget-bolster-new-yorks-child-care": {
-  "decision": "promising",
-  "reason": "triage: Funded $500M child care worker retention grants",
+  "decision": "drafted",
+  "reason": "The FY 2024 state budget put $500 million of unused federal money into one-time bonuses for child care workers, and programs were paid in 2023, so it qualifies as money delivered to workers with no cut to services.",
+  "file": "src/content/entries/state/ny-child-care-workers-retention-bonuses-up-to-3000.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-fees-for-boiler-and-elevator-inspection-reports-and-site-safety-plan-review": {
   "decision": "skip",
@@ -83607,10 +83655,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-announces-major-actions-strengthen-abortion-protections-and-access-part-fy": {
-  "decision": "promising",
-  "reason": "triage: Enacted budget abortion protections; check overlap with ny-2019-s240",
+  "decision": "drafted",
+  "reason": "New York's FY2024 budget (Part LL of Chapter 57 of 2023) requires state-regulated health plans to cover abortion pills even when they aren't FDA-approved for that use, a direct health-coverage protection not already on the site.",
+  "file": "src/content/entries/state/ny-health-plans-cover-abortion-pills-fda-approved-or-not.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-announces-significant-actions-expand-affordable-child-care-access-statewide": {
   "decision": "drafted",
@@ -83644,10 +83693,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-expand-access-reproductive-health-care-new-yorkers": {
-  "decision": "promising",
-  "reason": "triage: Signed reproductive care access package",
+  "decision": "skip",
+  "reason": "This is a duplicate: the May 2, 2023 package was two bills, A1060-A/S1043-A (pharmacists can give out birth control) and A1395-C/S1213-B (SUNY and CUNY campuses must offer abortion pills), and both are already entries (ny-2023-a1060 and ny-2023-a1395).",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-certification-for-and-approval-of-fire-alarm-system-installations": {
   "decision": "skip",
@@ -83916,10 +83965,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-digital-fair-repair-act-law": {
-  "decision": "promising",
-  "reason": "triage: Signed right to repair, lowers costs",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2023-a1285 (\"Phone and laptop makers must offer you parts, tools and repair manuals\"), which covers the Digital Fair Repair Act as signed in Dec. 2022 and changed by the 2023 chapter amendment.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-new-york-state-living-donor-support-act-law": {
   "decision": "promising",
@@ -83940,10 +83989,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-support-pedestrians-bikers-and-transit-riders": {
-  "decision": "promising",
-  "reason": "triage: Signed safety package; details unclear, writer checks",
+  "decision": "skip",
+  "reason": "The package raises the state's share of eligible local Complete Streets project costs from 80% to 87.5% (as revised by Ch. 3 of 2023) and gives transit riders' board representatives a vote, but both mainly change how government is funded or run, and no source shows a verifiable direct effect on people (no projects, dollars, or places).",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-amendments-to-the-asbestos-control-program-penalty-schedule": {
   "decision": "skip",
@@ -83964,16 +84013,17 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-establishing-carlos-law": {
-  "decision": "promising",
-  "reason": "triage: Carlos' Law is a construction worker safety/manslaughter law; signed",
+  "decision": "skip",
+  "reason": "Carlos' Law (S.621B/A.4947B, signed Dec. 23, 2022) is already on the site as entry ny-2021-a4947, \"Crimes that kill or badly hurt a worker cost companies up to $500,000\".",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-expanding-time-voter-registration": {
-  "decision": "promising",
-  "reason": "triage: Signed; extends voter registration time",
+  "decision": "drafted",
+  "reason": "An enacted New York law (Ch. 765 of 2022) moved the voter registration deadline from 25 days to the 10-day constitutional minimum, giving every unregistered New Yorker more time to register, and it is still in effect.",
+  "file": "src/content/entries/state/ny-register-to-vote-up-to-10-days-before-election.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislative-package-address-health-care-disparities-lgbtq-community": {
   "decision": "promising",
@@ -83982,10 +84032,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-help-new-yorkers-prevent-and-treat-substance-use": {
-  "decision": "promising",
-  "reason": "triage: Signed treatment package; writer checks details",
+  "decision": "skip",
+  "reason": "The package's one clear benefit, no copays at opioid treatment programs (S.5690/A.372), is already the entry ny-2021-a372, and the rest doesn't qualify: the free naloxone program for bars (S.8633-A) was repealed by chapter amendment (S835, ch. 83 of 2023) and replaced with health department guidelines, and the other bills only require state reports, training materials, or that doctors \"consider\" non-opioid treatments.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-nation-leading-legislation-protect-energy-grid-cyber-threats": {
   "decision": "skip",
@@ -84024,10 +84074,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-expanding-access-prep-and-pep-medication-help-prevent-hiv": {
-  "decision": "promising",
-  "reason": "triage: Signed; insurers must cover PrEP/PEP",
+  "decision": "skip",
+  "reason": "This is a duplicate. S.688/A.807 (Chapter 721 of 2022) was finalized by its chapter amendment, S825 (Chapter 79 of 2023), and the existing entry ny-2023-s825 (\"Large group health plans in New York must cover HIV prevention drugs\") already covers that same PrEP/PEP coverage requirement.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-warehouse-worker-protection-act-law": {
   "decision": "skip",
@@ -84072,10 +84122,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-promote-housing-affordability-and-access-protect": {
-  "decision": "promising",
-  "reason": "triage: Signed tenant housing package; writer checks details",
+  "decision": "skip",
+  "reason": "The package has four bills, and three are already on the site: the receivership bill (A.3241) is ny-2021-a3241, and the SCRIE/DRIE expansion to former Mitchell-Lama and Battery Park City tenants is nyc-int-2023-1051. The fourth bill (S.7235/A.8098) mainly lets landlords collect subsidies above the regulated rent and leaves what tenants pay unchanged, so it's mostly a gain for owners.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-victims-hate-crimes-being-mistreated-insurance": {
   "decision": "skip",
@@ -84084,10 +84134,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-expand-accommodations-breastfeeding-workplace": {
-  "decision": "promising",
-  "reason": "triage: Signed workplace right for nursing workers",
+  "decision": "skip",
+  "reason": "This press release is about S.4844-B/A.1236-A, the private lactation space and written policy law. The existing entry ny-2021-s4844 (\"Your New York job must give you a private place to pump breast milk\") already covers that law.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-help-new-yorkers-heat-their-homes-during-emergencies": {
   "decision": "promising",
@@ -84096,10 +84146,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-improve-safety-standards-electric-space-heaters": {
-  "decision": "promising",
-  "reason": "triage: Signed safety standards cut fire risk",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2021-s7863, \"Space heaters sold in New York must have automatic shut-offs\", which covers the same space heater safety law Gov. Hochul signed in December 2022.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-repeal-of-superseded-rules-no-public-hearing": {
   "decision": "skip",
@@ -84145,10 +84195,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-patients-medical-debt": {
-  "decision": "promising",
-  "reason": "triage: signed law limiting garnishment/liens for medical debt",
+  "decision": "skip",
+  "reason": "The press release covers S.6522A/A.7363A, which bars liens on a patient's home and wage garnishment over medical debt, and the site already has that law as ny-2021-a7363 (\"Hospitals can't garnish your pay or put a lien on your home over medical debt\").",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "ny-gov-governor-hochul-signs-legislation-advance-new-yorks-transition-clean-transportation": {
   "decision": "skip",
@@ -84325,10 +84375,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-expand-public-servants-access-student-loan-forgiveness": {
-  "decision": "promising",
-  "reason": "triage: signed law easing PSLF access for public servants",
+  "decision": "skip",
+  "reason": "This press release covers the signing of S.8389-C/A.9523-B, the Public Service Loan Forgiveness bill, and the site already has that law as ny-2021-s8389 (\"New York public employers must certify your work for loan forgiveness\").",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-hurricane-ida-financial-and-construction-assistance-program-permanent-rule": {
   "decision": "promising",
@@ -84367,10 +84417,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-announces-new-concealed-carry-laws-passed-response-reckless-supreme-court": {
-  "decision": "promising",
-  "reason": "triage: enacted gun safety laws taking effect; sensitive-place limits and permit rules",
+  "decision": "skip",
+  "reason": "This press release is about the Concealed Carry Improvement Act (S.51001), which took effect Sept. 1, 2022, and the site already covers that law in ny-2021-s51001 (\"Guns are banned on New York transit, in schools and in Times Square\").",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-26"
  },
  "nyc-rule-conceal-carry-handgun-license-requirements-emergency-rule": {
   "decision": "skip",
@@ -206080,5 +206130,861 @@
   "reason": "triage: $1.76M signal and ADA bikeway rebuild contract",
   "impact": 2,
   "date": "2026-11-25"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba": {
+  "decision": "skip",
+  "reason": "split into 8 approved actions",
+  "date": "2026-11-26"
+ },
+ "marietta-council-3051": {
+  "decision": "skip",
+  "reason": "split into 0 approved actions",
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24": {
+  "decision": "skip",
+  "reason": "split into 18 approved actions",
+  "date": "2026-11-26"
+ },
+ "marietta-council-3053": {
+  "decision": "skip",
+  "reason": "split into 0 approved actions",
+  "date": "2026-11-26"
+ },
+ "marietta-council-3056": {
+  "decision": "skip",
+  "reason": "split into 0 approved actions",
+  "date": "2026-11-26"
+ },
+ "marietta-council-3055": {
+  "decision": "skip",
+  "reason": "split into 0 approved actions",
+  "date": "2026-11-26"
+ },
+ "marietta-council-3024": {
+  "decision": "skip",
+  "reason": "split into 0 approved actions",
+  "date": "2026-11-26"
+ },
+ "miami-council-3724": {
+  "decision": "skip",
+  "reason": "split into 75 approved actions",
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-11": {
+  "decision": "skip",
+  "reason": "triage: liquor license, routine",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-12": {
+  "decision": "skip",
+  "reason": "triage: liquor license, routine",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-18": {
+  "decision": "skip",
+  "reason": "triage: truck ban amendment, unclear effect",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-20": {
+  "decision": "skip",
+  "reason": "triage: charter amendment, government procedure",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-21": {
+  "decision": "skip",
+  "reason": "triage: janitorial contract, government operations",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-22": {
+  "decision": "skip",
+  "reason": "triage: temp staffing contract, government operations",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-23": {
+  "decision": "skip",
+  "reason": "triage: surveying contract, routine",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-24": {
+  "decision": "skip",
+  "reason": "triage: filing cabinets, routine procurement",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-25": {
+  "decision": "skip",
+  "reason": "triage: parking revenue system, administrative",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-26": {
+  "decision": "skip",
+  "reason": "triage: amends entity on sale of 16 apartments; minor, existing project",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-27": {
+  "decision": "skip",
+  "reason": "triage: transmitting agreement paperwork to GEMA",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-28": {
+  "decision": "drafted",
+  "reason": "Savannah City Council accepted $1.71 million in federal WIOA money for job training and reemployment help for unemployed, underemployed and laid-off adults across the 10-county WorkSource Coastal region. Like the Atlanta and Union County WIOA entries, it has a direct effect on workers, and no existing entry covers it.",
+  "file": "src/content/entries/local/savannah-wioa-fy2027-second-allocation-job-training.md",
+  "impact": 3,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-29": {
+  "decision": "skip",
+  "reason": "triage: small $23,000 subgrant, vague",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-30": {
+  "decision": "skip",
+  "reason": "The only sources on this vote say the council let the city acquire the three school pools, which the city already runs for the public under an agreement with the school system; none gives the terms or says what changes for swimmers (keeping them open, renovations, longer seasons), so it reads as a property transfer between governments whose benefit to people I can't verify.",
+  "impact": 3,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-8": {
+  "decision": "skip",
+  "reason": "triage: liquor license, routine",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-9": {
+  "decision": "skip",
+  "reason": "triage: liquor license, routine",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "va-gov-1130210": {
+  "decision": "drafted",
+  "reason": "Virginia's housing department awarded $209 million in its largest single Affordable and Special Needs Housing round, to build or preserve 4,482 affordable homes. No existing entry covers this round: the existing VERP and $14 million homeless-grant entries cover other pieces.",
+  "file": "src/content/entries/state/va-asnh-2026-affordable-homes.md",
+  "impact": 4,
+  "date": "2026-11-26"
+ },
+ "us-law-119-147": {
+  "decision": "skip",
+  "reason": "triage: renames a park, commemorative",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "us-law-119-148": {
+  "decision": "skip",
+  "reason": "triage: CBP info sharing with IP owners, no working-people effect",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "us-law-119-149": {
+  "decision": "drafted",
+  "reason": "Pub. L. 119-149, signed Nov. 23, 2026, raises VA disability compensation and survivors' DIC by 3.6% from Dec. 1, 2026, and duplicates no existing entry because earlier COLA entries cover 2020–2026.",
+  "file": "src/content/entries/federal/veterans-disability-survivor-checks-rise-3-6-percent-dec-2026.md",
+  "impact": 4,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14501": {
+  "decision": "skip",
+  "reason": "triage: building fee compliance, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14502": {
+  "decision": "skip",
+  "reason": "triage: noise waiver process, no direct benefit",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14503": {
+  "decision": "skip",
+  "reason": "triage: parking trust fund, not clearly beneficial",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14504": {
+  "decision": "skip",
+  "reason": "triage: construction fence advertising, commercial",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14505": {
+  "decision": "skip",
+  "reason": "triage: leash law wording, housekeeping",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14506": {
+  "decision": "skip",
+  "reason": "triage: animal fines, minor",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14507": {
+  "decision": "skip",
+  "reason": "triage: right-of-way cleanup rule, minor",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-14509": {
+  "decision": "skip",
+  "reason": "triage: graffiti program responsibility, internal",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-19911": {
+  "decision": "skip",
+  "reason": "triage: rezoning first reading, not final",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-29th-place-sw-street-width-change-passed-on-first-reading": {
+  "decision": "skip",
+  "reason": "triage: first reading only",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-land-use-change-at-701-sw-7-avenue-passed-on-first-reading": {
+  "decision": "skip",
+  "reason": "triage: first reading only",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-na-1-20208-r-26-0546": {
+  "decision": "skip",
+  "reason": "triage: noise waiver for event",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-na-2-20209-r-26-0547": {
+  "decision": "skip",
+  "reason": "triage: noise waiver for event",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-na-3-20215-r-26-0548": {
+  "decision": "skip",
+  "reason": "triage: urging resolution, no enacted action",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-permanent-wynwood-noise-pilot-program-passed-on-first-readin": {
+  "decision": "skip",
+  "reason": "triage: first reading only",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-10-18904-enactment-14513": {
+  "decision": "skip",
+  "reason": "triage: EV parking rules reduce requirements, developer-focused",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-11-19912-enactment-14514": {
+  "decision": "skip",
+  "reason": "triage: podium parking and development rules, developer-focused",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-12-19609": {
+  "decision": "skip",
+  "reason": "triage: first reading, developer plan",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-13-19838": {
+  "decision": "skip",
+  "reason": "triage: first reading, developer agreement",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-14-20052": {
+  "decision": "skip",
+  "reason": "triage: first reading land use change",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-15-20053": {
+  "decision": "skip",
+  "reason": "triage: first reading rezoning, not enacted",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-18-20045": {
+  "decision": "skip",
+  "reason": "triage: first reading, parking procedure",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-19-20046": {
+  "decision": "skip",
+  "reason": "triage: first reading only",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-6-19887": {
+  "decision": "skip",
+  "reason": "triage: first reading, advertising signs",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-7-19894-enactment-14510": {
+  "decision": "skip",
+  "reason": "triage: land use change, no clear worker benefit",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-8-19895-enactment-14511": {
+  "decision": "skip",
+  "reason": "triage: rezoning, no direct benefit shown",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-pz-9-19070-enactment-14512": {
+  "decision": "skip",
+  "reason": "triage: permitting rules for restaurants, mainly business",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0501": {
+  "decision": "promising",
+  "reason": "triage: small school readiness grant, thin detail but child care aid",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0502": {
+  "decision": "skip",
+  "reason": "triage: search and rescue team funding, government capacity",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0503": {
+  "decision": "promising",
+  "reason": "triage: funds two crime victim advocates",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0504": {
+  "decision": "promising",
+  "reason": "triage: DOJ grant improving victim services access",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0505": {
+  "decision": "skip",
+  "reason": "triage: right-of-way deeds, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0506": {
+  "decision": "promising",
+  "reason": "triage: funded greenway extension, public trail",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0507": {
+  "decision": "skip",
+  "reason": "triage: lawsuit settlements",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0508": {
+  "decision": "skip",
+  "reason": "triage: training for government staff",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0509": {
+  "decision": "drafted",
+  "reason": "On Nov. 19, 2026, Miami's commission adopted R-26-0509, accepting $784,010 in new federal Section 8 money, $676,010 of it to help low-income voucher households pay rent: direct money for housing, paid for by HUD.",
+  "file": "src/content/entries/local/miami-section-8-rent-help-676010-more-2026-27.md",
+  "impact": 3,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0510": {
+  "decision": "skip",
+  "reason": "triage: small program income allocation, vague",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0511": {
+  "decision": "skip",
+  "reason": "triage: small CDBG allocation, vague",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0512": {
+  "decision": "skip",
+  "reason": "triage: tiny HOPWA allocation",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0513": {
+  "decision": "skip",
+  "reason": "triage: covers cost overruns, internal",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0514": {
+  "decision": "promising",
+  "reason": "triage: funds affordable housing project, up to $600k",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0515": {
+  "decision": "promising",
+  "reason": "triage: funds infill housing, shifts and overruns; writer can check",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0516": {
+  "decision": "promising",
+  "reason": "triage: business incubator grant, narrow",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0517": {
+  "decision": "promising",
+  "reason": "triage: funds youth mentorship program",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0518": {
+  "decision": "skip",
+  "reason": "triage: bike share concession, revenue to city",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0519": {
+  "decision": "skip",
+  "reason": "triage: plat acceptance, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0520": {
+  "decision": "skip",
+  "reason": "triage: utility easement",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0521": {
+  "decision": "skip",
+  "reason": "triage: surplus lot sale, small",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0522": {
+  "decision": "skip",
+  "reason": "triage: utility easement",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0523": {
+  "decision": "skip",
+  "reason": "triage: election canvass, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0524": {
+  "decision": "skip",
+  "reason": "triage: building fee schedule, administrative",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0525": {
+  "decision": "skip",
+  "reason": "triage: internal fund reallocation",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0526": {
+  "decision": "skip",
+  "reason": "triage: budget amendment, internal",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0527": {
+  "decision": "drafted",
+  "reason": "Miami accepted $760,001 in HUD money, plus a $425,500 city match, to fund outreach, assessment, referral and placement for homeless people in 2026–27: a direct, funded service, and no existing entry covers it.",
+  "file": "src/content/entries/local/miami-homeless-outreach-placement-2026-27.md",
+  "impact": 3,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0528": {
+  "decision": "skip",
+  "reason": "triage: search and rescue funding, government capacity",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0529": {
+  "decision": "skip",
+  "reason": "triage: threat detection equipment, government",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0530": {
+  "decision": "skip",
+  "reason": "triage: search and rescue funding, government capacity",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0531": {
+  "decision": "promising",
+  "reason": "triage: firefighter training grant, 736 members",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0532": {
+  "decision": "skip",
+  "reason": "triage: agency list revision, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0533": {
+  "decision": "skip",
+  "reason": "triage: internal procurement attachment",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "camden-county-news-rabid-raccoon-confirmed-in-haddon-township-2": {
+  "decision": "skip",
+  "reason": "triage: health notice, no enacted action",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "nj-eo-057-31": {
+  "decision": "skip",
+  "reason": "triage: storm emergency declaration, no tangible benefit",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "nyc-mayor-2026-11-mamdani-administration-and-city-legislative-partners-expand-rent": {
+  "decision": "skip",
+  "reason": "triage: duplicates existing rent freeze to $75,000 entry (nyc-int-2026-0978)",
+  "impact": 3,
+  "date": "2026-11-26"
+ },
+ "nyc-mayor-2026-11-mayor-mamdani-issues-travel-advisory-for-thanksgiving-day-as-coa": {
+  "decision": "skip",
+  "reason": "triage: travel advisory, routine",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-news-3430": {
+  "decision": "skip",
+  "reason": "triage: holiday parking deals, trivial",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "union-county-news-126385": {
+  "decision": "skip",
+  "reason": "triage: event announcement for senior help kiosks",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "union-county-news-126387": {
+  "decision": "skip",
+  "reason": "triage: Spanish duplicate of senior event announcement",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "union-county-news-126395": {
+  "decision": "skip",
+  "reason": "triage: toy distribution event",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "union-county-news-126396": {
+  "decision": "skip",
+  "reason": "triage: history program event",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "va-gov-1130207": {
+  "decision": "skip",
+  "reason": "triage: ceremonial event",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "va-gov-1130208": {
+  "decision": "drafted",
+  "reason": "Gov. Spanberger opted Virginia into the federal hold-harmless period, so otherwise-eligible Medicaid members can't lose coverage just for failing the new work rules from Jan. 1 through June 30, 2027. That gives up to about 300,000 at-risk adults six more months of coverage.",
+  "file": "src/content/entries/state/va-medicaid-work-rules-hold-harmless-2027.md",
+  "impact": 4,
+  "date": "2026-11-26"
+ },
+ "newark-26-1276": {
+  "decision": "skip",
+  "reason": "triage: procedural subordination agreement for one redeveloper",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1423": {
+  "decision": "skip",
+  "reason": "triage: radio equipment purchase, government procurement",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1430": {
+  "decision": "promising",
+  "reason": "triage: $507K state TANF/SNAP job program grant for Newark workers",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "newark-26-1431": {
+  "decision": "skip",
+  "reason": "triage: data reporting grant, internal",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1479": {
+  "decision": "skip",
+  "reason": "triage: computer equipment contract increase",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1484": {
+  "decision": "skip",
+  "reason": "triage: city vehicle repair contract",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1500": {
+  "decision": "skip",
+  "reason": "triage: small HIV grant increase; similar to existing Newark HIV entries",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1520": {
+  "decision": "skip",
+  "reason": "triage: extends violence prevention contract by one month",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1526": {
+  "decision": "skip",
+  "reason": "triage: extension request for paving grant, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1528": {
+  "decision": "skip",
+  "reason": "triage: appraisal contract increase",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1536": {
+  "decision": "skip",
+  "reason": "triage: legal settlement",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1552": {
+  "decision": "skip",
+  "reason": "Routine internal appropriation of Newark's yearly HUD block grant: about $3.3M of the $6.77M pays city staff salaries and administration, and the remaining lines (\"Demolition,\" \"Public Improvements,\" \"Public Services\") name no projects, so no concrete benefit to residents can be stated or checked.",
+  "impact": 3,
+  "date": "2026-11-26"
+ },
+ "newark-26-1560": {
+  "decision": "skip",
+  "reason": "triage: legal services contract",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1586": {
+  "decision": "skip",
+  "reason": "triage: board appointment",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1601": {
+  "decision": "skip",
+  "reason": "triage: sale of land for industrial storage",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1611": {
+  "decision": "skip",
+  "reason": "triage: corrective procedural resolution",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1615": {
+  "decision": "skip",
+  "reason": "triage: parade fee waiver",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1622": {
+  "decision": "skip",
+  "reason": "triage: condolence resolution",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "newark-26-1626": {
+  "decision": "skip",
+  "reason": "triage: city holiday schedule, government itself",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272a": {
+  "decision": "skip",
+  "reason": "triage: small hazmat team grant, government-facing",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272b": {
+  "decision": "skip",
+  "reason": "triage: budget re-appropriation, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272c": {
+  "decision": "skip",
+  "reason": "triage: budget re-appropriation, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272d": {
+  "decision": "skip",
+  "reason": "triage: budget re-appropriation, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272e": {
+  "decision": "skip",
+  "reason": "triage: budget re-appropriation, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272f": {
+  "decision": "skip",
+  "reason": "triage: budget re-appropriation, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272g-a": {
+  "decision": "skip",
+  "reason": "triage: bond authorization, mainly government finance",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "portsmouth-council-8b2995b3-0959-40f8-ad14-f0f552fe13ba-26-272g-b": {
+  "decision": "skip",
+  "reason": "triage: City Hall relocation, benefits government itself",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-26-004669-za": {
+  "decision": "skip",
+  "reason": "triage: alcohol permit",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "savannah-council-actionminutes-2026-11-24-item-10": {
+  "decision": "skip",
+  "reason": "triage: liquor license",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0534": {
+  "decision": "skip",
+  "reason": "triage: police cruisers purchase; mainly government equipment",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0535": {
+  "decision": "skip",
+  "reason": "triage: city parking license; government internal",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0536": {
+  "decision": "promising",
+  "reason": "triage: land purchase for affordable housing; check what gets built",
+  "impact": 2,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0537": {
+  "decision": "skip",
+  "reason": "triage: agreement between governments",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0538": {
+  "decision": "skip",
+  "reason": "triage: internal committee, procedural",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0539": {
+  "decision": "skip",
+  "reason": "triage: funding source change; unclear benefit, repaid loan",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0539-39": {
+  "decision": "skip",
+  "reason": "triage: duplicate reconsideration of fund resolution",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0540": {
+  "decision": "skip",
+  "reason": "triage: event waiver for private event",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0541": {
+  "decision": "skip",
+  "reason": "triage: ceremonial artist program",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0542": {
+  "decision": "skip",
+  "reason": "triage: committee only; no enacted cuts",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0543": {
+  "decision": "skip",
+  "reason": "triage: street naming",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0544": {
+  "decision": "skip",
+  "reason": "triage: noise waiver for private events",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0545": {
+  "decision": "skip",
+  "reason": "triage: alcohol hours for private events",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0552": {
+  "decision": "skip",
+  "reason": "triage: private development permit; no affordability shown",
+  "impact": 1,
+  "date": "2026-11-26"
+ },
+ "miami-council-3724-r-26-0553": {
+  "decision": "skip",
+  "reason": "triage: right-of-way vacation, no worker benefit",
+  "impact": 1,
+  "date": "2026-11-26"
  }
 }

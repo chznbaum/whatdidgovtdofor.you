@@ -97,9 +97,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
+    date: 2026-11-26
   verdict: pass
-  notes: Confirmed the financing package and unanimous roll call against the official record, and verified the 232-unit plan—including 210 income-restricted apartments—against the [project narrative](https://content.govdelivery.com/attachments/MPLS/2026/07/02/file_attachments/3703133/Grain%20Exchange%2090%20LIHTC%20Project%20Narrative%202026.05.pdf). Later city references and current searches found no cancellation, court block, or confirmed construction start, so the phasing-in status remains supported.
+  notes: Confirmed the financing, unit counts, roll call, credits, parties, and current status against the official record, the [project narrative](https://content.govdelivery.com/attachments/MPLS/2026/07/02/file_attachments/3703133/Grain%20Exchange%2090%20LIHTC%20Project%20Narrative%202026.05.pdf), and [later reporting](https://www.startribune.com/minneapolis-st-paul-seeing-early-success-with-downtown-office-spaces-converted-to-housing/601877119). The borrower—not Minneapolis—repays the housing revenue bonds, while the TIF note is paid from the project’s new property-tax increment; no later source confirmed cancellation or construction starting.
 source_key: minneapolis-lims-2026-00693-2026-07-16
 ---
 
