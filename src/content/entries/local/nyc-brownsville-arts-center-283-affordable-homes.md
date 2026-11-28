@@ -26,7 +26,10 @@ status:
 credit:
   - official: darlene-mealy
     role: championed
-    note: Pushed HPD to eliminate the proposed 80%-of-AMI tier and supported the project's land-use approvals
+    note: Worked with the development team on Community Board 16’s demand that no apartment exceed 70% of area median income
+  - official: genese-morgan
+    role: championed
+    note: Led Community Board 16 when it made the 70%-of-AMI cap a condition of its support and worked with the development team on the change
   - official: alicka-ampry-samuel
     role: secured-funding
     note: Allocated $2 million in City Council capital funding to the project as the Council member for District 41
@@ -68,9 +71,21 @@ sources:
     publisher: NYC Department of Housing Preservation and Development
     url: https://www.nyc.gov/site/hpd/news/056-18/city-plans-nearly-900-affordable-homes-technology-upgrades-brownsville-
     date: 2018-07-26
-  - title: Committee on Land Use transcript, March 19, 2024
+  - title: Brownsville Arts Center and Apartments — N 240031 ZRK
+    publisher: New York City Department of City Planning
+    url: https://www.nyc.gov/assets/planning/download/pdf/about/cpc/240031.pdf
+    date: 2024-01-24
+  - title: Resolution 295-2024 — Brownsville Arts Center and Apartments
     publisher: New York City Council
-    url: https://legistar.council.nyc.gov/View.ashx?GUID=0132A4C1-E8E9-4D3D-9447-B6901F29B88B&ID=12815162&M=F
+    url: https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=356452B5-A724-411E-95F4-334A31D08289&ID=6584520
+    date: 2024-03-19
+  - title: Resolution 296-2024 — Brownsville Arts Center and Apartments
+    publisher: New York City Council
+    url: https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=C949B3FB-8672-4C5A-A0F5-23671BB99BA5&ID=6584521
+    date: 2024-03-19
+  - title: Resolution 297-2024 — Brownsville Arts Center and Apartments
+    publisher: New York City Council
+    url: https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=EE4F8BA8-EE8F-4CBD-972E-4CF82D807C82&ID=6584522
     date: 2024-03-19
   - title: Approval of an Authorizing Resolution, 2025 Series CDEF
     publisher: New York City Housing Development Corporation
@@ -105,16 +120,16 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
+    date: 2026-11-28
   verdict: corrected
-  notes: Confirmed the project, unit breakdown, affordability, funding, land-use approvals, and construction status. Corrected the application instructions, restored a missing HPD credit, and replaced a dead Council transcript link.
+  notes: Confirmed the project, unit mix, income limits, financing, approvals, and construction status. Narrowed an affordability-credit claim, added Community Board 16’s former chair, replaced a dead Council source, and shortened the body to the required length.
 source_key: nyc-mayor-2025-09-most-pro-housing-administration-in-city-history-mayor-adams-gi
 ---
 
-A new building is going up on a vacant city-owned lot at 366 Rockaway Avenue in Brownsville, Brooklyn. It will contain 283 homes: 282 income-restricted rental apartments and one superintendent’s unit. The rentals range from studios to three-bedrooms for households earning 30% to 70% of area median income. In 2025, that was $43,740 to $102,060 for a family of three. Forty-three apartments are set aside for formerly homeless households. The building will also have a 28,000-square-foot community arts center.
+A building is going up on a vacant city-owned lot at 366 Rockaway Avenue in Brownsville. It will have 283 homes: 282 income-restricted rentals and one superintendent’s unit. Apartments range from studios to three-bedrooms for households at 30% to 70% of area median income—$43,740 to $102,060 for a family of three under 2025 limits. Forty-three apartments are for formerly homeless households. A 28,000-square-foot community arts center is included.
 
-Most apartments will be offered through a city housing lottery, generally through NYC Housing Connect. The 43 apartments set aside for formerly homeless households will be filled through Department of Homeless Services referrals. The building is expected to be finished in December 2027.
+No application date has been announced. Affordable-housing lotteries are posted on NYC Housing Connect. The 43 formerly homeless units will be filled through Department of Homeless Services referrals. Completion is expected in December 2027.
 
-The project grew out of the city’s Brownsville Plan. In 2018, HPD, led by Commissioner Maria Torres-Springer, selected the developers through a competitive process. Council Member Darlene Mealy pushed HPD to remove a planned 80%-of-AMI tier, keeping every income-restricted apartment at or below 70% of AMI. Former Council Member Alicka Ampry-Samuel provided $2 million in Council capital money, and Brooklyn Borough President Antonio Reynoso provided $1 million.
+The project grew from the Brownsville Plan. HPD selected the developers in 2018 under Commissioner Maria Torres-Springer. During land-use review, Community Board 16 sought to drop a planned 80%-of-AMI tier. Board chair Genese Morgan and Council Member Darlene Mealy worked with the development team; the final project caps every income-restricted apartment at 70% of AMI. Rafael Salamanca and Kamillah Hanks sponsored the Council’s approval resolutions. Former Council Member Alicka Ampry-Samuel provided $2 million, and Brooklyn Borough President Antonio Reynoso $1 million.
 
-Financing closed in July 2025. HPD, then led by Acting Commissioner Ahmed Tigani, and the Housing Development Corporation, led by Eric Enderlin, provided $88.1 million in housing subsidies. The Department of Cultural Affairs under Laurie Cumbo provided $8.2 million for the arts center; Empire State Development under Hope Knight and NYSERDA under Doreen Harris also funded the project. Mayor Eric Adams’s administration brought the city financing to closing, and construction began that month.
+Financing closed July 10, 2025. HPD under Acting Commissioner Ahmed Tigani and HDC under Eric Enderlin provided $88.1 million in housing subsidies. Cultural Affairs under Laurie Cumbo added $8.2 million for the arts center; Empire State Development under Hope Knight and NYSERDA under Doreen Harris also funded it. Mayor Eric Adams’s administration brought the city financing to closing, and construction began that month.

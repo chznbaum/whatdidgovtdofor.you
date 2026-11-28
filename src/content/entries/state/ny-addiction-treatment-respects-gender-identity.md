@@ -12,15 +12,15 @@ action:
 topics:
   - health
   - rights
-who_benefits: LGBTQ New Yorkers seeking help for a substance use disorder in the more than 1,700 prevention, treatment, harm reduction and recovery programs the state's addiction agency oversees.
+who_benefits: LGBTQ New Yorkers seeking addiction services in the OASAS system, which oversees approximately 1,700 prevention, treatment, harm reduction and recovery programs.
 impact:
-  - figure: 1,700+
-    label: programs overseen by New York's addiction agency, which must protect this right
-  - figure: 731,000
+  - figure: ~1,700
+    label: programs in the addiction system OASAS oversees
+  - figure: 731,000+
     label: people a year served by programs in the state's addiction system
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: brad-hoylman-sigal
     role: sponsored
@@ -72,20 +72,26 @@ sources:
     publisher: Office of the Governor of New York
     url: https://www.governor.ny.gov/news/ahead-annual-nyc-pride-march-governor-hochul-signs-nation-leading-legislation-protect-and
     date: 2023-06-25
-  - title: About OASAS
+  - title: NYS OASAS to Air Special Program Highlighting Personal Stories of New Yorkers and Their Families Impacted by Addiction, and Ongoing Work to Support Services
     publisher: New York State Office of Addiction Services and Supports
-    url: https://oasas.ny.gov/about
+    url: https://apps.cio.ny.gov/apps/mediacontact/public/view.cfm?backButton=&parm=6FF7C703-C1DF-309D-B50217B0500A1961
+    date: 2026-03-05
 featured: false
 verification:
   writer:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the law, sponsors, roll calls, effective date, and current status. Corrected the program and people-served figures to match OASAS’s qualifiers and replaced a source that no longer displays those figures.
 source_key: ny-gov-ahead-annual-nyc-pride-march-governor-hochul-signs-nation-leading-legislation-protect-and
 ---
 
-If you're getting help for drug or alcohol use in New York, you have a legal right to services based on your gender identity, gender expression and sexual orientation. The law defines gender identity broadly: how you identify, look and act, whatever sex you were assigned at birth. The state's Office of Addiction Services and Supports must make sure patients can use this right across the system it oversees, which includes more than 1,700 prevention, treatment, harm reduction and recovery programs.
+If you're getting help for drug or alcohol use in New York, you have a legal right to services based on your gender identity, gender expression and sexual orientation. The law defines gender identity broadly: how you identify, look and act, whatever sex you were assigned at birth. The state's Office of Addiction Services and Supports must make sure patients can use this right across the system it oversees, which includes approximately 1,700 prevention, treatment, harm reduction and recovery programs.
 
 You don't need to apply. The right is written into the patient protections in the state's Mental Hygiene Law, and it took effect 30 days after signing, in July 2023.
 

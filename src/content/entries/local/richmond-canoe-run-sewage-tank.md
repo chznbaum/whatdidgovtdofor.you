@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
+    date: 2026-11-28
   verdict: pass
-  notes: Confirmed the ordinance, grant agreement, impact figures, 9–0 adoption, funding credits, project budget, and latest publicly available procurement status. The entry accurately notes that no status evidence newer than August 2026 was found.
+  notes: Confirmed the ordinance, 9–0 adoption, grant agreement, appropriations, project figures, credited roles, and current procurement status. No public status evidence newer than August 2026 was found.
 source_key: richmond-ord-2025-223
 ---
 

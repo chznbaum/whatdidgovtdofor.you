@@ -17,8 +17,12 @@ impact:
   - figure: "3"
     label: medical references that qualify an abortion drug for required coverage
 status:
-  state: in-effect
-  as_of: 2026-11-26
+  state: under-threat
+  as_of: 2026-11-28
+  note: The law remains in effect, but on March 19, 2026, the U.S. Department of Health and Human Services' Office for Civil Rights, led by Paula M. Stannard (NP), opened an investigation into New York and 12 other states, alleging their abortion-coverage mandates may violate the federal Weldon Amendment.
+  by:
+    - paula-stannard
+  source: https://apnews.com/article/abortion-investigation-weldon-amendment-hhs-trump-ef31c81d25b7f38831258098d6c9e516
 credit:
   - official: kathy-hochul
     role: proposed
@@ -48,12 +52,21 @@ sources:
   - title: Reproductive rights
     publisher: New York State Attorney General
     url: https://ag.ny.gov/reproductivehealth
+  - title: Trump administration launches investigation of states that mandate health insurance covers abortion
+    publisher: Associated Press
+    url: https://apnews.com/article/abortion-investigation-weldon-amendment-hhs-trump-ef31c81d25b7f38831258098d6c9e516
+    date: 2026-03-19
 verification:
   writer:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the enacted language, effective date, vote, coverage scope, impact figure, and Hochul’s role. Updated the status because a federal investigation now threatens New York’s abortion-coverage mandate.
 source_key: ny-gov-governor-hochul-announces-major-actions-strengthen-abortion-protections-and-access-part-fy
 ---
 
@@ -61,4 +74,4 @@ If your health plan is regulated by New York State, it has to cover any drug pre
 
 This matters because one common method, misoprostol on its own, is used off-label for abortion, and federal lawsuits have threatened mifepristone's FDA approval. Under New York's law, your coverage doesn't depend on how those fights turn out. The same budget also protected prescribers: insurers can't charge them more for malpractice coverage, or drop them, for prescribing these drugs off-label or without FDA approval.
 
-Gov. Kathy Hochul announced the plan in April 2023 and put it in that year's state budget. The Senate passed the health budget bill 41–21 on May 1, 2023, and the Assembly passed it the same day. Hochul signed it on May 3, and the rule is still in effect.
+Gov. Kathy Hochul announced the plan in April 2023 and put it in that year's state budget. The Senate passed the health budget bill 41–21 on May 1, 2023, and the Assembly passed it the same day. Hochul signed it on May 3. The law remains in effect, but the federal HHS Office for Civil Rights opened an investigation into New York's abortion-coverage mandate in March 2026.

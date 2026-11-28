@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
+    date: 2026-11-28
   verdict: pass
-  notes: Confirmed the contract, funding, unanimous vote, credited chair and party, project completion, conveyance, and continuing operation against the official meeting record, [county report](https://www.goochlandva.us/DocumentCenter/View/6958/DPU-Annual-Report---FY20pdf), and current water-system records. No rollback or cancellation was found.
+  notes: Confirmed the contract, figures, unanimous vote, credited chair and party, completion, and conveyance against the official records. EPA’s October 2026 data still lists Crozier active, and no rollback or cancellation was found.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

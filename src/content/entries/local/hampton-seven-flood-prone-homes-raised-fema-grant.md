@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
+    date: 2026-11-28
   verdict: pass
-  notes: Confirmed the council action, funding split, homeowner costs, credit, and cautious status. The newer 2026 Hampton DR-4512 award is a separate subaward and does not supersede this project’s subaward 14S record.
+  notes: Confirmed the council action, funding arithmetic, seven-versus-eight discrepancy, homeowner costs, credit, and current cautious status. No later completion, cancellation, repeal, court block, or funding termination was found.
 source_key: hampton-24-0158
 ---
 

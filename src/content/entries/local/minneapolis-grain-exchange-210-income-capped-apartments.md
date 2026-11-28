@@ -21,9 +21,9 @@ impact:
     label: maximum principal of the city's pay-as-you-go TIF note
 status:
   state: phasing-in
-  as_of: 2026-09-22
-  note: The latest specific update found, dated Sept. 22, said Sherman Associates was expected to close soon on financing. No later source confirmed that construction had started.
-  source: https://www.startribune.com/minneapolis-st-paul-seeing-early-success-with-downtown-office-spaces-converted-to-housing/601877119
+  as_of: 2026-11-12
+  note: A Nov. 12 report said the Grain Exchange coworking space was closing in advance of Sherman Associates' redevelopment. No source found through Nov. 28 confirmed that financing had closed or construction had started.
+  source: https://www.startribune.com/a-90-million-bet-on-protein-powders-staying-power/601916556
 credit:
   - official: jamal-osman
     role: sponsored
@@ -88,6 +88,10 @@ sources:
     publisher: Minnesota Star Tribune
     url: https://www.startribune.com/minneapolis-st-paul-seeing-early-success-with-downtown-office-spaces-converted-to-housing/601877119
     date: 2026-09-22
+  - title: A $90 million bet on protein powder’s staying power
+    publisher: Minnesota Star Tribune
+    url: https://www.startribune.com/a-90-million-bet-on-protein-powders-staying-power/601916556
+    date: 2026-11-12
 featured: false
 verification:
   writer:
@@ -97,15 +101,15 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
-  verdict: pass
-  notes: Confirmed the financing, unit counts, roll call, credits, parties, and current status against the official record, the [project narrative](https://content.govdelivery.com/attachments/MPLS/2026/07/02/file_attachments/3703133/Grain%20Exchange%2090%20LIHTC%20Project%20Narrative%202026.05.pdf), and [later reporting](https://www.startribune.com/minneapolis-st-paul-seeing-early-success-with-downtown-office-spaces-converted-to-housing/601877119). The borrower—not Minneapolis—repays the housing revenue bonds, while the TIF note is paid from the project’s new property-tax increment; no later source confirmed cancellation or construction starting.
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the financing, unit counts, credits, roll call, parties, and project status. Updated the status with a Nov. 12 report and clarified that the housing bonds are not backed by city taxes.
 source_key: minneapolis-lims-2026-00693-2026-07-16
 ---
 
 Minneapolis is helping convert part of the historic Grain Exchange, the office complex at 4th Street and 4th Avenue South near City Hall, into 232 apartments. Under the city's plan, 210 of them will be for households earning no more than 60% of the area median income, and the other 22 will rent at market rates. The developer, Sherman Associates, calls it a $120 million project that will also keep office, retail and event space in the buildings.
 
-The City Council approved three pieces of financing. It authorized up to $39 million in tax-exempt housing revenue bonds for the project. It adopted a tax increment financing plan that creates a housing district for the site. And it approved a pay-as-you-go note of up to $1.775 million, which is paid from the new property taxes the project brings in.
+The City Council approved three pieces of financing. It authorized up to $39 million in tax-exempt housing revenue bonds for the project. The bonds are repaid from project revenue and are not backed by the city's taxing power. The council also adopted a tax increment financing plan that creates a housing district for the site and approved a pay-as-you-go note of up to $1.775 million, which is paid from the new property taxes the project brings in.
 
 The apartments still have to be built. When they open, renters will need to meet the income limits to get one of the 210 income-capped units.
 

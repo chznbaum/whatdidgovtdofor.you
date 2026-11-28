@@ -20,12 +20,9 @@ impact:
   - figure: "42"
     label: Midtown blocks where housing had largely been barred
 status:
-  state: under-threat
-  as_of: 2025-12-16
-  note: Midtown South Community Council filed a lawsuit in December 2025 seeking to annul the rezoning and require a supplemental environmental review.
-  by:
-    - midtown-south-community-council
-  source: https://www.amny.com/news/lawsuit-midtown-south-rezoning-environmental/
+  state: in-effect
+  as_of: 2026-11-28
+  source: https://www.law.com/newyorklawjournal/2026/11/25/manhattan-judge-rejects-green-amendment-challenge-to-landmark-midtown-south-rezoning-plan/
 credit:
   - official: keith-powers
     role: championed
@@ -142,7 +139,7 @@ votes:
         vote: yes
       - official: susan-zhuang
         vote: yes
-    source: https://legistar.council.nyc.gov/View.ashx?G=2FD004F1-D85B-4588-A648-0A736C77D6E3&GUID=199838D6-816A-408F-BE23-895EB27F610A&ID=1330969&M=M
+    source: https://nyc.legistar1.com/nyc/meetings/2025/8/21806_M_City_Council_25-08-14_Meeting_Minutes.pdf
 sources:
   - title: Amidst Housing Crisis, NYC Council Approves Midtown South Mixed-Use Plan and Other Projects That Will Deliver Over 10,000 New Homes
     publisher: New York City Council
@@ -162,7 +159,7 @@ sources:
     date: 2025-08-14
   - title: Meeting Minutes of the New York City Council
     publisher: New York City Council
-    url: https://legistar.council.nyc.gov/View.ashx?G=2FD004F1-D85B-4588-A648-0A736C77D6E3&GUID=199838D6-816A-408F-BE23-895EB27F610A&ID=1330969&M=M
+    url: https://nyc.legistar1.com/nyc/meetings/2025/8/21806_M_City_Council_25-08-14_Meeting_Minutes.pdf
     date: 2025-08-14
   - title: Mandatory Inclusionary Housing fact sheet
     publisher: NYC Department of Housing Preservation and Development
@@ -172,10 +169,10 @@ sources:
     publisher: NYC Department of City Planning
     url: https://zr.planning.nyc.gov/recently-adopted/midtown-south-mixed-use-plan-n-250186-zrm
     date: 2025-08-14
-  - title: Local group looks to stall Midtown South Rezoning over environmental concerns
-    publisher: amNY
-    url: https://www.amny.com/news/lawsuit-midtown-south-rezoning-environmental/
-    date: 2025-12-16
+  - title: Manhattan Judge Rejects Green Amendment Challenge to Landmark Midtown South Rezoning Plan
+    publisher: New York Law Journal
+    url: https://www.law.com/newyorklawjournal/2026/11/25/manhattan-judge-rejects-green-amendment-challenge-to-landmark-midtown-south-rezoning-plan/
+    date: 2026-11-25
 verification:
   writer:
     model: claude-opus-5-5
@@ -184,9 +181,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
-  verdict: pass
-  notes: Confirmed the rezoning, housing projections, affordability rules, adoption date, sponsors, 44–0 roll call, and credited roles. The December 16, 2025 lawsuit report remains the latest confirmable status evidence.
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the rezoning, projections, affordability rules, credited roles, and 44–0 roll call. Updated the status after the court rejected the challenge and repaired the dead minutes link.
 source_key: nyc-mayor-2025-08-most-pro-housing-administration-in-city-history-mayor-adams-cel0
 ---
 

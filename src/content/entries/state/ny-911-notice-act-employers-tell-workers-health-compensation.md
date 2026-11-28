@@ -1,6 +1,6 @@
 ---
-title: Worked near Ground Zero after 9/11? Your employer must tell you about aid
-dek: Under New York's 9/11 Notice Act, employers must tell current and former workers who were in Lower Manhattan or nearby Brooklyn after the attacks that they may qualify for free 9/11 health care and federal compensation. The rules took effect in June 2025.
+title: Worked near Ground Zero? Your employer must try to tell you about aid
+dek: New York's 9/11 Notice Act requires employers, where practicable, to alert current and former workers from Lower Manhattan or nearby Brooklyn after the attacks that they may qualify for no-cost 9/11 health care or federal compensation. The rules took effect in June 2025.
 level: state
 jurisdiction: ny
 places:
@@ -10,19 +10,19 @@ action:
   name: 9/11 Notice Act
   identifier: Chapter 364 of 2023 (S2946B / A75B)
   date: 2023-09-11
-  effective: 2025-06-04
+  effective: 2024-06-07
 topics:
   - health
   - work
-who_benefits: People who worked in Lower Manhattan or nearby parts of Brooklyn during and in the months after the Sept. 11 attacks, such as office, restaurant and retail workers. The bill's sponsors estimate about 400,000 civilians were exposed to 9/11 toxins.
+who_benefits: Current and former office, restaurant, retail and other workers whom employers can identify as having worked in covered parts of Lower Manhattan or Brooklyn during the federal programs' eligible periods.
 impact:
   - figure: 400,000
-    label: civilians exposed to 9/11 toxins, by the sponsors' estimate
+    label: civilians exposed to 9/11 toxins, including workers, by sponsors' estimate
   - figure: $14.25 billion
     label: awarded by the federal 9/11 Victim Compensation Fund as of Sept. 2024
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: nader-sayegh
     role: sponsored
@@ -31,8 +31,8 @@ credit:
     role: sponsored
     note: Carried the bill in the Senate
   - official: hope-knight
-    role: implemented
-    note: Her agency, Empire State Development, wrote the 2025 rules and a free toolkit for employers
+    role: issued
+    note: Led Empire State Development when it issued the 2025 rules; her agency also designed the employer toolkit
   - official: kathy-hochul
     role: signed
 votes:
@@ -45,7 +45,7 @@ votes:
     date: 2023-06-08
     yes: 146
     no: 0
-    source: https://www.nysenate.gov/newsroom/press-releases/2023/brian-kavanagh/new-york-state-legislature-unanimously-passes-911
+    source: https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A00075&term=2023&Summary=Y&Actions=Y&Votes=Y&Memo=Y
 sources:
   - title: Senate Bill S2946B (2023-2024), 9/11 notice act
     publisher: New York State Senate
@@ -56,7 +56,7 @@ sources:
   - title: New York State Legislature unanimously passes 9/11 Notice Act to support forgotten victims
     publisher: Office of Sen. Brian Kavanagh
     url: https://www.nysenate.gov/newsroom/press-releases/2023/brian-kavanagh/new-york-state-legislature-unanimously-passes-911
-    date: 2023-06-08
+    date: 2023-06-22
   - title: Governor Hochul signs legislation to support 9/11 victims, first responders, and their loved ones
     publisher: Office of the Governor of New York
     url: https://www.governor.ny.gov/news/governor-hochul-signs-legislation-support-911-victims-first-responders-and-their-loved-ones-0
@@ -79,12 +79,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the enactment, both roll calls, impact figures, credits, final regulations, and current status. Qualified the notice duty, corrected the law’s effective date, and tightened the federal-benefit descriptions.
 source_key: ny-gov-governor-hochul-signs-legislation-support-911-victims-first-responders-and-their-loved-ones-0
 ---
 
-Many people who worked in Lower Manhattan after the Sept. 11 attacks breathed the same toxic dust as rescue crews, but most never signed up for the help they may be owed. Two federal programs exist for them: the World Trade Center Health Program, which provides free monitoring and treatment, and the September 11th Victim Compensation Fund, which pays people who got sick. More than 80% of first responders have registered. Only a small share of exposed civilians have.
+Many people who worked in Lower Manhattan after the Sept. 11 attacks were exposed to toxic dust but never signed up for help. Two federal programs may help. The World Trade Center Health Program offers eligible survivors a no-cost initial health evaluation and treatment for certified WTC-related conditions. The September 11th Victim Compensation Fund pays compensation for eligible 9/11-related physical conditions or death. By 2023, more than 80% of first responders had registered with the programs, while only a small share of exposed civilians had.
 
-New York's 9/11 Notice Act requires employers to tell their current and former workers about both programs. That covers anyone who worked in the affected area during and in the months after the attacks, such as office, restaurant and retail workers. Employers must send the notice by email, text, mail or fax "where practicable," and keep a copy for three years. Workers don't have to do anything to get the notice, but they must apply to the programs themselves. Empire State Development, the state agency that wrote the rules, also made a free toolkit for businesses.
+New York's final rules direct employers, where practicable, to notify current and former workers who worked in covered parts of Lower Manhattan or Brooklyn during the eligible periods that they may qualify for one or both programs. Exact place and time rules differ by program. Employers may send the notice by email, text, electronic message, mail or fax, and must keep a copy for at least three years. The rules set no deadline. Workers must apply to each federal program themselves. Empire State Development also made a free toolkit for employers.
 
-Assemblymember Nader Sayegh drafted the bill, and Sen. Brian Kavanagh carried it in the Senate. It passed both chambers without a single no vote: 62–0 in the Senate and 146–0 in the Assembly. Gov. Kathy Hochul signed it on Sept. 11, 2023. The state's final rules took effect on June 4, 2025.
+Assemblymember Nader Sayegh drafted the bill, and Sen. Brian Kavanagh carried it in the Senate. It passed without a no vote: 62–0 in the Senate and 146–0 in the Assembly. Gov. Kathy Hochul signed it on Sept. 11, 2023, and the law took effect on June 7, 2024. Empire State Development, led by Commissioner Hope Knight, issued the final rules, effective June 4, 2025.

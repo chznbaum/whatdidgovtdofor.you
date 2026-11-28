@@ -1,6 +1,6 @@
 ---
 title: Virginia won't cut Medicaid over new work rules before July 2027
-dek: Federal Medicaid work requirements start Jan. 1, 2027. Virginia chose a federal grace period, so through June 30, 2027, members who otherwise qualify won't lose coverage just for not meeting them.
+dek: Federal Medicaid work requirements start Jan. 1, 2027. Through June 30, Virginia won't deny otherwise eligible applicants or drop members solely for not meeting them.
 level: state
 jurisdiction: va
 action:
@@ -10,7 +10,7 @@ action:
   effective: 2027-01-01
 topics:
   - health
-who_benefits: Virginia adults covered by Medicaid expansion who fall under the new federal work requirements; state health leaders say about 300,000 of the 550,000 people added through expansion are at risk.
+who_benefits: Virginia Medicaid expansion applicants and members subject to the new federal work requirements; state health leaders say about 300,000 of the 550,000 people added through expansion are at risk.
 impact:
   - figure: 6 months
     label: extra time before failing the new work rules alone can end your Medicaid
@@ -18,8 +18,8 @@ impact:
     label: Virginia Medicaid expansion members state leaders say the work rules put at risk
 status:
   state: phasing-in
-  as_of: 2026-11-26
-  note: The grace period runs from Jan. 1, 2027, when the federal work requirements start, through June 30, 2027. Members still have to show they meet the requirements or qualify for an exemption, and after June 30, 2027, they can lose coverage if they don't.
+  as_of: 2026-11-28
+  note: The grace period runs from Jan. 1, 2027, when the federal work requirements start, through June 30, 2027. The state will still assess whether affected applicants and members meet the requirements or qualify for an exemption. After June 30, they can be denied coverage or lose it if they don't.
   source: https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130208-en.html
 credit:
   - official: abigail-spanberger
@@ -47,12 +47,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed Virginia’s opt-in, the six-month period, the 300,000 estimate, Spanberger’s role, and the current status. Clarified that the protection also covers applicants and that the state assesses compliance without necessarily requiring every person to submit additional proof.
 source_key: va-gov-1130208
 ---
 
-The federal law known as H.R. 1, or the One Big Beautiful Bill Act, makes many adults on Medicaid prove they work, study, volunteer, or join a work program, or that they qualify for an exemption. The rule starts Jan. 1, 2027. In Virginia, it hits people covered through Medicaid expansion. State health leaders say about 300,000 of the 550,000 people added through expansion are at risk.
+The federal law known as H.R. 1, or the One Big Beautiful Bill Act, makes many adults on Medicaid prove they work, study, volunteer, or join a work program, or that they qualify for an exemption. The rule starts Jan. 1, 2027. In Virginia, it applies to adults seeking or renewing Medicaid expansion coverage. State health leaders say about 300,000 of the 550,000 people added through expansion are at risk.
 
-In November 2026, federal Medicaid officials let states choose a grace period that runs through June 30, 2027. Virginia opted in. During those six months, if you otherwise qualify for Medicaid, you can't be turned down or dropped just because you didn't meet the work rules. You don't need to apply for this protection. You will still be asked to show that you meet the rules or qualify for an exemption, so it pays to answer the state's notices.
+In November 2026, federal Medicaid officials let states choose a grace period that runs through June 30, 2027. Virginia opted in. During those six months, if you otherwise qualify for Medicaid, you can't be turned down or dropped just because you didn't meet the work rules. You don't need to apply for this protection. The state will still check whether you meet the rules or qualify for an exemption, so answer its notices if it asks for information.
 
 Gov. Abigail Spanberger made the choice. The state says it is using the time to update its systems and help members get through the changes. The grace period delays coverage losses but doesn't prevent them: starting July 1, 2027, members who can't show they meet the rules or qualify for an exemption can lose coverage. Health and Human Resources Secretary Marvin Figueroa said the same thing, warning that delaying losses isn't the same as preventing them.

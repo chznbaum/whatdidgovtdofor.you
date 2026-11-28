@@ -85,9 +85,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
+    date: 2026-11-28
   verdict: pass
-  notes: Confirmed the grant, planned services and locations, 2027 target, licensing requirement, 9–0 vote, commissioner roster, lead credit, and current phasing-in status against the county minutes and cited sources. No later cancellation, funding cut, or launch was found.
+  notes: Confirmed the grant, planned services and locations, licensing requirement, 2027 target, 9–0 vote, commissioner roster and credit against the cited sources. No later launch, cancellation, funding cut or court action was found.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

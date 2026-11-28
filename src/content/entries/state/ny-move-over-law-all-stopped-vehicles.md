@@ -1,6 +1,6 @@
 ---
-title: Drivers must move over for any car stopped on a New York highway
-dek: Since March 27, 2024, New York's Move Over Law covers every vehicle stopped on a highway or parkway shoulder, not just police, ambulances, tow trucks and work crews. Passing drivers must change lanes or slow down.
+title: Drivers must move over for any car stopped on New York freeways
+dek: Since March 27, 2024, New York's Move Over Law covers every vehicle stopped on the shoulder of a parkway or controlled-access highway, not just police, ambulances, tow trucks and work crews. Passing drivers must change lanes when safe or slow down.
 level: state
 jurisdiction: ny
 action:
@@ -11,15 +11,15 @@ action:
   effective: 2024-03-27
 topics:
   - safety
-who_benefits: Anyone stopped on the shoulder of a New York highway or parkway, such as a driver with a flat tire or a breakdown, and their passengers.
+who_benefits: Anyone stopped on the shoulder of a New York parkway or controlled-access highway, such as a driver with a flat tire or breakdown, and their passengers.
 impact:
   - figure: "37"
     label: people killed outside disabled vehicles in New York from 2016 to 2020
   - figure: March 27, 2024
-    label: when the law began covering every stopped vehicle
+    label: when all stopped vehicles on parkways and controlled-access roads became covered
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: lea-webb
     role: sponsored
@@ -27,6 +27,32 @@ credit:
   - official: ken-zebrowski
     role: sponsored
     note: Sponsored the Assembly bill
+  - official: timothy-kennedy
+    role: cosponsored
+  - official: william-colton
+    role: cosponsored
+  - official: aileen-gunther
+    role: cosponsored
+  - official: donna-lupardo
+    role: cosponsored
+  - official: steven-otis
+    role: cosponsored
+  - official: amy-paulin
+    role: cosponsored
+  - official: angelo-santabarbara
+    role: cosponsored
+  - official: taylor-darling
+    role: cosponsored
+  - official: marianne-buttenschon
+    role: cosponsored
+  - official: edward-braunstein
+    role: cosponsored
+  - official: vivian-cook
+    role: cosponsored
+  - official: deborah-glick
+    role: cosponsored
+  - official: kimberly-jean-pierre
+    role: cosponsored
   - official: kathy-hochul
     role: signed
 votes:
@@ -67,12 +93,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the enactment and effective dates, both unanimous roll calls, impact figure, credited lead sponsors, and current status. Narrowed the wording to the roads the statute actually covers and added the bill’s named cosponsors.
 source_key: ny-gov-governor-hochul-takes-action-improve-traffic-safety-and-protect-new-yorkers
 ---
 
-If your car breaks down and you pull onto the shoulder of a New York highway or parkway, the law now protects you the same way it protects a police car or a tow truck. Drivers coming up behind you must take care to avoid hitting you: moving out of the lane next to the shoulder when it's safe, or slowing down when it isn't. You don't have to do anything to be covered.
+If your car breaks down and you pull onto the shoulder of a New York parkway or controlled-access highway, the law now protects you the same way it protects a police car or a tow truck. Drivers coming up behind you must take care to avoid hitting you: moving out of the lane next to the shoulder when it's safe, or slowing down when it isn't. You don't have to do anything to be covered.
 
-New York's Move Over Law began in 2010 to protect emergency vehicles and was later widened to cover hazard vehicles, highway work crews and tow trucks. Ordinary drivers stopped on the shoulder were left out, even though 37 people were killed outside disabled vehicles in New York from 2016 to 2020.
+New York's Move Over Law began in 2010 to protect emergency vehicles and was later widened to cover hazard vehicles, highway work crews and tow trucks. Ordinary drivers stopped on those roads were left out, even though 37 people were killed outside disabled vehicles in New York from 2016 to 2020.
 
 Sen. Lea Webb sponsored the bill in the Senate, working with AAA to improve it, and Assemblymember Ken Zebrowski carried it in the Assembly. It passed both houses without a single no vote, 61–0 in the Senate and 146–0 in the Assembly. Gov. Kathy Hochul signed it on September 29, 2023, and it took effect 180 days later, on March 27, 2024.

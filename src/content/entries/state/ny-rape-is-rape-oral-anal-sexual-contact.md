@@ -31,6 +31,12 @@ credit:
   - official: aravella-simotas
     role: championed
     note: Original Assembly sponsor; worked on the bill for more than a decade
+  - official: carl-heastie
+    role: championed
+    note: Championed and helped pass the bill in the Assembly year after year
+  - official: andrea-stewart-cousins
+    role: championed
+    note: Made the bill a priority in the Senate
   - official: lydia-cuomo
     role: championed
     note: Survivor who told lawmakers her story and pushed for the change
@@ -80,12 +86,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the enacted text, chapter amendment, both roll calls, and current Penal Law. Corrected the old-law terminology and added two legislative champions named by the official signing coverage.
 source_key: ny-gov-governor-hochul-signs-legislation-protect-survivors-hold-perpetrators-accountable-rape
 ---
 
-Under New York law, rape used to mean only vaginal penetration by a penis. Forcing someone into oral or anal sex was charged as a different crime, and other forced penetration was called "sexual abuse." Prosecutors also had to prove penetration. That left many survivors, including men and LGBTQ people, unable to see what happened to them charged as rape.
+Under New York law, rape used to mean only vaginal penetration by a penis. Forced oral or anal sex was charged as a different crime called a "criminal sexual act." Prosecutors had to prove vaginal penetration to bring a rape charge. That left many survivors, including men and LGBTQ people, unable to see what happened to them charged as rape.
 
 This law changes the definition. Rape now covers forced vaginal, oral and anal sexual contact, and it no longer requires proof of penetration. It applies to assaults committed on or after September 1, 2024. Survivors don't need to apply for anything: prosecutors can bring rape charges under the new definition, and help such as free forensic exams is available whether or not a crime is reported.
 
-Assemblymember Aravella Simotas first carried the bill and worked on it for more than a decade. Survivor Lydia Cuomo told lawmakers her story and pushed for the change, and the bill passed the Assembly 11 times before it became law. Assemblymember Catalina Cruz carried the final version, which passed the Assembly 129–12 in February 2023. Sen. Brad Hoylman-Sigal sponsored it in the Senate, where it passed 58–4 that June with most members of both parties voting yes. Gov. Kathy Hochul signed it on January 30, 2024, along with Hoylman-Sigal's amendment that set the start date.
+Assemblymember Aravella Simotas first carried the bill and worked on it for more than a decade. Survivor Lydia Cuomo told lawmakers her story and pushed for the change, and the bill passed the Assembly 11 times before it became law. Assemblymember Catalina Cruz carried the final version, while Assembly Speaker Carl Heastie championed it year after year. Sen. Brad Hoylman-Sigal sponsored it in the Senate, and Majority Leader Andrea Stewart-Cousins made it a priority there. The final version passed the Assembly 129–12 in February 2023 and the Senate 58–4 that June, with most members of both parties voting yes. Gov. Kathy Hochul signed it on January 30, 2024, along with Hoylman-Sigal's amendment that set the start date.

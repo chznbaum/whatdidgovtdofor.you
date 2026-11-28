@@ -1,6 +1,6 @@
 ---
-title: New York helps adults with cystic fibrosis pay for care and premiums
-dek: A 2023 law brought back New York's Adult Cystic Fibrosis Assistance Program, which the state cut in 2020. Since 2024, insured adults with CF can get grants toward drugs, devices, care, and insurance premiums.
+title: New York created grants to help adults with cystic fibrosis pay for care
+dek: A 2023 law revived New York's program for insured adults with cystic fibrosis. It reimbursed more than 50 people after reopening in March 2024, but contracting delays have repeatedly stopped enrollment; in November 2026, patients were still waiting to submit claims and be paid.
 level: state
 jurisdiction: ny
 action:
@@ -8,7 +8,7 @@ action:
   name: Chapter 769 of the Laws of 2023 (Adult Cystic Fibrosis Assistance Program)
   identifier: S6521 / A3089 (2023); amended by Chapter 31 of 2024 (A8515)
   date: 2023-12-22
-  effective: 2024-03-04
+  effective: 2024-03-01
 topics:
   - health
   - costs
@@ -19,10 +19,10 @@ impact:
   - figure: 12 months
     label: length of each assistance grant before you renew
 status:
-  state: in-effect
-  as_of: 2026-11-26
-  note: The program law is set to expire March 31, 2027 unless lawmakers extend it again. Bills to extend it to 2030 (S3320/A3674) are still in committee.
-  source: https://www.nysenate.gov/legislation/laws/PBH/2795
+  state: phasing-in
+  as_of: 2026-11-28
+  note: The 2026–27 state budget includes $388,000 for the program, but as of Nov. 20, 2026, patients were still waiting to submit claims and receive reimbursements amid delayed state nonprofit contracts and payments. The law expires March 31, 2027; S3320/A3674 to extend it to 2030 remained in committee.
+  source: https://www.wxxinews.org/text/new-york-public-news-network/2026-11-20/hochul-reviewing-legislation-aimed-at-speeding-up-state-payments-to-nonprofits
 credit:
   - official: kevin-thomas
     role: sponsored
@@ -67,10 +67,17 @@ sources:
     publisher: HealthWell Foundation
     url: https://www.healthwellfoundation.org/story/new-york-state-department-of-health-selects-healthwell-foundation-subsidiary-to-administer-its-adult-cystic-fibrosis-assistance-program/
     date: 2024-03-04
-  - title: NY State chooses administrator for CF medical costs aid program
-    publisher: Cystic Fibrosis News Today
-    url: https://cysticfibrosisnewstoday.com/news/ny-state-chooses-administrator-cf-medical-costs-aid-program/
-    date: 2024-03-07
+  - title: CF Foundation Thanks Legislators for Supporting New York's Adult Cystic Fibrosis Assistance Program
+    publisher: Cystic Fibrosis Foundation
+    url: https://www.cff.org/statements/2025-03/cf-foundation-thanks-legislators-supporting-ny-acfap
+    date: 2025-03-07
+  - title: New York State Fiscal Year 2027 Budget Summary
+    publisher: New York State Assembly Ways and Means Committee
+    url: https://www.assembly.state.ny.us/Reports/WAM/2026summary_changes/summary_2026.pdf
+  - title: Legislation aimed at speeding up state payments to nonprofits awaits Hochul's review
+    publisher: WXXI News
+    url: https://www.wxxinews.org/text/new-york-public-news-network/2026-11-20/hochul-reviewing-legislation-aimed-at-speeding-up-state-payments-to-nonprofits
+    date: 2026-11-20
   - title: Senate Bill S3320 (2025), extending the program to 2030
     publisher: New York State Senate
     url: https://www.nysenate.gov/legislation/bills/2025/S3320
@@ -79,12 +86,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the law, amendment, sponsors, roll calls, eligibility rules, funding, and sunset. Updated the entry because the program has repeatedly stopped accepting claims and was not reliably operating as of November 2026.
 source_key: ny-gov-governor-hochul-takes-action-protect-public-health-signs-legislative-package-support-patients
 ---
 
-Cystic fibrosis is a rare genetic disease that damages the lungs and digestive system. Treatment is expensive, even for people with good insurance. New York's Adult Cystic Fibrosis Assistance Program helps cover what insurance leaves behind: copays for prescription drugs and devices, medical and behavioral health care, and premiums for medical, vision, and dental plans.
+Cystic fibrosis is a rare genetic disease that damages the lungs and digestive system. When enrollment and funding are available, New York's Adult Cystic Fibrosis Assistance Program helps cover costs that insurance leaves behind, including prescription drug and device copays, medical and behavioral health care, and premiums for medical, vision, and dental plans.
 
-To qualify, you must be 21 or older, have a CF diagnosis and be in treatment, and have lived in New York for at least 12 months in a row. You need private insurance or Medicare, can't be eligible for Medicaid, and must keep your coverage while you get help. Grants run for 12 months. To apply, call HWF Direct, the nonprofit administrator the state Health Department chose in 2024, at 1-855-226-2295 on weekdays.
+To qualify, you must be 21 or older, have a CF diagnosis and be in treatment, and have lived in New York for at least 12 months in a row. You need private insurance or Medicare, cannot be eligible for Medicaid, and must keep your coverage while receiving help. Grants run for 12 months, but payment depends on available funding. HWF Direct administers the program; when enrollment is open, applicants start by calling 1-855-226-2295 on weekdays.
 
-The program helped adults with CF for years until the 2020–21 state budget eliminated it. Sen. Kevin Thomas and Assemblymember Stacey Pheffer Amato carried the bill that brought it back. It passed the Senate 61–0, and Gov. Kathy Hochul signed it on Dec. 22, 2023. A follow-up law in early 2024 turned it into a grant program run by an outside administrator. It depends on yearly state funding, and the current law runs out on March 31, 2027 unless lawmakers extend it.
+The program operated for years before the 2020–21 state budget eliminated it. Sen. Kevin Thomas and Assemblymember Stacey Pheffer Amato carried the bill that restored it, and Gov. Kathy Hochul signed it on Dec. 22, 2023. Enrollment opened for March 2024 and briefly reopened in February 2025, but contracting delays repeatedly interrupted access. The 2026–27 budget provides $388,000, yet patients were still waiting to submit claims and receive reimbursements in November 2026. The law expires March 31, 2027 unless lawmakers extend it.
