@@ -51946,11 +51946,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-12-mayor-adams-rolls-out-promise-nyc-provide-childcare-assistance-low-income-families-with": {
-  "decision": "error",
-  "reason": "Error: src/content/entries/local/nyc-promise-nyc-child-care-undocumented-children.md already exists",
+  "decision": "skip",
+  "reason": "This duplicates an existing entry: nyc-mayor-2022-12-el-alcalde-adams-lanza-promise-nyc-para-brindar-asistencia-con-cuidado-infantil-familias-de (\"NYC helps low-income families pay child care for undocumented kids\") already covers the Spanish-language version of this same Dec. 14, 2022 Promise NYC announcement.",
   "impact": 3,
-  "date": "2026-11-26",
-  "attempts": 1
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-12-mayor-adams-chancellor-banks-historic-investment-preschool-special-education": {
   "decision": "drafted",
@@ -54978,10 +54977,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-08-mayor-adams-department-consumer-worker-protection-settlement-chipotle-mexican": {
-  "decision": "promising",
-  "reason": "triage: $20M back pay to 13,000 workers",
+  "decision": "drafted",
+  "reason": "A city enforcement settlement that pays about 13,000 hourly Chipotle workers in NYC up to $20 million for scheduling and sick-leave violations is money in workers' pockets. No existing entry covers it.",
+  "file": "src/content/entries/local/nyc-chipotle-workers-20-million-settlement.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "us-law-117-167": {
   "decision": "skip",
@@ -55330,10 +55330,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-08-mayor-adams-signs-legislation-guaranteeing-access-safe-affordable-abortion-new-york-city": {
-  "decision": "promising",
-  "reason": "triage: Signed package: free medication abortion, protections",
+  "decision": "drafted",
+  "reason": "Int. 507-A (Local Law 78 of 2022), part of the abortion package Adams signed on Aug. 12, 2022, requires city health clinics to give medication abortion at no cost. It is in effect at four clinics, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-free-abortion-pills-city-sexual-health-clinics.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "ny-2021-a9423": {
   "decision": "skip",
@@ -55378,10 +55379,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-08-mayor-adams-flips-switch-turns-speed-cameras-24-7": {
-  "decision": "promising",
-  "reason": "triage: speed cameras on 24/7, safety gain",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2021-s5602, \"NYC school-zone speed cameras now catch speeders 24/7\": that entry covers the 2022 state law that let the cameras run around the clock, and this release is the city switching them on under that same law.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-07-emergency-executive-order-154": {
   "decision": "skip",
@@ -55432,10 +55433,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-07-mayor-adams-governor-hochul-construction-begin-189-million-affordable-supportive": {
-  "decision": "promising",
-  "reason": "triage: funded affordable supportive housing construction",
+  "decision": "drafted",
+  "reason": "City and state financing built 326 income-restricted homes in Morris Heights, 200 of them supportive apartments for formerly homeless adults, and the building opened in October 2025.",
+  "file": "src/content/entries/local/nyc-starhill-326-affordable-supportive-homes-morris-heights.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-07-mayor-adams-releases-homeowner-handbook-comprehensive-guide-help-new-yorkers-protect-maintain": {
   "decision": "skip",
@@ -56628,16 +56630,17 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-07-mayor-adams-city-expansion-mental-health-helpline-nyc-well-strengthening-foundation": {
-  "decision": "promising",
-  "reason": "triage: Funded expansion of crisis helpline",
+  "decision": "drafted",
+  "reason": "The state put $10.8 million into adding counselors and peer staff to NYC Well, the city's free crisis line, raising how many contacts it could take by nearly 20% when 988 launched; the line still runs today as NYC 988.",
+  "file": "src/content/entries/local/nyc-well-crisis-line-expansion-988-launch.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-07-mayor-adams-first-section-east-side-coastal-resiliency-project-completed-asser-levy": {
-  "decision": "promising",
-  "reason": "triage: Completed flood protection section",
+  "decision": "skip",
+  "reason": "This is a 2022 milestone (Asser Levy Playground reopening) in the East Side Coastal Resiliency project, which the site already covers in nyc-mayor-2024-10-mayor-adams-completes-first-section-east-side-coastal-resiliency-project-taking-steps-to (\"The Lower East Side is getting a 2.4-mile barrier against storm surge\"), so it's a duplicate.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-07-mayor-adams-governor-hochul-agreement-financial-framework-support": {
   "decision": "skip",
@@ -56724,10 +56727,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-07-mayor-adams-celebrates-city-council-passage-resilient-edgemere-community-plan": {
-  "decision": "promising",
-  "reason": "triage: Council-passed plan with housing and resiliency; check costs",
+  "decision": "drafted",
+  "reason": "The City Council approved the Resilient Edgemere rezoning on July 14, 2022. It makes room for about 530 affordable homes on city land, at least 35% of them for sale, and limits building in the most flood-prone blocks; no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-edgemere-rezoned-530-affordable-homes-flood-limits.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-07-mayor-adams-phase-one-nyc-ferry-forward-vision-more-equitable-accessible": {
   "decision": "skip",
@@ -56832,10 +56836,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-07-mayor-adams-chancellor-banks-kickoff-2022-free-summer-meals-program": {
-  "decision": "promising",
-  "reason": "triage: Free summer meals for kids; seasonal program kickoff",
+  "decision": "drafted",
+  "reason": "The city served free breakfast and lunch to anyone 18 or younger at more than 300 NYC sites in summer 2022, about 6 million meals in all. Sources confirm the scope, the USDA funding and the meal count, and the site already carries yearly summer-meal entries for other places.",
+  "file": "src/content/entries/local/nyc-free-summer-meals-2022.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "us-eo-14076": {
   "decision": "skip",
@@ -57267,10 +57272,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-06-mayor-adams-turn-new-york-city-s-speed-cameras-24-7-august-1-following-month-long-public": {
-  "decision": "promising",
-  "reason": "triage: Ordered 24/7 speed cameras, safety gain",
+  "decision": "skip",
+  "reason": "This duplicates existing entry ny-2021-s5602 (\"NYC school-zone speed cameras now catch speeders 24/7\"): S5602B, signed June 24, 2022, is the law that allowed 24/7 cameras, and the mayor's Aug. 1 switch-on just put that law into effect.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-06-after-undercover-investigation-mayor-adams-corporation-counsel-hinds-radix-federal": {
   "decision": "skip",
@@ -57333,10 +57338,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-06-mayor-adams-signs-legislation-preserving-critical-affordable-housing-protections-strengthening": {
-  "decision": "promising",
-  "reason": "triage: Signed law preserving housing protections; likely overlaps rent stabilization extension",
+  "decision": "skip",
+  "reason": "The release's main action, Int. 558-A (Local Law 69 of 2022), was a routine renewal of rent stabilization through April 1, 2024 that has since run out; the 2024 renewal now in force is already the entry nyc-int-2024-0653. The other bill, Int. 303, only adds CityFHEPS reporting and has no direct effect on people.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "ny-2021-a7933": {
   "decision": "skip",
@@ -58029,10 +58034,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-06-mayor-adams-signs-legislation-strengthening-fire-safety-enforcement-education-wake-bronx": {
-  "decision": "promising",
-  "reason": "triage: signed fire safety laws; same as 0105/0106 package",
+  "decision": "drafted",
+  "reason": "This package's self-closing door and heat sensor bills already have entries, but Local Law 66 of 2022 (Int. 155-A, sponsored by David Carr) has none. It lowers rebuilding costs directly by waiving city permit filing fees to repair fire damage in 1- to 3-family homes, and there's no sign it has been repealed.",
+  "file": "src/content/entries/local/nyc-no-permit-fees-fire-damaged-small-homes.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-05-emergency-executive-order-106": {
   "decision": "skip",
@@ -58234,10 +58240,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-05-mayor-adams-on-agreement-deliver-24-7-365-speed-cameras-safer-streets-new-yorkers": {
-  "decision": "promising",
-  "reason": "triage: agreement for round-the-clock speed cameras, safety gain",
+  "decision": "skip",
+  "reason": "This is a statement about a deal, and the law that deal produced is already on the site: entry ny-2021-s5602, \"NYC school-zone speed cameras now catch speeders 24/7\".",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-05-mayor-adams-selects-people-s-theatre-project-own-operate-first-of-its-kind-immigrant-research": {
   "decision": "skip",
@@ -58362,10 +58368,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-05-mayor-adams-opens-250-affordable-homes-caton-flats-revitalized-flatbush-central-caribbean": {
-  "decision": "promising",
-  "reason": "triage: opening of 250 affordable homes; ribbon-cutting, writer checks details",
+  "decision": "drafted",
+  "reason": "The city put its own land and public financing into Caton Flats, which opened 255 income-capped apartments and a rebuilt market for Caribbean small businesses in Flatbush. That is a finished housing project with a direct effect on renters and vendors, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-caton-flats-255-affordable-homes-flatbush-caribbean-market.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "us-law-117-124": {
   "decision": "skip",
@@ -58410,10 +58417,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-05-mayor-adams-chancellor-banks-comprehensive-approach-supporting-students-dyslexia": {
-  "decision": "promising",
-  "reason": "triage: Dyslexia support program announced for students; may be funded",
+  "decision": "drafted",
+  "reason": "The city carried out the plan's pilot: in 2022–23, about 133 NYC schools screened students for dyslexia, and 1,350 at-risk students were flagged for extra reading instruction, as Chalkbeat/THE CITY reported.",
+  "file": "src/content/entries/local/nyc-dyslexia-screening-pilot-2022.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-05-mayor-adams-interagency-task-force-bring-full-resources-expertise-city": {
   "decision": "skip",
@@ -58632,10 +58640,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-05-mayor-adams-commits-47-6-million-funding-nyc-parks-nyc-dot-connect-greenways-across": {
-  "decision": "promising",
-  "reason": "triage: funded greenway connections; check if committed",
+  "decision": "skip",
+  "reason": "The $47.6 million was only a proposal in the FY23 Executive Budget, I couldn't confirm it was adopted as committed, and the parks tracker shows the greenway projects still in design with nothing built.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-05-mayor-adams-councilmembers-powers-brannan-stand-up-nyc-small-businesses-push-suspend": {
   "decision": "skip",
@@ -58849,16 +58857,17 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-04-mayor-adams-unprecedented-investments-safe-haven-beds-resources-new-yorkers": {
-  "decision": "promising",
-  "reason": "triage: funded beds for unsheltered homeless; writer verifies",
+  "decision": "drafted",
+  "reason": "Mayor Adams proposed about $171 million a year for Safe Haven beds, stabilization beds and drop-in centers. The FY2023 budget adopted it ($171.3 million), and by August 2025 the city reported nearly 1,400 new low-barrier beds open.",
+  "file": "src/content/entries/local/nyc-1400-safe-haven-stabilization-beds-street-homelessness.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-04-mayor-adams-historic-investment-more-900-million-traffic-safety-turn-the": {
-  "decision": "promising",
-  "reason": "triage: funded $900M street safety; check enacted",
+  "decision": "skip",
+  "reason": "This is a five-year budget pledge ($904 million for the NYC Streets Plan), not one concrete change, and I couldn't verify what it actually delivered: the June 2022 adopted budget had only about $53 million of it as a first-year down payment, the city later missed its Streets Plan bike- and bus-lane mandates, and the most concrete pieces it lists (Queens Boulevard, the intersection redesigns) already have their own entries.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-04-deadline-rsvp-mayor-adams-release-executive-budget-deliver-address-first-100-days": {
   "decision": "skip",
@@ -58909,10 +58918,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-04-mayor-adams-attorney-general-james-fight-opioid-crisis-first-286-million-payments": {
-  "decision": "promising",
-  "reason": "triage: settlement payments to fight opioids; city funds",
+  "decision": "drafted",
+  "reason": "NYC's share of the state's opioid settlements, up to $286 million over 18 years, is real money paying for specific overdose prevention, treatment and family-support services, and payments are still arriving and being spent as of 2026.",
+  "file": "src/content/entries/local/nyc-opioid-settlement-286-million-addiction-care.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-04-mayor-adams-on-reforming-rikers-island": {
   "decision": "skip",
@@ -59071,10 +59081,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-04-mayor-adams-nyc-will-serve-up-healthier-meals-enhanced-food-standards": {
-  "decision": "promising",
-  "reason": "triage: new standards for city-served meals",
+  "decision": "skip",
+  "reason": "The April 2022 food standards for city-served meals ran from July 1, 2023 to June 30, 2026, when stricter 2025 standards replaced them (no processed meat, limits on artificial colors and sweeteners, about 219 million meals a year); I couldn't confirm that the 2022 rules, such as the cap of added sugar below 10% of calories, still apply, so this entry could only be marked \"expired\", which misleads, and the 2025 standards should get their own entry.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-03-mayor-adams-lawsuit-against-landlord-nyc-s-worst-landlord-watchlist": {
   "decision": "skip",
@@ -59390,10 +59400,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-03-mayor-adams-takes-action-reduce-maternal-infant-health-inequities-expanding-access-to": {
-  "decision": "promising",
-  "reason": "triage: announced doula/midwife access expansion; check details",
+  "decision": "skip",
+  "reason": "The main benefit here, free doula care in the city's 33 high-need (TRIE) neighborhoods, is already covered by the existing entry nyc-int-2025-1285 on the Citywide Doula Initiative, which Local Law 170 of 2025 made permanent; the rest of the announcement (expanding the midwifery program and the hospital quality network) is about hospital processes and data collection, and the press release gives no funding or delivered results for it.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-03-mayor-adams-on-mask-requirements-2-4-year-olds": {
   "decision": "skip",
@@ -59408,10 +59418,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-03-mayor-adams-signs-executive-order-strengthening-fire-safety-enforcement-outreach-wake-of": {
-  "decision": "promising",
-  "reason": "triage: signed fire safety order",
+  "decision": "skip",
+  "reason": "Executive Order 12 mostly directs agency data sharing, signage checks and an outreach campaign, with no measurable benefit or deadline; the laws that followed the Twin Parks fire (self-closing door inspections and repair deadlines, higher fines for false repair claims, fire-damage permit fee waivers) are already entries.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-03-emergency-executive-order-59": {
   "decision": "skip",
@@ -59774,10 +59784,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-03-mayor-adams-summer-learning-enrichment-program-k-8-youth": {
-  "decision": "promising",
-  "reason": "triage: announced funded summer program",
+  "decision": "drafted",
+  "reason": "A free, funded city program that gave 110,000 NYC kids in grades K-8 seven weeks of summer school and afternoon enrichment in 2022, which is a different year and action from the existing 2024 Summer Rising entry.",
+  "file": "src/content/entries/local/nyc-summer-rising-2022-110000-free-k8-seats.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-03-what-they-saying-new-yorkers-support-mayor-adams-blueprint-nyc-s-economic-recovery": {
   "decision": "skip",
@@ -60161,10 +60172,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-03-mayor-adams-delivers-20-million-debt-relief-former-berkeley-college-students": {
-  "decision": "promising",
-  "reason": "triage: $20M debt relief for students, enacted via settlement",
+  "decision": "drafted",
+  "reason": "A court-approved city settlement made Berkeley College stop collecting about $20 million in debts that former students owed the college, and pay $350,000 toward restitution. That is direct, concrete relief for working New Yorkers, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-berkeley-college-20-million-debt-relief-former-students.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-03-mayor-adams-on-president-biden-s-state-the-union": {
   "decision": "skip",
@@ -60179,10 +60191,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-03-summer-youth-employment-program-applications-open-new-yorkers-aged-14-24": {
-  "decision": "promising",
-  "reason": "triage: Funded youth jobs program, applications open",
+  "decision": "drafted",
+  "reason": "Mayor Adams proposed it and the FY2023 budget funded it, and the program delivered a record 100,000 paid summer slots for NYC youth ages 14–24 in 2022, up from nearly 75,000.",
+  "file": "src/content/entries/local/nyc-2022-100000-paid-summer-jobs-young-new-yorkers.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-02-emergency-executive-order-46": {
   "decision": "skip",
@@ -60510,10 +60523,11 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-02-new-york-city-mayor-eric-adams-record-100-000-summer-youth-employment-opportunities": {
-  "decision": "promising",
-  "reason": "triage: Funded 100,000 paid youth jobs; verify funding",
+  "decision": "drafted",
+  "reason": "Mayor Adams proposed the money, the FY2023 adopted budget made it permanent ($79.4 million a year), and the city filled a record 100,000 paid summer jobs and learning slots for young New Yorkers in 2022.",
+  "file": "src/content/entries/local/nyc-2022-summer-youth-jobs-100000.md",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-02-mayor-adams-celebrates-new-york-fashion-week-announcing-creation-sustainable-fashion-jobs-in": {
   "decision": "skip",
@@ -61669,10 +61683,10 @@
   "date": "2026-11-11"
  },
  "nyc-mayor-2022-01-mayor-adams-commissioner-rodriguez-commissioner-sewell-major-new-actions-investments": {
-  "decision": "promising",
-  "reason": "triage: funded pedestrian safety actions",
+  "decision": "skip",
+  "reason": "This January 2022 release announced the plan to upgrade 1,000 intersections for pedestrian safety, and the site already covers that work being done in the existing entry nyc-mayor-2022-10-mayor-adams-dot-commissioner-rodriguez-that-city-has-exceeded-commitment-improve-1-000 (\"NYC reported safety upgrades at 1,400 intersections in 2022\"), so this would be a duplicate.",
   "impact": 3,
-  "date": "2026-11-11"
+  "date": "2026-11-28"
  },
  "nyc-mayor-2022-01-mayor-adams-creates-more-efficient-government-consolidating-city-tech-agencies-under-new-office": {
   "decision": "skip",
@@ -84477,10 +84491,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-new-laws-enhance-street-safety-prevent-traffic-deaths-and-crack-down-hit": {
-  "decision": "promising",
-  "reason": "triage: Signed street safety package, safety gain",
+  "decision": "skip",
+  "reason": "The press release covers two laws: the 25 mph local speed-limit law (A.1007-A/S.2021-A) already has an entry (ny-2021-a1007), and the other (A.3964/S.9163) only raises fines for leaving the scene of a crash, which is a penalty change with no direct, tangible benefit to working people.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-minimum-age-to-participate-in-participatory-budget": {
   "decision": "skip",
@@ -84519,16 +84533,18 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-strengthen-housing-affordability-new-york-seniors-and": {
-  "decision": "promising",
-  "reason": "triage: Signed homeowner tax relief for seniors; check cost and who benefits",
+  "decision": "drafted",
+  "reason": "The release's lead bill (S3085A, senior tax exemption income limit) is already on the site as ny-2021-s3085, but the same signing also enacted Chapter 487 of 2022, which doubled the per-home cap on New York's RESTORE emergency repair grants for homeowners 60 and older; that law is still in effect and isn't covered yet.",
+  "file": "src/content/entries/state/ny-2022-restore-senior-home-repairs.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislative-package-promote-greater-fairness-and-restore-dignity-justice": {
-  "decision": "promising",
-  "reason": "triage: Signed package for justice-involved people; details needed",
+  "decision": "drafted",
+  "reason": "Chapter 484 of 2022 (S.643A/A.6977A), signed in this package, is still in effect. It bars state parole from requiring programs that unreasonably interfere with a parolee's job, school or job training, so people on parole can keep working while they meet their conditions.",
+  "file": "src/content/entries/state/ny-2022-parole-programs-fit-work-schedule.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-repair-of-underlying-conditions": {
   "decision": "skip",
@@ -84555,10 +84571,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-32nd-anniversary-americans-disabilities-act-governor-hochul-signs-legislative-package-uphold": {
-  "decision": "promising",
-  "reason": "triage: Signed disability rights package; details needed",
+  "decision": "skip",
+  "reason": "The package's one tangible law, supported decision-making (S.7107-B), is already an entry (ny-2021-s7107), and the other bills have no direct effect on New Yorkers: an awareness campaign, wording changes to the law, and an ABLE change that mainly lets people outside the state open accounts.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-enhancing-safety-and-security-hancock-international-airport": {
   "decision": "skip",
@@ -84573,16 +84589,18 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-provide-support-and-resources-protect-victims-human": {
-  "decision": "promising",
-  "reason": "triage: Signed eight bills supporting trafficking victims",
+  "decision": "drafted",
+  "reason": "Of the eight bills in the package, the clearest benefit is S244B/A887C (Chapter 393 of 2022): it requires New York hotels to give guest-facing staff paid, on-site training in spotting trafficking victims and getting them help, and it has been in effect since July 2023.",
+  "file": "src/content/entries/state/ny-hotel-workers-paid-human-trafficking-training.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislative-package-support-public-housing-residents-and-improve": {
-  "decision": "promising",
-  "reason": "triage: Signed NYCHA resident protections package",
+  "decision": "drafted",
+  "reason": "A 2022 state law (Ch. 385) made NYCHA put up a public database where residents can look up any repair ticket by number. NYCHA launched it in January 2023 and it is still working.",
+  "file": "src/content/entries/state/ny-2022-nycha-searchable-repair-tickets.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-designating-us-route-20-new-york-medal-honor-highway": {
   "decision": "skip",
@@ -84615,10 +84633,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-protect-rights-public-benefit-recipients-and": {
-  "decision": "promising",
-  "reason": "triage: Signed bills protecting benefit recipients' rights",
+  "decision": "drafted",
+  "reason": "Chapter 376 of 2022 is in effect: it lets New York SNAP households with two parents or guardians get a second EBT card on the same account, so families no longer have to share one card to buy food.",
+  "file": "src/content/entries/state/ny-snap-second-ebt-card-two-parent-households.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-contribution-requirement-for-transfers-of-development-rights-in-the-theater-subdistrict": {
   "decision": "skip",
@@ -84748,10 +84767,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-protect-new-yorkers-harmful-flame-retardant-chemicals": {
-  "decision": "promising",
-  "reason": "triage: Signed ban on toxic flame retardants in furniture; safety",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2021-s7737 (\"New furniture, mattresses and TVs sold in New York can't have toxic flame retardants\"), which already covers New York's ban on flame retardant chemicals in furniture, mattresses and electronic displays that S.4630-B/A.5418-B enacted.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-petitions-for-rulemaking": {
   "decision": "skip",
@@ -84826,10 +84845,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislative-package-combat-housing-discrimination": {
-  "decision": "promising",
-  "reason": "triage: Nine signed bills against housing discrimination; renters' rights",
+  "decision": "drafted",
+  "reason": "Of the nine bills Hochul signed on Dec. 21, 2021, only the Anti-Discrimination in Housing Fund (S945B), fed by fines and a license surcharge (S2133A), could be traced to delivered results: in 2025 it paid $970,000 for the Capital Region's first fair housing testing and enforcement program.",
+  "file": "src/content/entries/state/ny-real-estate-license-fees-fund-housing-bias-testing.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-package-legislation-help-individuals-disabilities": {
   "decision": "skip",
@@ -84904,10 +84924,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-landmark-legislation-strengthen-gun-laws-and-bolster-restrictions": {
-  "decision": "promising",
-  "reason": "triage: concealed carry law, signed, public safety; writer can verify",
+  "decision": "skip",
+  "reason": "This July 1, 2022 signing is the Concealed Carry Improvement Act (S.51001), which the site already covers as ny-2021-s51001 (\"Guns are banned on New York transit, in schools and in Times Square\").",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-help-struggling-businesses-access-low-cost-workers": {
   "decision": "skip",
@@ -84959,16 +84979,17 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-expanding-protections-transit-workers-against-assault": {
-  "decision": "promising",
-  "reason": "triage: signed; protects 11,000 transit workers",
+  "decision": "drafted",
+  "reason": "Chapter 233 of 2022 is still in effect: it made it a felony to injure about 11,000 more New York transit workers, such as station agents, fare collectors, cleaners and maintainers, which protects people on the job.",
+  "file": "src/content/entries/state/ny-2022-transit-station-maintenance-workers-assault-felony.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-expanding-use-new-york-city-school-zone-speed-cameras": {
-  "decision": "promising",
-  "reason": "triage: signed; child traffic safety citywide",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2021-s5602 (\"NYC school-zone speed cameras now catch speeders 24/7\"), which already covers S.5602B/A.10438, the 2022 law that reauthorized the cameras and ran them around the clock.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-safeguard-absentee-ballots-and-protect-new-yorkers-right": {
   "decision": "promising",
@@ -85013,10 +85034,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-creating-new-york-city-public-housing-preservation-trust": {
-  "decision": "promising",
-  "reason": "triage: NYCHA repair of 25,000 apartments; check not RAD-style displacement",
+  "decision": "skip",
+  "reason": "The Public Housing Preservation Trust moves NYCHA apartments off the public housing program onto Section 8 vouchers to pay for repairs, much like a RAD conversion, and the content guide keeps public housing redevelopment and conversions out of scope while the site covers only wins.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-highlights-historic-budget-investments-early-childhood-education-during-visit": {
   "decision": "skip",
@@ -85038,10 +85059,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-landmark-legislative-package-strengthen-gun-laws-and-protect-new-yorkers": {
-  "decision": "promising",
-  "reason": "triage: signed gun safety package",
+  "decision": "skip",
+  "reason": "This press release covers the whole June 6, 2022 gun package, and the site already has entries for its main bills: S9458, which requires a license to buy a semiautomatic rifle (ny-2021-s9458), and S9113, which lets health care providers ask a court to remove guns (ny-2021-s9113). Writing the package as its own entry would duplicate them.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-clarification-of-environmental-review-requirements-under-the-state-environmental-quality-review-act-and-city-environmental-quality-review": {
   "decision": "skip",
@@ -85074,10 +85095,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-adult-survivors-act": {
-  "decision": "promising",
-  "reason": "triage: signed; one-year lookback to sue",
+  "decision": "skip",
+  "reason": "This is a duplicate. The Adult Survivors Act (S.66A/A.648A) is already on the site as ny-2021-s66, \"New York gave survivors abused as adults a year to sue, however long ago\".",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-amendment-of-fire-code-violation-categories": {
   "decision": "skip",
@@ -85134,10 +85155,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-preventing-colleges-withholding-student-transcripts-because": {
-  "decision": "promising",
-  "reason": "triage: signed; students can get transcripts despite debt",
+  "decision": "skip",
+  "reason": "Duplicate: the existing entry ny-2021-a6938 (\"New York colleges can't withhold your transcript over money you owe\") already covers this law (S.5924-C/A.6938-B), which Hochul signed May 4, 2022.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-strengthening-womens-health-equity-public-health-decision": {
   "decision": "skip",
@@ -85231,10 +85252,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-announces-historic-20-billion-multi-year-healthcare-investment-fy-2023-budget": {
-  "decision": "promising",
-  "reason": "triage: Enacted $1.2B healthcare worker bonuses and funding",
+  "decision": "skip",
+  "reason": "The release is a roundup of the whole FY2023 health budget, and its two worker-facing items already have entries: the $1.2 billion bonuses of up to $3,000 (ny-2021-a9007) and the $3 home care wage increase (ny-2021-s8006). The headline $20 billion mostly counts hospital aid, payment reform and infrastructure money that doesn't change anything directly for people. Four smaller items could each be their own entry from a source about that action: 12-month postpartum Medicaid, the Medicaid income limit raised to 138% of the poverty line for seniors and people with disabilities, a higher Medicare Savings Program limit, and coverage for undocumented seniors.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-announces-historic-investment-child-care-part-fy-2023-budget": {
   "decision": "skip",
@@ -85243,16 +85264,18 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-announces-launch-comprehensive-25-billion-housing-plan-historic-fy-2023-budget": {
-  "decision": "promising",
-  "reason": "triage: Enacted housing funding; check specifics and redevelopment",
+  "decision": "drafted",
+  "reason": "The enacted FY 2023 New York budget funded a $25 billion, five-year plan to create or preserve 100,000 affordable homes, and the state reports nearly 90,000 done so far, so it is funded and has a direct effect on renters and buyers.",
+  "file": "src/content/entries/state/ny-2022-25-billion-plan-100000-affordable-homes.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-announces-record-328-billion-transportation-infrastructure-part-fy-2023-budget": {
-  "decision": "promising",
-  "reason": "triage: Enacted five-year DOT capital plan",
+  "decision": "drafted",
+  "reason": "New York's enacted FY 2023 budget funded a five-year, $32.8 billion DOT capital plan. It is a funded budget item with a direct effect on the roads and bridges people use, including more than $6.1 billion for local roads and bridges and a new $1 billion pothole program. Its final year was funded in the 2026–27 budget.",
+  "file": "src/content/entries/state/ny-2022-32-billion-road-bridge-plan.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-announces-sale-alcoholic-beverages-go-now-legal-part-fy-2023-budget": {
   "decision": "skip",
@@ -85309,10 +85332,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-package-legislation-address-workplace-harassment-and-discrimination": {
-  "decision": "promising",
-  "reason": "triage: Signed workplace harassment protections",
+  "decision": "skip",
+  "reason": "All three bills in this March 16, 2022 package already have entries: the harassment hotline (ny-2021-a2035), Human Rights Law coverage for public-sector and legislative staff (ny-2021-a2483), and personnel-record retaliation (ny-2021-s5870).",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-rulemaking-petitions-rule": {
   "decision": "skip",
@@ -85459,10 +85482,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-cuomo-signs-legislation-prohibiting-public-employers-penalizing-employees-absences": {
-  "decision": "promising",
-  "reason": "triage: signed; protects public workers from COVID-absence penalties",
+  "decision": "skip",
+  "reason": "This is the same law (S.4201-A/A.4063) already covered by the existing entry ny-2021-s4201, \"New York public workers can't be punished for COVID sick leave\", so a new entry would duplicate it.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-affordable-housing-fund-contributions-for-the-mandatory-inclusionary-housing-program-no-public-hearing": {
   "decision": "skip",
@@ -85525,10 +85548,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-cuomo-signs-legislation-protecting-new-yorkers-covid-19-stimulus-payments-debt": {
-  "decision": "promising",
-  "reason": "triage: signed; shields stimulus money from debt collectors",
+  "decision": "skip",
+  "reason": "Duplicate: the existing entry ny-2021-a6617 (\"Debt collectors can't seize your pandemic stimulus money in New York\") already covers this same law, S.5923-A/A.6617-A.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-cuomo-signs-extension-covid-19-emergency-eviction-and-foreclosure-prevention-act-2020": {
   "decision": "skip",
@@ -85640,10 +85663,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-expanding-discrimination-protections-human-rights-law": {
-  "decision": "promising",
-  "reason": "triage: Signed law; discrimination protection extended to for-profit college students",
+  "decision": "drafted",
+  "reason": "Chapter 654 of 2021 gave students at for-profit colleges, career schools and ESL schools in New York the protection from bias and harassment that the Human Rights Law already gave students at public and nonprofit schools. The current Executive Law § 292(40) still includes it, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-2021-for-profit-college-students-bias-protection.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-protecting-seniors-fraudulent-use-personal-information": {
   "decision": "skip",
@@ -85695,10 +85719,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-codifying-nourish-new-york-program-law": {
-  "decision": "promising",
-  "reason": "triage: Makes food-bank funding program permanent; food access",
+  "decision": "skip",
+  "reason": "Duplicate: the existing entry ny-2021-s4892 (\"New York food banks buy food from the state's farms for families in need\") already covers S.4892-A/A.5781-A, the law that made Nourish New York permanent.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-noise-code-penalty-schedule": {
   "decision": "skip",
@@ -85761,10 +85785,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-package-bills-prohibiting-use-grade-6-fuel-oil-and-use-pavement-products": {
-  "decision": "promising",
-  "reason": "triage: Bans grade 6 oil and coal tar; public health, air quality",
+  "decision": "drafted",
+  "reason": "The package's coal tar law (Ch. 596 of 2021) bans selling and applying cancer-linked coal tar pavement sealants in New York, which is a real public-health protection; DEC confirms it's still in force. The grade 6 fuel oil bill from the same signing is left out of this entry.",
+  "file": "src/content/entries/state/ny-2021-coal-tar-pavement-sealant-ban.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-package-legislation-crack-down-robocalls": {
   "decision": "promising",
@@ -85773,10 +85798,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-ensure-used-vehicles-are-sold-functioning-airbags": {
-  "decision": "promising",
-  "reason": "triage: Used car buyers get working airbags; safety",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2021-s1834 (\"Used cars from New York dealers must have working airbags\"), which covers the same law Gov. Hochul signed on Nov. 7, 2021.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-help-protect-brooklyn-homeowners-aggressive-solicitation": {
   "decision": "skip",
@@ -85821,10 +85846,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-authorizing-pharmacists-administer-additional-vaccines": {
-  "decision": "promising",
-  "reason": "triage: Pharmacists can give more vaccines; easier access",
+  "decision": "skip",
+  "reason": "Duplicate: this press release covers S.4807-A/A.6476, which pharmacists can use to give hepatitis A and B, HPV, MMR and varicella shots, and the existing entry ny-2021-s4807 (\"Your New York pharmacist can give you hepatitis, HPV and MMR shots\") already covers it.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-prohibiting-municipal-corporations-selling-or-displaying": {
   "decision": "skip",
@@ -85839,16 +85864,16 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-expanding-new-york-community-reinvestment-act-non-depository": {
-  "decision": "promising",
-  "reason": "triage: Expands equal credit access duties to mortgage lenders",
+  "decision": "skip",
+  "reason": "The law (S.5246-A/A.6247-A) brings nonbank mortgage lenders under New York's Community Reinvestment Act, but all that does is have DFS grade those lenders (Outstanding, Satisfactory or Needs Improvement) on lending and services; it gives borrowers no new right, no benefit and no ban on any practice, so a direct, tangible effect on working people can't be stated without claiming more than the sources support.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-expanding-new-york-states-paid-family-leave": {
-  "decision": "promising",
-  "reason": "triage: Paid family leave now covers caring for siblings",
+  "decision": "skip",
+  "reason": "Duplicate: this bill (S.2928-A/A.06098-A, which added siblings to New York Paid Family Leave) is already covered by existing entry ny-2021-s2928, \"You can take NY paid family leave to care for a sick sibling\".",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-bill-naming-bridge-after-state-trooper-thomas-j-consorte": {
   "decision": "skip",
@@ -85893,10 +85918,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-package-fight-gun-violence-epidemic": {
-  "decision": "promising",
-  "reason": "triage: ghost gun law, safety gain; writer verifies",
+  "decision": "drafted",
+  "reason": "The package's Scott J. Beigel Unfinished Receiver Act (Ch. 519 of 2021) is an enacted, still-in-effect ban on unserialized ghost gun frames and receivers, and it isn't covered by the existing entry on the package's ghost gun sales law (the Jose Webster act).",
+  "file": "src/content/entries/state/ny-ghost-gun-frames-banned-for-most-new-yorkers.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-protecting-employees-retaliation": {
   "decision": "drafted",
@@ -85942,10 +85968,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-criminal-justice-reform-legislation-give-formerly-incarcerated-new": {
-  "decision": "promising",
-  "reason": "triage: vague package of second-chance reforms; writer can identify",
+  "decision": "drafted",
+  "reason": "Chapter 487 of 2021, one of four bills in the release, is a signed law still in effect: people on parole, probation or other supervised release can't be violated for working night or overtime shifts, or traveling to them, during curfew hours. The 2022 parole-programs entry is a different law.",
+  "file": "src/content/entries/state/ny-2021-parole-curfew-work-not-violation.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-housing-legislation-package": {
   "decision": "skip",
@@ -85960,10 +85987,10 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-ensuring-retirement-plan-security-private-sector-employees": {
-  "decision": "promising",
-  "reason": "triage: retirement plan access for private workers; check details",
+  "decision": "skip",
+  "reason": "The press release covers S.5395-A/A.3213-A, which makes employers without a retirement plan auto-enroll workers in Secure Choice, and the site already has an entry for that bill (ny-2021-a3213, \"No retirement plan at work? Your New York employer may have to enroll you\").",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-online-safety-package-legislation": {
   "decision": "skip",
@@ -86002,22 +86029,24 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-legislation-protecting-undocumented-immigrants-threats-report-their": {
-  "decision": "promising",
-  "reason": "triage: extortion protection for immigrants, signed law",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2021-a3412 (\"Threats to report immigration status can be a crime in New York\"), which covers the same bill, S.343-A/A.3412-A, signed Oct. 9, 2021.",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-package-combat-opioid-crisis": {
-  "decision": "promising",
-  "reason": "triage: overdose prevention laws signed",
+  "decision": "drafted",
+  "reason": "This October 2021 package was five separate laws, and none of them is on the site yet; this draft covers the one with the most direct effect, Chapter 432 of 2021 (S.1795/A.533), which requires every New York state prison and county jail to offer addiction medication.",
+  "file": "src/content/entries/state/ny-jails-prisons-must-offer-addiction-medication.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "ny-gov-governor-hochul-signs-legislation-helping-homeless-disabled-and-elderly-snap-recipients": {
-  "decision": "promising",
-  "reason": "triage: statewide SNAP restaurant meals program",
+  "decision": "drafted",
+  "reason": "The law was signed and has taken effect: since a December 2023 pilot, SNAP recipients who are older, disabled or homeless can buy prepared meals with their benefits. No existing entry covers it.",
+  "file": "src/content/entries/state/ny-2021-snap-restaurant-meals-older-disabled-homeless.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-appendices-23-a-23-b-and-23-c-of-chapter-23-food-service-establishment-sanitary-inspection-procedures-and-letter-grading": {
   "decision": "skip",
@@ -86056,10 +86085,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-mark-20th-anniversary-911-governor-hochul-signs-three-pieces-legislation-support-911-and": {
-  "decision": "promising",
-  "reason": "triage: benefit access for 9/11 responders signed",
+  "decision": "drafted",
+  "reason": "Of the three bills in the release, S.4961-B (Chapter 424 of 2021) does the most for workers: public employees who did 9/11 rescue or cleanup work before joining a pension system can now get the WTC disability and death presumption, and the benefit is still in effect with a notice deadline of Sept. 11, 2030.",
+  "file": "src/content/entries/state/ny-2021-wtc-benefits-workers-who-joined-pension-later.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-autonomous-self-driving-vehicles": {
   "decision": "skip",
@@ -86214,10 +86244,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-cuomo-signs-legislation-granting-employees-time-receive-covid-19-vaccination": {
-  "decision": "promising",
-  "reason": "triage: signed law giving paid time off for vaccination",
+  "decision": "drafted",
+  "reason": "An enacted New York law (Chapter 77 of 2021) gave public and private workers paid time off to get COVID-19 shots without using their own leave. It ran until it expired Dec. 31, 2023, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-2021-paid-time-off-covid-vaccine-shots.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "nyc-rule-decisions-issued-by-oath": {
   "decision": "skip",
@@ -102254,10 +102285,11 @@
   "date": "2026-11-12"
  },
  "ny-gov-governor-hochul-signs-landmark-legislation-bringing-transparency-and-comprehensive-regulatory": {
-  "decision": "promising",
-  "reason": "triage: signed law licensing PBMs, drug cost protections",
+  "decision": "drafted",
+  "reason": "The signed 2021 law (Ch. 828, amended by Ch. 128 of 2022) made New York license pharmacy benefit managers, requires them to deal with covered patients in good faith, and lets DFS take patients' complaints and order PBMs to pay back people they harm. It is still in effect, with DFS licensing PBMs and taking complaints today.",
+  "file": "src/content/entries/state/ny-pharmacy-benefit-managers-license-complaints.md",
   "impact": 3,
-  "date": "2026-11-12"
+  "date": "2026-11-28"
  },
  "richmond-res-2021-r084": {
   "decision": "skip",
@@ -206986,5 +207018,53 @@
   "reason": "triage: right-of-way vacation, no worker benefit",
   "impact": 1,
   "date": "2026-11-26"
+ },
+ "nyc-rule-hpd-proposed-rule-city-housing-assistance-program": {
+  "decision": "skip",
+  "reason": "This HPD rule puts Local Law 126 of 2026 (Int. 0966-2026, the City Housing Assistance Program voucher) into practice, and the site already covers that law in nyc-int-2026-0966, so a separate entry would duplicate it.",
+  "impact": 3,
+  "date": "2026-11-28"
+ },
+ "nyc-mayor-2026-11-mayor-mamdani-unveils-the-great-new-york-city-gift-guide-to-he": {
+  "decision": "skip",
+  "reason": "triage: Gift guide promotion, no enacted action",
+  "impact": 1,
+  "date": "2026-11-28"
+ },
+ "hampton-news-6096": {
+  "decision": "skip",
+  "reason": "triage: Emergency status update, routine",
+  "impact": 1,
+  "date": "2026-11-28"
+ },
+ "va-gov-1130229": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration, no direct benefit enacted",
+  "impact": 1,
+  "date": "2026-11-28"
+ },
+ "hampton-news-6094": {
+  "decision": "skip",
+  "reason": "triage: Shelter closure notice",
+  "impact": 1,
+  "date": "2026-11-28"
+ },
+ "hampton-news-6095": {
+  "decision": "skip",
+  "reason": "triage: Emergency contact info update",
+  "impact": 1,
+  "date": "2026-11-28"
+ },
+ "norfolk-news-10649": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration, no tangible action",
+  "impact": 1,
+  "date": "2026-11-28"
+ },
+ "virginia-beach-news-hazards-alert-for-rudee-inlet": {
+  "decision": "skip",
+  "reason": "triage: Hazard alert, routine notice",
+  "impact": 1,
+  "date": "2026-11-28"
  }
 }

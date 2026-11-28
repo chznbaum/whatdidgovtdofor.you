@@ -65,7 +65,7 @@ sources:
     date: 2023-09-20
   - title: Tomorrow is the First Day of Early Voting in NY's Primary Races!
     publisher: Common Cause New York
-    url: https://commoncause.org/new-york/?p=1247
+    url: https://www.commoncause.org/new-york/press/tomorrow-is-the-first-day-of-early-voting-in-nys-primary-races/
     date: 2024-06-14
   - title: Board of Elections Events
     publisher: Monroe County Board of Elections
@@ -76,7 +76,12 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the law, sponsors, roll calls, voting procedure, effective date, and continued use in the 2026 election. Replaced one obsolete source URL with the article’s current canonical URL.
 source_key: ny-gov-governor-hochul-signs-legislative-package-strengthen-democracy-and-protect-voting-rights
 ---
 

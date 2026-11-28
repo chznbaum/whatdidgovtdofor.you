@@ -17,8 +17,8 @@ impact:
     label: most the county will pay CMC, Inc. to build the sidewalks
 status:
   state: phasing-in
-  as_of: 2026-09-02
-  note: The contract was awarded on Aug. 4, 2026, and the county described the project as forthcoming on Sept. 2, 2026. We found no later report that the sidewalks are finished.
+  as_of: 2026-11-28
+  note: The contract was awarded on Aug. 4, 2026, and the county described the project as forthcoming on Sept. 2, 2026. As of Nov. 28, 2026, we found no later report that the sidewalks are finished, cancelled or defunded.
   source: https://www.gwinnettcounty.com/-/news-events/stories/story-details/splost-new-sidewalks-taking-shape-at-south-rockbridge-road
 credit:
   - official: nicole-love-hendrickson
@@ -64,9 +64,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
-  verdict: pass
-  notes: Confirmed the route, $3,428,430 contract cap, 2017 SPLOST funding, unanimous roll call, credits, and officials’ parties. No later completion, cancellation, funding cut, or scope change was found as of Nov. 26, 2026.
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the route, contract cap, SPLOST funding, unanimous vote, credits, parties, and current project status. Updated the status check through Nov. 28, 2026; no completion, cancellation, funding cut, or scope change was found.
 source_key: gwinnett-county-council-2026-08-04-2026-0961
 ---
 

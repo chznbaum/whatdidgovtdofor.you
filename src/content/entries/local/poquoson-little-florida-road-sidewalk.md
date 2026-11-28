@@ -19,13 +19,19 @@ impact:
     label: Poquoson City Council vote to award the contract
 status:
   state: phasing-in
-  as_of: 2026-09-28
-  note: The council awarded the construction contract on Sept. 28, 2026. The city engineer said work would probably begin in November and finish by the end of 2026; we found no later public update.
+  as_of: 2026-11-28
+  note: The council awarded the construction contract on Sept. 28, 2026. The city engineer said work would probably begin in November and finish by the end of 2026; as of Nov. 28, the city had posted no later public update.
   source: https://www.poquoson-va.gov/AgendaCenter/ViewFile/Minutes/_09282026-468
 credit:
+  - official: keith-feigh
+    role: championed
+    note: Identified this sidewalk segment as an area of concern at the January 2025 work session
+  - official: anjie-emmett
+    role: championed
+    note: Identified this sidewalk segment as an area of concern at the January 2025 work session
   - official: david-hux
     role: championed
-    note: Directed the city manager in January 2025 to scope and survey this sidewalk segment
+    note: Requested council consensus to have the city manager scope and survey this sidewalk segment in January 2025
   - official: poquoson-city-council
     role: voted-yes
     note: Approved the contract 6-0 on a motion by Councilman Freeman, seconded by Councilwoman Emmett
@@ -34,6 +40,21 @@ votes:
     date: 2026-09-28
     yes: 6
     no: 0
+    members:
+      - official: carey-freeman
+        vote: yes
+      - official: anjie-emmett
+        vote: yes
+      - official: charles-southall
+        vote: yes
+      - official: jeanne-hubbard
+        vote: yes
+      - official: debra-bunting
+        vote: yes
+      - official: david-hux
+        vote: yes
+      - official: keith-feigh
+        vote: absent
     source: https://www.poquoson-va.gov/AgendaCenter/ViewFile/Minutes/_09282026-468
 sources:
   - title: City Council Regular Session 9-28-26 minutes
@@ -60,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-13
+    date: 2026-11-28
   verdict: corrected
-  notes: Confirmed the contract amount, project scope, funding, action date, and 6–0 vote. Corrected the construction timetable, contract wording, and credit for Mayor David Hux’s early work advancing the project.
+  notes: Confirmed the contract amount, scope, funding, timetable and current status against city records. Corrected the early-work credit and added every council member named in the roll call.
 source_key: poquoson-council-468-authorized-little-florida-sidewalk-contract-with-finley-asph
 ---
 
@@ -70,4 +91,4 @@ Poquoson is building a sidewalk on Little Florida Road, from the CVS to Gay Lynn
 
 Nobody needs to apply or pay anything to use it. When the work is done, the sidewalk is open to everyone.
 
-Mayor David Hux directed the city manager in January 2025 to scope and survey this stretch. The city put the project out to bid in August 2026. On September 28, 2026, the City Council voted 6–0 to let the city manager sign a $533,640.10 construction contract with Finley Asphalt & Concrete. Councilman Freeman made the motion and Councilwoman Emmett seconded it. Councilmembers Southall and Hubbard, Vice Mayor Bunting and Mayor Hux also voted yes. By then, the city had spent $135,859 on surveys and design plans for this and another sidewalk project.
+Councilmembers Keith Feigh and Anjie Emmett identified this segment as an area of concern in January 2025. Mayor David Hux then asked the council for consensus to have the city manager scope it and commission a detailed right-of-way survey. The city put the project out to bid in August 2026. On September 28, 2026, the City Council voted 6–0 to let the city manager sign a $533,640.10 construction contract with Finley Asphalt & Concrete. Councilman Freeman made the motion and Councilwoman Emmett seconded it. Councilmembers Southall and Hubbard, Vice Mayor Bunting and Mayor Hux also voted yes. By then, the city had spent $135,859 on surveys and design plans for this and another sidewalk project.

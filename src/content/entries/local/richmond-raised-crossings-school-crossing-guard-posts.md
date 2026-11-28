@@ -60,9 +60,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
+    date: 2026-11-28
   verdict: pass
-  notes: Confirmed the ordinance, quantities, unanimous vote, credited roles, reimbursement structure, and safety descriptions. No later project-specific record showed completion, cancellation, or loss of funding through Nov. 25, 2026.
+  notes: Confirmed the ordinance, quantities, unanimous vote, credited roles, federal reimbursement structure, and safety descriptions. The latest project-specific official record still identifies the funded project as scheduled; no later record showed completion, cancellation, or lost funding through Nov. 28, 2026.
 source_key: richmond-ord-2024-289
 ---
 

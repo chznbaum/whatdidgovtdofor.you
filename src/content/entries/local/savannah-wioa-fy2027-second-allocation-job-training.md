@@ -23,8 +23,12 @@ impact:
   - figure: 10 counties
     label: in coastal Georgia served by WorkSource Coastal
 status:
-  state: in-effect
-  as_of: 2026-11-26
+  state: under-threat
+  as_of: 2026-11-28
+  note: H.R. 9260, reported by the U.S. House Appropriations Committee on June 11, 2026, would rescind the federal advance funding that supplies this grant's $707,282 Adult allocation.
+  by:
+    - us-house-appropriations-committee
+  source: https://www.govinfo.gov/content/pkg/BILLS-119hr9260rh/html/BILLS-119hr9260rh.htm
 credit:
   - official: van-johnson
     role: led
@@ -56,12 +60,21 @@ sources:
   - title: WIOA Adult and Dislocated Worker Programs
     publisher: U.S. Department of Labor, Employment and Training Administration
     url: https://www.dol.gov/agencies/eta/workforce-investment/adult
+  - title: H.R. 9260, Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 2027
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/BILLS-119hr9260rh/html/BILLS-119hr9260rh.htm
+    date: 2026-06-11
 verification:
   writer:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the grant amounts, period, beneficiaries, vote and credit. Corrected the status because pending H.R. 9260 would rescind the federal advance funding supplying the $707,282 Adult allocation.
 source_key: savannah-council-actionminutes-2026-11-24-item-28
 ---
 

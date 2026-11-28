@@ -35,6 +35,37 @@ votes:
     date: 2026-08-03
     yes: 13
     no: 0
+    members:
+      - official: kelsea-bond
+        vote: yes
+      - official: matt-westmoreland
+        vote: yes
+      - official: eshe-collins
+        vote: yes
+      - official: jason-winston
+        vote: yes
+      - official: michael-julian-bond
+        vote: yes
+      - official: byron-amos
+        vote: yes
+      - official: jason-dozier
+        vote: yes
+      - official: liliana-bakhtiari
+        vote: yes
+      - official: alex-wan
+        vote: yes
+      - official: thomas-worthy
+        vote: yes
+      - official: mary-norwood
+        vote: yes
+      - official: andrea-boone
+        vote: yes
+      - official: wayne-martin
+        vote: yes
+      - official: dustin-hillis
+        vote: absent
+      - official: antonio-lewis
+        vote: absent
     source: https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4108&Inline=True
 sources:
   - title: Atlanta City Council regular meeting minutes, Aug. 3, 2026 (26-O-1413)
@@ -64,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
-  verdict: pass
-  notes: Confirmed the funding transfer, project scope and figures, beneficiaries, Dustin Hillis’s committee-chair role, and the 13–0 vote. A status search through Nov. 26 found no completion, cancellation, funding cut, or court action affecting the upgrades.
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the funding transfer, project scope, figures, beneficiaries, committee attribution, and current status. Added the council members named in the official roll call, including the two nonvoters.
 source_key: atlanta-council-4108-26-o-1413
 ---
 

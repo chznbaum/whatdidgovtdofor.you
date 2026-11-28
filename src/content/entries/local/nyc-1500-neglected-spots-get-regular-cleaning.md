@@ -56,9 +56,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
-  verdict: corrected
-  notes: Confirmed the service, funding, worker count, credits, and current operation. Updated the status with September 2026 performance data and narrowed claims that exceeded the cited evidence.
+    date: 2026-11-28
+  verdict: pass
+  notes: Confirmed the initiative’s scope, funding, worker count, launch date, credits, and continued operation through the cited FY2026 management report.
 source_key: nyc-mayor-2022-11-mayor-adams-consolidates-citywide-cleaning-functions-get-stuff-clean-14-5-million
 ---
 

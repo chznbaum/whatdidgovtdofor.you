@@ -1,6 +1,6 @@
 ---
 title: Landlords can't merge stabilized apartments to dodge rent limits
-dek: Since late 2023, an apartment made by combining rent-stabilized units stays stabilized, and its rent is capped at the old units' rents added together. Landlords who don't register units face bigger fines, and tenants have more room to prove fraud.
+dek: Since late 2023, an apartment made from at least one rent-stabilized unit stays stabilized. Its base rent generally starts with the old units' legal rents, plus increases allowed by law. Landlords who don't register units face $500 monthly fines after notice.
 level: state
 jurisdiction: ny
 action:
@@ -21,7 +21,7 @@ impact:
     label: monthly fine per unit when a notified landlord doesn't register it
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: brian-kavanagh
     role: sponsored
@@ -42,6 +42,16 @@ votes:
     yes: 84
     no: 60
     source: https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S02980&term=2023&Summary=Y&Actions=Y&Floor%26nbspVotes=Y
+  - chamber: New York State Senate
+    date: 2024-01-09
+    yes: 37
+    no: 25
+    source: https://www.nysenate.gov/legislation/bills/2023/S8011
+  - chamber: New York State Assembly
+    date: 2024-02-13
+    yes: 84
+    no: 63
+    source: https://assembly.state.ny.us/leg/?Actions=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y&Summary=Y&Text=Y&bn=S08011&default_fld=&term=2023
 sources:
   - title: Governor Hochul Signs Legislation to Strengthen Protections for Rent Stabilized Tenants Throughout New York State
     publisher: Office of the Governor of New York
@@ -73,12 +83,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the sponsors, signing dates, impact figures, original roll calls, and current status. Narrowed several claims to match the 2024 amendment and added its two final-passage votes.
 source_key: ny-gov-governor-hochul-signs-legislation-strengthen-protections-rent-stabilized-tenants-throughout
 ---
 
-Some landlords used to knock down the wall between two rent-stabilized apartments and set any rent they wanted for the new, bigger unit. Tenants called these "Frankenstein" apartments. Under this law, an apartment made from at least one rent-stabilized unit stays rent-stabilized. Its starting rent is capped at the legal rents of the old apartments added together, so a merger can't be used to escape rent limits.
+Some landlords used to knock down the wall between two rent-stabilized apartments and set any rent they wanted for the new, bigger unit. Tenants called these "Frankenstein" apartments. Under this law, an apartment made from at least one rent-stabilized unit stays rent-stabilized. Its base rent generally starts with the combined legal rents of the old apartments, plus guideline and other increases allowed by law. When alterations are made under a government preservation agreement, the government agency can instead set the initial rent. A landlord cannot use a merger to set an unrestricted rent.
 
-The law also makes it harder to dodge the rules in other ways. A landlord who wants to take a building out of rent stabilization because of a major renovation now needs the state housing agency's approval first. A landlord who doesn't register an apartment after the state sends notice faces a $500 fine per unit for each month it goes unregistered. If a tenant shows signs that a landlord schemed to deregulate an apartment, courts and the state weigh all the facts, and the tenant doesn't have to prove every element of common-law fraud. Tenants don't need to apply for any of this. These protections come with every rent-stabilized lease.
+The law also makes it harder to dodge the rules in other ways. An owner claiming an exemption based on a substantial rehabilitation begun in 2024 or later must seek the state housing agency's approval within a year after finishing the work and ultimately obtain approval. A landlord who doesn't register an apartment after the agency sends notice faces a $500 fine per unit for each month it goes unregistered. If a tenant raises a plausible claim that a landlord knowingly schemed to deregulate an apartment, courts and the state agency weigh all the circumstances; the tenant does not have to prove every element of common-law fraud. Tenants do not apply to have a newly combined unit remain stabilized, but someone seeking a fraud or overcharge ruling must raise the issue with the agency or a court.
 
 Sen. Brian Kavanagh and Assemblymember Linda Rosenthal sponsored the bill, and tenant advocates such as the Legal Aid Society pushed for it. It passed the Senate 37–25 and the Assembly 84–60 in June 2023. Gov. Kathy Hochul signed it on Dec. 22, 2023. Lawmakers then passed a negotiated amendment, which Hochul signed in March 2024.

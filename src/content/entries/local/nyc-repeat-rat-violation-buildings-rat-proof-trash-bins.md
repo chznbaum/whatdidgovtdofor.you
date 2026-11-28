@@ -1,6 +1,6 @@
 ---
-title: NYC buildings cited twice for rats must use rat-proof trash bins
-dek: Under 2022 city laws, a building with two or more rodent violations must keep its trash in rat-resistant containers for at least two years. Big construction jobs must hire an exterminator first, and four rat zones get proactive inspections.
+title: NYC buildings with repeat rat violations must use rat-resistant trash bins
+dek: Since April 2023, NYC buildings with two qualifying housing-code rat violations—or two health-code violations within 12 months—must use rat-resistant bins for at least two years. Big construction jobs must hire an exterminator first, and four rat zones get proactive inspections.
 level: local
 jurisdiction: nyc
 action:
@@ -12,19 +12,19 @@ topics:
   - health
   - housing
   - safety
-who_benefits: New Yorkers living near rat-infested buildings and construction sites, including the 37,545 properties in the city's four rat mitigation zones.
+who_benefits: New Yorkers living near rat-infested buildings and construction sites, including people in the four rat mitigation zones covering 37,545 properties.
 impact:
   - figure: 2 years
-    label: minimum time a building with 2+ rodent violations must use rat-resistant bins
+    label: minimum bin use after 2 qualifying violations under one of the two city codes
   - figure: 37,545
     label: properties in NYC's four rat mitigation zones, which get proactive inspections
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: shaun-abreu
     role: sponsored
-    note: Prime sponsor of the rat-proof bin law (Int. 460-A) and the rat mitigation zone law (Int. 459-A)
+    note: Prime sponsor of the rat-resistant bin law (Int. 460-A) and the rat mitigation zone law (Int. 459-A)
   - official: erik-bottcher
     role: sponsored
     note: As a City Council member, was prime sponsor of the law requiring exterminators before major construction (Int. 442-A)
@@ -72,12 +72,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed all four laws, sponsors, roll calls, mitigation-zone count and current codified provisions. Tightened the violation trigger and construction language and replaced the overstated “rat-proof” claim.
 source_key: nyc-mayor-2022-11-mayor-adams-signs-legislation-fight-rats-build-cleaner-city
 ---
 
-If your NYC building gets two or more rodent violations under the city's housing code, or two or more under its health code, its owner must keep the building's trash in approved rat-resistant containers for at least two years. The Sanitation Department can waive this only where it would cause undue hardship or a safety hazard. You don't have to do anything: the rule falls on the owner.
+For violations issued since April 1, 2023, once the city notifies an owner that a building has two qualifying housing-code rat violations, or two qualifying health-code violations within 12 months, the owner must use rat-resistant containers for at least two years. Timely corrected housing violations and dismissed or pending health violations generally do not count. New violations can restart the two-year period. Sanitation can waive the rule for undue burden or a public safety hazard. Tenants do not have to apply.
 
-The same package covers construction, which can stir rats out into nearby blocks. Before the city issues a permit for major work, such as a full demolition or a renovation of half or more of a building, the builder must show it has hired a licensed exterminator. The Health Department also had to set official rat mitigation zones by April 2023 and report every year on how well its work there is going. Today four zones, in the Bronx, Brooklyn and Manhattan, cover 37,545 properties that get proactive inspections. Another of the laws let Sanitation set trash set-out times by rule. Starting April 1, 2023, bags could go on the curb only after 8 p.m., or after 6 p.m. in a lidded bin.
+Construction can stir rats into blocks. Before issuing a permit for work on at least half of a building, an enlargement adding more than 25%, or a full or mostly full demolition, the city requires the applicant to certify it retained a licensed exterminator. The Health Department had to set rat mitigation zones by April 2023 and report yearly. Four zones in the Bronx, Brooklyn and Manhattan cover 37,545 properties that get proactive inspections. Another law let Sanitation set trash times by rule. Starting April 1, 2023, bags could go to the curb only after 8 p.m., or after 6 p.m. in a lidded bin.
 
-Council Members Shaun Abreu, Erik Bottcher and Chi Ossé wrote the bills. Sanitation Committee Chair Sandy Nurse joined them in pushing the package, which the council passed on Oct. 27, 2022. Three of the bills passed 44–6, with the council's five Republicans and Democrat Kalman Yeger voting no. The annual report bill passed unanimously. Mayor Eric Adams signed all four on Nov. 18, 2022.
+Council Members Shaun Abreu, Erik Bottcher and Chi Ossé sponsored the four bills. Sanitation Committee Chair Sandy Nurse joined them in pushing the package, which the council passed on Oct. 27, 2022. Three bills passed 44–6, with the council's five Republicans and Democrat Kalman Yeger voting no. The annual-report bill passed unanimously. Mayor Eric Adams signed all four on Nov. 18, 2022.

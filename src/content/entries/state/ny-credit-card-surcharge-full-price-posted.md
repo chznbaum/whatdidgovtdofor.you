@@ -15,12 +15,12 @@ topics:
 who_benefits: New Yorkers who pay with a credit card at stores, restaurants and other businesses that add a card fee.
 impact:
   - figure: $500
-    label: civil penalty per violation for a business that breaks the rule
+    label: maximum civil penalty per violation for a business that breaks the rule
   - figure: 145–0
     label: Assembly vote for the bill; the Senate passed it 62–0
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: jeremy-cooney
     role: sponsored
@@ -42,10 +42,10 @@ votes:
     no: 0
     by_party:
       D:
-        yes: 42
+        yes: 41
         no: 0
       R:
-        yes: 20
+        yes: 21
         no: 0
     source: https://www.nysenate.gov/legislation/bills/2023/S1048/amendment/A
 sources:
@@ -71,7 +71,12 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the law, sponsors, signer, chamber totals, consumer protections, and current status. Corrected the Senate party split, clarified that $500 is the maximum penalty, and removed an unsupported prevalence claim.
 source_key: ny-gov-governor-hochul-signs-four-new-laws-protect-consumers-price-gouging-medical-debt-and-unfair
 ---
 
@@ -79,4 +84,4 @@ If a New York business charges extra when you pay with a credit card, it has to 
 
 You don't need to do anything to get this protection. If a business breaks the rule, you can complain to the state's Division of Consumer Protection, which can help you get excess fees refunded, or to the Attorney General. The state and local governments can fine a business up to $500 for each violation.
 
-A 2018 court ruling held that New York's old surcharge law allowed card fees as long as the total price was posted, but many businesses still tacked on percentages at checkout. Sen. Jeremy Cooney and Assemblymember Amy Paulin carried the bill to write that rule into law and cap the fee. It passed the Assembly 145–0 and the Senate 62–0, with support from both parties. Gov. Kathy Hochul signed it on December 13, 2023, and it took effect February 11, 2024.
+A 2018 court ruling held that New York's old surcharge law allowed card fees as long as the total price was posted. Sen. Jeremy Cooney and Assemblymember Amy Paulin carried the bill to write that rule into law, cap the fee and let local governments enforce it. It passed the Assembly 145–0 and the Senate 62–0, with support from both parties. Gov. Kathy Hochul signed it on December 13, 2023, and it took effect February 11, 2024.

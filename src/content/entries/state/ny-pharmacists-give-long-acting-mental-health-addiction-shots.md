@@ -1,6 +1,6 @@
 ---
 title: Pharmacists can give long-acting mental health and addiction shots
-dek: Since April 1, 2024, if you get a long-acting injection for a mental health condition or a substance use disorder, a certified New York pharmacist can give you your maintenance doses. Before, you had to go back to a clinic or hospital.
+dek: Since April 1, 2024, if you get a long-acting injection for a mental health condition or a substance use disorder, a certified New York pharmacist can give you your maintenance doses. Before, pharmacists could not administer them.
 level: state
 jurisdiction: ny
 action:
@@ -65,12 +65,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the enacted bill text, sponsors, Senate vote, implementation rules, and current status. Narrowed two statements that overstated where patients previously received injections and what the 2023 amendment changed.
 source_key: ny-gov-governor-hochul-signs-legislation-expand-patient-access-and-tackle-rising-cost-prescription
 ---
 
-Some medicines for schizophrenia, other mental health conditions and addiction come as shots that last for weeks. They work only if you keep your appointments, and getting to a clinic or hospital for every dose can be hard, especially in rural areas. Since April 1, 2024, a New York pharmacist certified by the state can give you those maintenance doses at your local pharmacy.
+Some medicines for schizophrenia, other mental health conditions and addiction come as shots that last for weeks. They work only if you keep your appointments, and getting to a prescriber’s office or another medical setting for every dose can be hard, especially in rural areas. Since April 1, 2024, a New York pharmacist certified by the state can give you those maintenance doses at your local pharmacy.
 
 You need a prescription, and your first dose still comes from your prescriber, who decides you're ready for ongoing shots. The pharmacist has to get your consent, check for reasons you shouldn't get the shot, keep emergency allergy treatment on hand, and give it in a private space. Within five days, the pharmacist must tell your prescriber the dose was given. They must also report a missed dose or a bad reaction.
 
-Sen. Neil Breslin and Assemblymember John McDonald, a pharmacist, first won the right for pharmacists to give these shots in a 2022 law. That law was limited to shots in the upper arm, but many of these drugs are given in the hip. Their 2023 follow-up removed that limit, covered every FDA-approved injection for these conditions, required the pharmacist to notify your prescriber, and set the April 2024 start date. Breslin's bill memo said New York was one of 14 states that didn't let pharmacists give long-acting antipsychotics. The Senate passed the 2023 bill 60–1, and Gov. Kathy Hochul signed it on Dec. 22, 2023.
+Sen. Neil Breslin and Assemblymember John McDonald, a pharmacist, first won the right for pharmacists to give these shots in a 2022 law. That law was limited to shots in the upper arm, but many of these drugs are given in the hip. Their 2023 follow-up removed that limit, making FDA-approved long-acting injections for these conditions eligible regardless of injection site. It also required the pharmacist to notify your prescriber and set the April 2024 start date. Breslin's bill memo said New York was one of 14 states that didn't let pharmacists give long-acting antipsychotics. The Senate passed the 2023 bill 60–1, and Gov. Kathy Hochul signed it on Dec. 22, 2023.

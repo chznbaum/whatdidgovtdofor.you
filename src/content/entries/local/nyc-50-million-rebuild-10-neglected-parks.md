@@ -5,8 +5,9 @@ level: local
 jurisdiction: nyc
 action:
   type: budget
-  name: Community Parks Initiative, Fiscal Year 2027 capital investments
-  date: 2026-03-05
+  name: Fiscal Year 2027 Adopted Capital Budget
+  identifier: Res. 0542-2026
+  date: 2026-06-30
 topics:
   - infrastructure
   - health
@@ -26,7 +27,7 @@ status:
 credit:
   - official: zohran-mamdani
     role: proposed
-    note: Announced the $50 million for the 10 parks as part of his administration's fiscal 2027 capital investments
+    note: Put the $50 million in his administration's proposed fiscal 2027 capital plan and announced it for the 10 parks
   - official: tricia-shimamura
     role: implemented
     note: NYC Parks Commissioner; her department runs the Community Parks Initiative and began the community design process
@@ -35,6 +36,13 @@ sources:
     publisher: NYC Mayor's Office
     url: https://www.nyc.gov/mayors-office/news/2026/03/mayor-mamdani-announces--50-million-capital-investment-to-recons
     date: 2026-03-05
+  - title: Fiscal Year 2027 capital budget adoption, Resolution 0542-2026
+    publisher: New York City Council
+    url: https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=6109C434-DA1B-40E4-9822-D54699A80AA3&ID=8123296
+    date: 2026-06-30
+  - title: FY 2027 September Capital Commitment Plan - Volume 3
+    publisher: NYC Mayor's Office of Management and Budget
+    url: https://www.nyc.gov/assets/omb/downloads/pdf/ccp/fy27/ccp-09-26c.pdf
   - title: Mayor Zohran Mamdani announces $19.5M for Bronx park upgrades as part of citywide investment
     publisher: Bronx Times
     url: https://www.bxtimes.com/zohran-mamdani-announces-bronx-park-upgrades/
@@ -59,9 +67,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-24
+    date: 2026-11-28
   verdict: corrected
-  notes: Confirmed the $50 million, 10 sites, 116,500-person estimate, Bronx allocation, and current project activity. Updated the status with September evidence and narrowed two overstated descriptions.
+  notes: Confirmed the funding, 10 sites, beneficiary estimate, current design activity, and credited officials. Corrected the action to the June 30 adopted capital budget rather than the March 5 announcement.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 
@@ -69,4 +77,4 @@ New York City is spending $50 million to fully rebuild 10 neighborhood parks and
 
 You don't need to apply for anything. Before each design is drawn, NYC Parks holds community meetings where neighbors say how they use the park and what they want, such as new play equipment, seating, courts and more green space. Full rebuilds usually take three to four years.
 
-Mayor Zohran Mamdani and Parks Commissioner Tricia Shimamura announced the money in March 2026 as part of the city's fiscal 2027 capital spending. It runs through the Community Parks Initiative, which has finished 70 park rebuilds over the past decade. With these 10, the program has 57 active projects. Advocates noted that the mayor's overall parks budget still fell short of his campaign pledge to give parks 1% of city spending.
+Mayor Zohran Mamdani and Parks Commissioner Tricia Shimamura announced the money in March 2026 as part of the mayor's proposed fiscal 2027 capital spending. The City Council adopted the capital budget on June 30, and the September commitment plan continued to list the reconstruction projects. The work runs through the Community Parks Initiative, which has finished 70 park rebuilds over the past decade. With these 10, the program has 57 active projects. Advocates noted that the mayor's overall parks budget still fell short of his campaign pledge to give parks 1% of city spending.

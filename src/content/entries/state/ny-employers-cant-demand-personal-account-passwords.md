@@ -18,7 +18,7 @@ impact:
     label: date employers had to stop asking for your personal-account logins
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: jeffrey-dinowitz
     role: sponsored
@@ -63,7 +63,12 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the law’s scope, exceptions, sponsors, effective date, roll calls, and current codification. Added the omitted decade-long legislative history and updated the status check date.
 source_key: ny-gov-governor-hochul-signs-legislation-strengthen-workers-rights-new-york-state
 ---
 
@@ -71,4 +76,4 @@ Your boss, or a company you're applying to, can't ask for or demand the username
 
 You don't need to do anything to be covered. The law has limits. An employer can still require logins to accounts it gives you for work, with notice, and to its own computer systems. It can look at anything you've posted publicly. Law enforcement agencies, fire departments and the state prison and parole department are exempt.
 
-Assemblymember Jeffrey Dinowitz and Sen. Jessica Ramos sponsored the bill. It passed the Assembly 123–25 in March 2023 and the Senate 43–18 that May. Gov. Kathy Hochul signed it on September 14, 2023, and it took effect 180 days later, on March 12, 2024.
+Assemblymember Jeffrey Dinowitz and Sen. Jessica Ramos sponsored the bill. Versions of the measure had been introduced for more than a decade, going back to the 2011–12 legislative session. It passed the Assembly 123–25 in March 2023 and the Senate 43–18 that May. Gov. Kathy Hochul signed it on September 14, 2023, and it took effect 180 days later, on March 12, 2024.

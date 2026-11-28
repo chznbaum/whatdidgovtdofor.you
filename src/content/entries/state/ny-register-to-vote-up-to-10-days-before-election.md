@@ -1,6 +1,6 @@
 ---
 title: You can register to vote in New York up to 10 days before an election
-dek: Since Jan. 1, 2023, New Yorkers can register in person up to 10 days before an election, down from 25. A mailed form can be postmarked as late as 15 days before, and the board must receive it by day 10.
+dek: Since Jan. 1, 2023, New Yorkers can register in person up to 10 days before primary and general elections, down from 25; special elections already used 10 days. Mailed forms can be postmarked as late as 15 days before any election and must arrive by day 10.
 level: state
 jurisdiction: ny
 action:
@@ -11,15 +11,15 @@ action:
   effective: 2023-01-01
 topics:
   - voting
-who_benefits: New Yorkers who register to vote, or re-register, in the weeks just before an election.
+who_benefits: New Yorkers who register to vote in the weeks just before an election.
 impact:
   - figure: 10 days
-    label: before an election, the last day to register in person (it was 25)
+    label: before a primary or general election, the in-person deadline (it was 25)
   - figure: 15 days
     label: before an election, the latest postmark for a mailed registration (it was 25)
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: brian-kavanagh
     role: sponsored
@@ -59,12 +59,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the enactment, sponsors, final votes, and current 10-day deadline. Corrected the description of the former in-person deadline because special elections already used a 10-day cutoff.
 source_key: ny-gov-governor-hochul-signs-legislation-expanding-time-voter-registration
 ---
 
-New Yorkers have more time to get on the voter rolls before an election. You can register in person at your board of elections up to 10 days before Election Day. Before 2023, the cutoff was 25 days. If you register by mail, your form needs a postmark at least 15 days before the election and has to reach the board by day 10. Under the old rules, the postmark deadline was 25 days out and the form had to arrive by day 20.
+New Yorkers have more time to get on the voter rolls before an election. You can register in person at your board of elections up to 10 days before a primary or general election. Before 2023, the cutoff for those elections was 25 days. If you register by mail, your form needs a postmark at least 15 days before the election and has to reach the board by day 10. Under the old rules, the postmark deadline was 25 days out and the form had to arrive by day 20.
 
-The change applies to primary, general and special elections. A form the board gets by the deadline lets you vote in the next election. There's nothing extra to apply for. Just register by the new deadline. Ten days is as late as New York's constitution allows, so the state can't push the deadline any closer to the election without a constitutional change.
+The new mail deadlines apply to primary, general and special elections. The in-person change applied to primary and general elections; special elections already used a 10-day deadline. A form the board gets by the deadline lets you vote in the next election. There's nothing extra to apply for. Just register by the new deadline. Ten days is as late as New York's constitution allows, so the state can't push the deadline any closer to the election without a constitutional change.
 
 Sen. Brian Kavanagh sponsored the bill, and it passed the Senate three times in 2021 and 2022. Assemblymember Robert Carroll carried it in the Assembly, which passed it 102–42 in June 2022. Gov. Kathy Hochul signed it on Dec. 23, 2022, and it took effect Jan. 1, 2023.

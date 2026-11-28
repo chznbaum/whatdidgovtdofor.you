@@ -21,7 +21,7 @@ impact:
     label: budgeted for upgrades to CARITAS emergency shelters
 status:
   state: in-effect
-  as_of: 2026-03-19
+  as_of: 2026-11-28
   note: The 2024 amendment left $1,202,945.05 appropriated after the council recaptured $80,342.95 that St. Joseph's Villa did not use. Later city budget reports show spending on the grant lines through fiscal year 2025 but do not establish that every amended award was fully paid.
   source: https://rva.gov/sites/default/files/2026-03/2026.03.19-BSP-FY27ProposedBudget.pdf
 credit:
@@ -88,9 +88,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
-  verdict: pass
-  notes: Confirmed the original and amended appropriations, all five award amounts, patrons, unanimous nine-member vote, service descriptions, federal funding source, and latest available status evidence. No later recapture, repeal, cancellation, or court block was found.
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the appropriations, amendment, patrons, vote, service details, and current operation of the Homeless Connection Line. Updated the status check date after finding no later recapture, repeal, cancellation, or court block.
 source_key: richmond-ord-2022-099
 ---
 

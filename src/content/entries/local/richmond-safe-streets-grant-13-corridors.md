@@ -22,10 +22,16 @@ impact:
     label: of bike lanes to get permanent concrete separation from traffic
 status:
   state: phasing-in
-  as_of: 2026-06-30
-  note: A city fourth-quarter capital report listed $1,078,916 in life-to-date expenditures through June 30, 2026 but gave no status comment for the project. The city's April 14, 2026 procurement forecast anticipated a solicitation for the work in the third quarter of 2026. We found no later public update.
-  source: https://rva.gov/sites/default/files/2026-09/FY26%204th%20Quarter%20CIP%20Report.pdf
+  as_of: 2026-10-19
+  note: A city fourth-quarter capital report listed $1,078,916 in life-to-date expenditures through June 30, 2026 but gave no status comment for the project. The city's Oct. 19, 2026 procurement forecast anticipated a solicitation in the fourth quarter of 2026. No later project-specific award or construction update was found.
+  source: https://rva.gov/sites/default/files/2026-10/Forecast%20Projects%20Calendar%20-%20October%202026.pdf
 credit:
+  - official: louise-lockett-gordon
+    role: led
+    note: Chaired the Safe and Healthy Streets Commission when it adopted the safety strategies and supplemental planning needs behind the grant
+  - official: richmond-safe-and-healthy-streets-commission
+    role: proposed
+    note: Adopted the safety strategies and supplemental planning needs behind the grant project
   - official: levar-stoney
     role: proposed
     note: He and Councilmember Robertson were patrons of the ordinance; his administration's Department of Public Works applied for and received the grant
@@ -61,14 +67,17 @@ sources:
     publisher: Office of Sen. Tim Kaine
     url: https://www.kaine.senate.gov/press-releases/warner-and-kaine-announce-over-256-million-in-funding-for-safety-improvements-in-virginia-beach-and-richmond
     date: 2023-12-11
+  - title: Safe and Healthy Streets Commission 2022 annual report
+    publisher: City of Richmond
+    url: https://www.rva.gov/sites/default/files/2023-04/Safe%20and%20Healthy%20Streets%20Commission%202022.pdf
   - title: FY 2026 fourth-quarter capital improvement plan report
     publisher: City of Richmond
     url: https://rva.gov/sites/default/files/2026-09/FY26%204th%20Quarter%20CIP%20Report.pdf
     date: 2026-06-30
-  - title: Forecast calendar for anticipated solicitations, revised April 14, 2026
+  - title: Forecast calendar for anticipated solicitations, revised October 19, 2026
     publisher: City of Richmond
-    url: https://www.rva.gov/sites/default/files/2026-04/Forecast%20Projects%20Calendar%20-%20Apr%202026.pdf
-    date: 2026-04-14
+    url: https://rva.gov/sites/default/files/2026-10/Forecast%20Projects%20Calendar%20-%20October%202026.pdf
+    date: 2026-10-19
 verification:
   writer:
     model: claude-opus-5-5
@@ -77,14 +86,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
-  verdict: pass
-  notes: Confirmed the ordinance, award and match amounts, 13-corridor scope, planned improvements, credits, adoption date, expenditures, and phased status against Richmond and federal records. No project-specific cancellation, funding cut, or later progress report was found.
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the award, match, 13-corridor scope, planned treatments and 8–0 adoption. Updated the procurement status and credited the commission that developed the grant strategies.
 source_key: richmond-ord-2024-278
 ---
 
-Richmond is putting $10.77 million in federal money toward fixing streets where people get hurt most. The grant covers 13 corridors with many fatal or serious-injury crashes. Planned work includes pedestrian hybrid beacons, which stop traffic when someone activates them to cross. It also adds curb extensions and median islands that shorten crossings, makes bus stops accessible, and puts concrete barriers along 1.93 miles of bike lanes. Other pieces include LED streetlights, flashing yellow left-turn arrows, easier-to-see traffic signals, better stop signs at risky intersections, and red-light cameras where red-light crashes have killed or seriously injured people.
+Richmond is putting $10.77 million in federal money toward streets where people get hurt most. The grant covers 13 corridors with fatal or serious-injury crashes. Planned work includes pedestrian beacons that stop traffic when someone activates them to cross; curb extensions and median islands that shorten crossings; accessible bus stops; and concrete barriers along 1.93 miles of bike lanes. It also includes LED streetlights, flashing yellow left-turn arrows, clearer traffic signals, better stop signs at risky intersections, and red-light cameras at sites with fatal or serious-injury red-light crashes.
 
-You don't have to apply. The work happens on public streets. The city set a goal to spend 75% of all its Safe Streets and Roads for All funds in areas of persistent poverty or historically disadvantaged communities. Part of this grant also pays for a speed management plan, wider accessibility audits, and work with the Richmond Behavioral Health Authority on screening, assessment and treatment meant to address substance-use disorders before they lead to a fatal or serious-injury crash.
+No application is needed; the work happens on public streets. The city aims to spend 75% of Safe Streets and Roads for All funds in areas of persistent poverty or historically disadvantaged communities. Part of this grant pays for a speed management plan, wider accessibility audits, and work with the Richmond Behavioral Health Authority on screening, assessment and treatment meant to address substance-use disorders before they lead to a fatal or serious-injury crash.
 
-The U.S. Department of Transportation awarded the grant in December 2023. It was Richmond's second award that year from the Safe Streets and Roads for All program, created by the 2021 infrastructure law. In 2024, Mayor Levar Stoney and Councilmember Ellen Robertson were patrons of the ordinance to accept the money and set up the project. City Council adopted it on November 12, 2024. Richmond's $2.69 million match brings the total to $13.46 million.
+The Safe and Healthy Streets Commission, chaired by Louise Lockett Gordon, adopted the safety strategies and planning needs behind the grant. The U.S. Department of Transportation awarded Richmond $10.77 million in December 2023, its second Safe Streets and Roads for All award that year. The 2021 infrastructure law created the program. Mayor Levar Stoney and Councilmember Ellen Robertson were patrons of the ordinance to accept the money and set up the project. City Council adopted it November 12, 2024; Richmond's $2.69 million match brings the total to $13.46 million.

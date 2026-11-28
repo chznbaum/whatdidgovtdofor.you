@@ -1,6 +1,6 @@
 ---
-title: Manufactured home park residents can match any offer to buy their park
-dek: Since April 2024, when a New York manufactured home park is sold, its homeowners get first chance to buy it by matching the offer. Before, they had that chance only if the buyer planned to use the land for something else.
+title: Manufactured homeowners can match a sale offer for their park
+dek: Since April 2024, when a New York park owner plans to accept or counter a bona fide offer, its homeowners have a right to buy the park by matching the price and terms. Before, that right applied only if the buyer planned to use the land for something else.
 level: state
 jurisdiction: ny
 action:
@@ -19,7 +19,7 @@ impact:
     label: time homeowners have to say they plan to make an offer
 status:
   state: in-effect
-  as_of: 2026-11-26
+  as_of: 2026-11-28
 credit:
   - official: james-skoufis
     role: sponsored
@@ -62,12 +62,17 @@ verification:
     model: claude-opus-5-5
     via: claude-code
     date: 2026-11-26
-  verdict: pending
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-11-28
+  verdict: corrected
+  notes: Confirmed the law, sponsors, Senate roll call, effective date, and current status. Narrowed the headline and explainer to the homeowners and sale offers actually covered by the statute.
 source_key: ny-gov-governor-hochul-signs-legislation-support-homeowners-manufactured-home-parks
 ---
 
-Many people in manufactured home parks own their homes but rent the land under them, so a new park owner can raise lot rents or change the rules. Under this law, when an owner puts a New York park up for sale, or gets an offer it plans to accept or counter, the sale is subject to the homeowners' right to buy. The owner has to tell the homeowners and the state housing agency the price and terms. The old law gave homeowners this chance only when the buyer promised to use the land for something else, which left out most sales.
+Many people in manufactured home parks own their homes but rent the land under them, so a new park owner can raise lot rents or change the rules. Under this law, every agreement to buy a New York park is subject to the homeowners' right to buy. If an owner markets the park, the sale materials must say that any deal is subject to that right. When the owner receives a bona fide offer it plans to accept or counter, it must tell the homeowners and the state housing agency the price and terms. The old law applied only when the buyer certified that it intended to use the land for something other than manufactured-home lot rentals.
 
-To use the right, homeowners have 60 days to say they plan to make an offer. That takes the park's homeowners' association, or more than half the homeowners if there's no association. They then have 140 days from the owner's notice to deliver an offer that matches the price and terms. If the owner later cuts the price or changes the terms a lot, the homeowners get 30 more days to match the new deal.
+To use the right, homeowners have 60 days to say they plan to make an offer. That takes the park's homeowners' association, or more than half the homeowners if there is no association. The executed matching offer is due within 140 days of the owner's original notice. If the owner later cuts the price or changes the terms substantially, the homeowners get 30 more days after receiving the revised terms to match the new deal.
 
 Sen. James Skoufis and Assemblymember Fred Thiele sponsored the bill. Gov. Kathy Hochul vetoed an earlier version in 2022. The revised bill passed the Senate 53–9 in June 2023, with Republican as well as Democratic votes, and then passed the Assembly. Hochul signed it on October 25, 2023, and it took effect in April 2024.
