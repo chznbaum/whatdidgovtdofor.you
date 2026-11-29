@@ -35,25 +35,6 @@ votes:
     date: 2026-05-28
     yes: 9
     no: 0
-    members:
-      - official: joseph-bodek
-        vote: yes
-      - official: rebecca-williams
-        vote: yes
-      - official: james-baker
-        vote: yes
-      - official: michele-delisfort
-        vote: yes
-      - official: lourdes-leon
-        vote: yes
-      - official: alexander-mirabella
-        vote: yes
-      - official: kimberly-palmieri-mouded
-        vote: yes
-      - official: stanley-neron
-        vote: yes
-      - official: joseph-signorello-iii
-        vote: yes
     source: https://ucnj.org/commissioners/wp-content/uploads/sites/29/2026/06/COB-Minutes-Date-5-28-2026-Meeting-Type-REGULAR.pdf
 sources:
   - title: Board of County Commissioners regular meeting minutes, May 28, 2026 (Resolution 2026-365)
@@ -85,13 +66,13 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
-  verdict: pass
-  notes: Confirmed the grant, planned services and locations, licensing requirement, 2027 target, 9–0 vote, commissioner roster and credit against the cited sources. No later launch, cancellation, funding cut or court action was found.
+    date: 2026-11-29
+  verdict: corrected
+  notes: Confirmed the grant amount, planned services and locations, 2027 target, licensing requirement, attribution, party, and 9–0 tally. No later launch, cancellation, funding cut, or court action was found as of November 29, 2026.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 
-Union County is getting a pediatric health van that will bring children's care to their own neighborhoods. RWJBarnabas Health clinicians will staff it. They'll provide health screenings, physicals, vaccines, routine preventive care and health education. Stops are planned in Linden, Union Township, Rahway, Elizabeth, Plainfield and other towns, so families won't have to travel to a far-off office. To learn about county clinics and registration, call the Union County Office of Health Management at 908-965-3627.
+Union County is getting a pediatric health van that will bring children's care to their own neighborhoods. RWJBarnabas Health clinicians will staff it. They'll provide health screenings, physicals, vaccines, routine preventive care and health education. Stops are planned in Linden, Union Township, Rahway, Elizabeth, Plainfield and other towns, so families can get care closer to home. To learn about county clinics and registration, call the Union County Office of Health Management at 908-965-3627.
 
 The money is a $1,479,806 grant from the New Jersey Department of Health. It reaches the county through RWJBarnabas Health. Commissioner Kimberly Palmieri-Mouded carried the May 28 resolution that added the grant to the county's 2026 budget, and all nine commissioners voted yes. On June 10, Chairman Joseph Bodek and RWJBarnabas Health announced the partnership. It follows a similar van that started running in Essex County that April.
 

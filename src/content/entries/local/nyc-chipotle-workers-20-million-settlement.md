@@ -6,7 +6,7 @@ jurisdiction: nyc
 action:
   type: settlement
   name: Consent Order — NYC Department of Consumer and Worker Protection v. Chipotle Mexican Grill, Inc.
-  date: 2022-08-09
+  date: 2022-08-08
   effective: 2022-10-03
 topics:
   - work
@@ -21,7 +21,7 @@ impact:
     label: employees who received restitution
 status:
   state: delivered
-  as_of: 2024-09-16
+  as_of: 2026-11-29
   note: The city's fiscal 2024 management report says the settlement provided more than 9,200 employees approximately $20 million in restitution.
   source: https://www.nyc.gov/assets/operations/downloads/pdf/mmr2024/2024_mmr.pdf
 credit:
@@ -29,8 +29,8 @@ credit:
     role: led
     note: Led DCWP during the investigation, the September 2019 lawsuit and the 2021 citywide expansion
   - official: vilda-vera-mayuga
-    role: led
-    note: Led DCWP when the agency reached and announced the settlement
+    role: issued
+    note: Led DCWP when the agency entered and announced the consent order
   - official: 32bj-seiu
     role: championed
     note: Brought Chipotle workers' Fair Workweek complaints to the city starting in 2018
@@ -45,7 +45,7 @@ sources:
   - title: Consent Order — DCWP v. Chipotle Mexican Grill, Inc.
     publisher: NYC Department of Consumer and Worker Protection
     url: https://www.nyc.gov/assets/dca/downloads/pdf/workers/Settlement-Chipotle-Mexican-Grill-Inc-08-2022.pdf
-    date: 2022-08-09
+    date: 2022-08-08
   - title: Chipotle Fair Work Week Settlement
     publisher: Arden Claims Services for NYC Department of Consumer and Worker Protection
     url: https://chipotlefairworkweeksettlement.com/
@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
+    date: 2026-11-29
   verdict: corrected
-  notes: Confirmed the settlement terms, enforcement history, credited organizations, and payout. A later city report shows that more than 9,200 workers—not all 13,000 initially estimated as eligible—received about $20 million.
+  notes: Confirmed the worker count, payout, settlement terms, enforcement history, credited organizations, and delivered status. Corrected the signed date and commissioner’s role, and refreshed the status check.
 source_key: nyc-mayor-2022-08-mayor-adams-department-consumer-worker-protection-settlement-chipotle-mexican
 ---
 

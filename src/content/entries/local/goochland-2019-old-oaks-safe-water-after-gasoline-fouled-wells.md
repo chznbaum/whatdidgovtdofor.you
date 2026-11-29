@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
+    date: 2026-11-29
   verdict: pass
-  notes: Confirmed the contract, figures, unanimous vote, credited chair and party, completion, and conveyance against the official records. EPA’s October 2026 data still lists Crozier active, and no rollback or cancellation was found.
+  notes: Confirmed the contract, funding, contamination figures, 5-0 vote, credited chair and party, completion, and conveyance against official records. EPA’s October 2026 data still lists the Crozier system as active, with no rollback or cancellation found.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

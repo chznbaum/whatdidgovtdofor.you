@@ -100,9 +100,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
+    date: 2026-11-29
   verdict: pass
-  notes: Confirmed the enacted law, dates, impact figures, credits, parties, and all three vote totals. Pharmacy Board minutes through September and state rules current through October 27 show no later implementation action, so the phasing-in status remains accurate.
+  notes: Confirmed the enacted law, dates, impact figures, credits, parties, and all three vote totals. The latest published Pharmacy Board materials still support the phasing-in status and August 19 evidence date.
 source_key: ga-20252026-sb195
 ---
 

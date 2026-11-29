@@ -1,6 +1,6 @@
 ---
 title: 1,500 neglected NYC spots now get regular cleaning
-dek: Since late 2022, a Sanitation Department task force has cleaned about 1,500 underpasses, medians, step streets and other public spaces no city agency looked after. The $14.5 million plan also brought back highway ramp cleaning and funded park and rat-control crews.
+dek: Since late 2022, a Sanitation Department task force has cleaned about 1,500 underpasses, medians, step streets and other public spaces that lacked dedicated cleaning crews. The $14.5 million plan also brought back highway ramp cleaning and funded park and rat-control crews.
 level: local
 jurisdiction: nyc
 action:
@@ -11,7 +11,7 @@ action:
 topics:
   - health
   - infrastructure
-who_benefits: New Yorkers who live near or walk past about 1,500 underpasses, medians, greenways and step streets that had no city agency assigned to clean them.
+who_benefits: New Yorkers who live near or walk past about 1,500 underpasses, medians, greenways and step streets that lacked dedicated cleaning resources.
 impact:
   - figure: 1,500
     label: neglected public spaces put on a regular Sanitation cleaning schedule
@@ -31,10 +31,17 @@ credit:
   - official: jessica-tisch
     role: implemented
     note: As Sanitation Commissioner, helped develop the plan, identified cleaning gaps with partner agencies and set up the task force
+  - official: meera-joshi
+    role: led
+    note: As deputy mayor for operations, led coordination among the participating agencies
 sources:
   - title: Mayor Adams Consolidates Citywide Cleaning Functions to 'Get Stuff Clean,' Announces $14.5 Million in New Funding for Clean Streets and Parks
     publisher: Office of the Mayor of New York City
     url: https://www.nyc.gov/mayors-office/news/2022/11/mayor-adams-consolidates-citywide-cleaning-functions-get-stuff-clean-14-5-million
+    date: 2022-11-10
+  - title: Transcript of Mayor Adams Announcing the Get Stuff Clean Initiative
+    publisher: Office of the Mayor of New York City
+    url: https://www.nyc.gov/mayors-office/news/2022/11/transcript-mayor-adams-consolidates-citywide-cleaning-functions-get-stuff-clean-announces
     date: 2022-11-10
   - title: Adams unveils interagency effort to clean up over 1,000 neglected trash ridden zones across NYC
     publisher: PoliticsNY
@@ -56,14 +63,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
-  verdict: pass
-  notes: Confirmed the initiative’s scope, funding, worker count, launch date, credits, and continued operation through the cited FY2026 management report.
+    date: 2026-11-29
+  verdict: corrected
+  notes: Confirmed the launch, funding, staffing, effective date, FY2026 activity, and continued funding. Added the deputy mayor who led interagency coordination and corrected language that misstated why the locations went uncleaned.
 source_key: nyc-mayor-2022-11-mayor-adams-consolidates-citywide-cleaning-functions-get-stuff-clean-14-5-million
 ---
 
-For decades, some New York City public spaces had no one assigned to clean them: highway underpasses, the Ocean Parkway median, the Allen Street Mall on the Lower East Side, and step streets. Because of an interagency deal from the 1980s, each city agency could say the trash was another agency's job. In November 2022 the city made the Sanitation Department responsible for these "no man's land" areas. A new Targeted Neighborhood Task Force now cleans about 1,500 of them on a regular schedule.
+For decades, some New York City public spaces had no dedicated cleaning crews: highway underpasses, the Ocean Parkway median, the Allen Street Mall on the Lower East Side, and step streets. Because of an interagency deal from the 1980s, each city agency could say the trash was another agency's job. In November 2022 the city made the Sanitation Department responsible for these "no man's land" areas. A new Targeted Neighborhood Task Force now cleans about 1,500 of them on a regular schedule.
 
 The $14.5 million plan also funded 200 new sanitation worker positions. It expanded litter-basket service at bridge entrances, park edges and tourist areas, and brought back regular cleaning of highway on- and off-ramps, which the city had stopped when the pandemic began. It also paid for evening cleanup and rat-control shifts in parks, more rat control from the Health Department, and cameras to catch illegal dumping. You don't have to apply or do anything. The work is a city service.
 
-Mayor Eric Adams proposed and funded the plan, and Sanitation Commissioner Jessica Tisch worked with agency partners to identify cleaning gaps and set up the task force. In May 2025, Adams proposed making task-force funding permanent at $3.6 million a year, rising to $6.3 million by fiscal 2029. The task force remained active in fiscal 2026, when it reported 10,665 location cleanings; activity fell 19 percent from the prior year because crews were diverted to snow operations.
+Mayor Eric Adams proposed and funded the plan. Sanitation Commissioner Jessica Tisch worked with agency partners to identify cleaning gaps and set up the task force, while Deputy Mayor Meera Joshi led coordination among the participating agencies. In May 2025, Adams proposed making task-force funding permanent at $3.6 million a year, rising to $6.3 million by fiscal 2029. The task force remained active in fiscal 2026, when it reported 10,665 location cleanings; activity fell 19 percent from the prior year because crews were diverted to snow operations.
