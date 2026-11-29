@@ -130529,10 +130529,11 @@
   "date": "2026-11-13"
  },
  "hennepin-26-0265": {
-  "decision": "promising",
-  "reason": "triage: CDC funds for childhood lead poisoning prevention",
+  "decision": "drafted",
+  "reason": "The Hennepin County Board accepted $508,253 more in CDC money and extended the county's childhood lead poisoning prevention work through Sept. 29, 2027, which means continued blood lead screening outreach and help with lead hazards for children at high risk.",
+  "file": "src/content/entries/local/hennepin-cdc-childhood-lead-poisoning-prevention-2027.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "hennepin-26-0266": {
   "decision": "skip",
@@ -130565,10 +130566,11 @@
   "date": "2026-11-13"
  },
  "hennepin-26-0271": {
-  "decision": "promising",
-  "reason": "triage: small grant for homeless veterans services",
+  "decision": "drafted",
+  "reason": "The Hennepin County Board accepted $110,234 in state money to keep paying one staff member who helps homeless veterans get disability pay, pensions and other income, a direct service to working-class veterans.",
+  "file": "src/content/entries/local/hennepin-homeless-veterans-income-help-through-june-2027.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "hennepin-26-0272": {
   "decision": "skip",
@@ -130607,10 +130609,10 @@
   "date": "2026-11-13"
  },
  "hennepin-26-0278": {
-  "decision": "promising",
-  "reason": "triage: pilot to cut recording fees for homeowners",
+  "decision": "skip",
+  "reason": "This is mainly a test of the county's own recording process. The Legistar record shows the pilot covers only one owner-occupied parcel in each commissioner district (about seven homes in total), and its only benefit to them is $273 in waived recording and examination fees, which is too small a direct effect on working people to make an entry.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "hennepin-26-0279": {
   "decision": "skip",
@@ -130775,16 +130777,18 @@
   "date": "2026-11-13"
  },
  "duluth-26-0715r": {
-  "decision": "promising",
-  "reason": "triage: $150k grant accepted for Cross City Trail construction",
+  "decision": "drafted",
+  "reason": "The council accepted a $150,000 federal grant, with a $300,000 state match, to build part of a paved, accessible public trail and transportation link in western Duluth. That is concrete public infrastructure, and none of the existing entries covers it.",
+  "file": "src/content/entries/local/duluth-cross-city-trail-federal-recreational-trail-grant.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "duluth-26-0716r": {
-  "decision": "promising",
-  "reason": "triage: $300k grant accepted for Cross City Trail construction",
+  "decision": "drafted",
+  "reason": "The council accepted a $300,000 state grant (matched by $150,000 in federal money) to build part of Duluth's Cross City Trail. That pays for walking and biking infrastructure in western Duluth, and no existing entry covers it.",
+  "file": "src/content/entries/local/duluth-cross-city-trail-300000-state-grant.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "duluth-26-0720r": {
   "decision": "skip",
@@ -130943,10 +130947,11 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-ph-26-132": {
-  "decision": "promising",
-  "reason": "triage: $250k state grant for trail connections to parkland",
+  "decision": "drafted",
+  "reason": "The Saint Paul City Council accepted a $250,000 state grant, sponsored by Council Member Cheniqua Johnson, to improve trails into and through parkland by the city's Mounds Maintenance Facility. This is a funded park-access project, and it's a different site from the Sackett Park grant that already has an entry.",
+  "file": "src/content/entries/local/saint-paul-mounds-maintenance-facility-park-trails-dnr-grant.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "ramsey-2026-285": {
   "decision": "skip",
@@ -130979,10 +130984,10 @@
   "date": "2026-11-13"
  },
  "hennepin-26-hchra-0027": {
-  "decision": "promising",
-  "reason": "triage: Small business recovery grants after immigration enforcement; funded",
+  "decision": "skip",
+  "reason": "The resolution amends HCHRA agreements to pay consultants who give business owners lease, lender and financial advice, plus a customer-rewards vendor, so its benefit goes to owners and reaches workers only indirectly; the 82 recovery grants were a separate, earlier action (26-HCHRA-0008).",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "hennepin-tmp-26-0601": {
   "decision": "skip",
@@ -131064,10 +131069,11 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-26-1311": {
-  "decision": "promising",
-  "reason": "triage: Restitution order against a business; wage violations possible but unclear",
+  "decision": "drafted",
+  "reason": "The Saint Paul City Council enforced its sick time and minimum wage ordinances by ordering a former employer to pay $40,201.23 in back pay and damages to 61 workers, which is money owed directly to working people.",
+  "file": "src/content/entries/local/saint-paul-st-paws-workers-owed-sick-pay-and-wages.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "saint-paul-res-26-1314": {
   "decision": "skip",
@@ -131263,10 +131269,10 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-ph-26-178": {
-  "decision": "promising",
-  "reason": "triage: Mellon grant funds library programming and staff through 2029; modest local service",
+  "decision": "skip",
+  "reason": "The Library Board took in a private Mellon Foundation grant for \"community responsive programming\" and staffing, but neither the resolution nor the library's and Friends' announcements say what service, program or staff people will actually get, so there's no concrete benefit to verify.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "hennepin-26-0244": {
   "decision": "skip",
@@ -131619,10 +131625,10 @@
   "date": "2026-11-13"
  },
  "duluth-26-0680r": {
-  "decision": "promising",
-  "reason": "triage: $350K Norton Park improvements grant",
+  "decision": "skip",
+  "reason": "This $350,000 DNR grant pays for the same Norton Park playground, pavilion, field drainage and accessible-route project that the existing entry duluth-26-0930r (\"Duluth's Norton Park is getting a new playground and picnic pavilion\") already covers, so it would duplicate that entry.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "duluth-26-0682r": {
   "decision": "skip",
@@ -131691,10 +131697,10 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-26-1179": {
-  "decision": "promising",
-  "reason": "triage: Grant for affordable senior housing at Wellington; check details",
+  "decision": "skip",
+  "reason": "The resolution and every city page I could read say only that Presbyterian Homes Foundation gets up to $50,000 in STAR capital money for \"Economical Housing at The Wellington\" (a 55+ building in Highland Park whose rents of about $846–$1,544 don't appear to have income limits). Nothing I could open says what the money builds, how many homes it affects, or whether rents are capped, so the core impact claim can't be verified.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "saint-paul-res-26-1223": {
   "decision": "skip",
@@ -131709,10 +131715,10 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-ph-26-151": {
-  "decision": "promising",
-  "reason": "triage: University Avenue reconstruction funding, sewer added",
+  "decision": "skip",
+  "reason": "This resolution only moves $1.2 million in sewer money into the financing plan of a University Avenue rebuild (I-35E to Lafayette Road) that was already funded and under construction, so its main effect is on the city's books, and neither the resolution nor the project pages say what the money buys for residents.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "saint-paul-res-ph-26-155": {
   "decision": "skip",
@@ -131745,10 +131751,10 @@
   "date": "2026-11-13"
  },
  "twin-cities-council-2bdad2cc-b0ab-4903-b7cc-6bfbebfc6554-2026-121": {
-  "decision": "promising",
-  "reason": "triage: $5M grant for Apple Valley Transit Station modifications",
+  "decision": "skip",
+  "reason": "The minutes confirm only a $5 million pass-through grant for unspecified \"modifications\" to the Apple Valley Transit Station; the business items describing the work are PDFs I couldn't read, and search summaries describe it mainly as an operator training lot, paving, and technology work with no concrete, verifiable rider benefit.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "twin-cities-council-2bdad2cc-b0ab-4903-b7cc-6bfbebfc6554-2026-123-sw": {
   "decision": "skip",
@@ -131811,10 +131817,10 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-26-1051": {
-  "decision": "promising",
-  "reason": "triage: Union contract for professional city employees; check pay terms",
+  "decision": "skip",
+  "reason": "Pay terms unverified: the resolution confirms a 2026–2028 contract, but the contract, its summary and the union's copy are scanned or unreadable PDFs, and no other source gives the raises or other gains, so the entry's core claim can't be checked.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "saint-paul-res-26-1087": {
   "decision": "skip",
@@ -131877,10 +131883,10 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-26-998": {
-  "decision": "promising",
-  "reason": "triage: Union contract for supervisors; check pay terms",
+  "decision": "skip",
+  "reason": "The council's July 15, 2026 approval of the supervisors' 2026–2028 contract is confirmed, but its wage and benefit terms sit only in compressed or scanned PDFs (the contract, the summary and the salary schedules) that couldn't be read, and no news coverage was found, so what it gives workers can't be verified.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-29"
  },
  "saint-paul-res-ph-26-153": {
   "decision": "skip",
@@ -138283,10 +138289,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2026-c69": {
-  "decision": "promising",
-  "reason": "triage: Home sellers must disclose dams to buyers",
+  "decision": "drafted",
+  "reason": "An enacted, signed New Jersey law that protects homebuyers by making sellers disclose a dam on the property, along with its hazard class, inspection results and the legal duties a buyer would take on. Those duties can cost owners hundreds of thousands of dollars.",
+  "file": "src/content/entries/state/nj-home-sellers-must-disclose-dams.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "nj-pl2026-c70": {
   "decision": "skip",
@@ -138819,10 +138826,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2026-c58": {
-  "decision": "promising",
-  "reason": "triage: Captions on TVs in state buildings; small but real accessibility",
+  "decision": "drafted",
+  "reason": "This enacted, signed law protects a right: deaf and hard-of-hearing people visiting or working in New Jersey state agency buildings can follow TV programming through captions.",
+  "file": "src/content/entries/state/nj-state-building-tvs-closed-captions.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "nj-pl2026-c59": {
   "decision": "skip",
@@ -138886,10 +138894,11 @@
   "date": "2026-11-14"
  },
  "union-county-council-july-30th-regular-meeting-minutes-2026-495": {
-  "decision": "promising",
-  "reason": "triage: Funded Medicare counseling for seniors; small",
+  "decision": "drafted",
+  "reason": "The county is paying for a year of free health insurance counseling for Union County residents 60 and older and their caregivers. The minutes give the dates, the dollar cap, the sponsor and the 8-0 vote.",
+  "file": "src/content/entries/local/union-county-free-medicare-counseling-sage-eldercare.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "union-county-council-july-30th-regular-meeting-minutes-2026-496": {
   "decision": "skip",
@@ -139325,10 +139334,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2026-c47": {
-  "decision": "promising",
-  "reason": "triage: poll workers' pay won't reduce unemployment benefits; real but narrow",
+  "decision": "drafted",
+  "reason": "P.L.2026, c.47 is an enacted, signed law that stops up to $1,000 a year in poll-worker pay from reducing New Jerseyans' unemployment benefits, a direct financial effect on workers that costs no public services.",
+  "file": "src/content/entries/state/nj-poll-work-wont-cut-unemployment-benefits.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "nj-pl2026-c48": {
   "decision": "skip",
@@ -139337,10 +139347,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2026-c49": {
-  "decision": "promising",
-  "reason": "triage: paratransit riders get stops announced; accessibility gain",
+  "decision": "drafted",
+  "reason": "This is an enacted, signed law in effect since Sept. 1, 2026. It gives riders of Access Link and county paratransit a direct, concrete right to hear every scheduled stop announced, which before had been required only on fixed routes.",
+  "file": "src/content/entries/state/nj-paratransit-drivers-announce-stops.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "nj-pl2026-c50": {
   "decision": "skip",
@@ -139367,10 +139378,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2026-c54": {
-  "decision": "promising",
-  "reason": "triage: homebuyer counseling reimbursements for foreclosure mediation; small",
+  "decision": "drafted",
+  "reason": "The law pays housing counselors for pre-purchase counseling. Since October 2026, NJHMFA has used it to give first-time homebuyers free counseling and homebuyer classes, paid from a fund fed by foreclosure filers.",
+  "file": "src/content/entries/state/nj-free-pre-purchase-homebuyer-counseling.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "essex-county-news-17981": {
   "decision": "skip",
@@ -139676,16 +139688,17 @@
   "date": "2026-11-14"
  },
  "newark-25-0871": {
-  "decision": "promising",
-  "reason": "triage: $3M HUD-funded Lincoln Park rehab for children's recreation",
+  "decision": "drafted",
+  "reason": "Newark's council approved a $3 million HUD-funded subgrant for a nonprofit to restore Lincoln Park, a funded public park project with a direct effect on residents; no existing entry covers it.",
+  "file": "src/content/entries/local/newark-lincoln-park-restoration-hud-subgrant.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "newark-25-1681": {
-  "decision": "promising",
-  "reason": "triage: city lot sold for affordable two-family home",
+  "decision": "skip",
+  "reason": "Newark's record for 25-1681 is a $45,000 sale of one city lot to a private developer. It says only that the two-family home will sell \"at an affordable rate,\" with no income limit, price cap or deed restriction I could open (the full text and agreement wouldn't load), so I can't verify that it helps working people.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "newark-25-1689": {
   "decision": "skip",
@@ -139700,16 +139713,18 @@
   "date": "2026-11-14"
  },
  "newark-26-0101": {
-  "decision": "promising",
-  "reason": "triage: rehab with one unit at 40% AMI rent",
+  "decision": "drafted",
+  "reason": "On July 15, 2026, the Newark council voted 9-0 to sell a city-owned two-family house on condition that the buyer fixes it up and rents one unit to a household at 40% of area median income. That's a concrete, approved housing benefit, and it's like the other Newark city-lot entries already on the site.",
+  "file": "src/content/entries/local/newark-hedden-terrace-low-rent-unit-south-ward.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "newark-26-0162": {
-  "decision": "promising",
-  "reason": "triage: two units for 50% AMI households on city land",
+  "decision": "drafted",
+  "reason": "Newark's council sold a vacant city lot on the condition that both apartments in the new building go to households at 50% of area median income. Other city-lot affordable housing sales already on the site set the precedent for this kind of entry. The resolution and the 9-0 roll call were checked on Legistar.",
+  "file": "src/content/entries/local/newark-ridgewood-avenue-two-income-capped-apartments.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "newark-26-0202": {
   "decision": "skip",
@@ -139718,10 +139733,11 @@
   "date": "2026-11-14"
  },
  "newark-26-0216": {
-  "decision": "promising",
-  "reason": "triage: rehab rented at 60% AMI on city land",
+  "decision": "drafted",
+  "reason": "Newark's council voted 9-0 to sell a city-owned West Ward two-family house to a developer who must rehab it and rent it at rents affordable at 60% of area median income. That is a concrete housing action of the same kind as the site's existing Newark entries, and it is for a different property.",
+  "file": "src/content/entries/local/newark-108-brookdale-avenue-two-affordable-rentals.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "newark-26-0243": {
   "decision": "skip",
@@ -139862,10 +139878,11 @@
   "date": "2026-11-14"
  },
  "camden-county-council-07-meeting-minutes-7-16-2026-resolution-3": {
-  "decision": "promising",
-  "reason": "triage: state money for Winslow safety roundabouts; check scope",
+  "decision": "drafted",
+  "reason": "Camden County added $302,370.32 in NJDOT-passed federal aid to build a safety roundabout. It replaces a stop-controlled county intersection in Winslow where rear-end crashes keep happening. The intersection is now under construction.",
+  "file": "src/content/entries/local/camden-county-winslow-sicklerville-erial-roundabout.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "camden-county-council-07-meeting-minutes-7-16-2026-resolution-30": {
   "decision": "skip",
@@ -147439,10 +147456,10 @@
   "date": "2026-11-14"
  },
  "camden-council-council-minutes-august-11th-2026-resolution-26-mc-r10708": {
-  "decision": "promising",
-  "reason": "triage: funded street cleaning program, modest",
+  "decision": "skip",
+  "reason": "The record only shows Camden accepting a state UEZ grant of up to $580,300 for a '2027 Clean Team Program', and no source I could open (city, DCA, news; the minutes PDF is an unreadable scan) says what the Clean Team does, where it works, or whom it employs or serves, so the impact can't be described accurately.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "camden-council-council-minutes-august-11th-2026-resolution-27-mc-r10709": {
   "decision": "skip",
@@ -147505,10 +147522,11 @@
   "date": "2026-11-14"
  },
  "camden-council-council-minutes-august-11th-2026-resolution-9-mc-r10691": {
-  "decision": "promising",
-  "reason": "triage: approved contract for community solar; writer checks resident bill savings",
+  "decision": "drafted",
+  "reason": "Camden's council approved a contract with Solar Landscape for the city's automatic-enrollment community solar project. Under state rules, that project gives lower-income households a guaranteed discount on their electric bills, with no fees and the freedom to opt out at any time.",
+  "file": "src/content/entries/local/camden-community-solar-auto-enrollment-solar-landscape.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "camden-council-7-14-26-regular-meeting--first-reading-accept-six-parcels-as-a-gift-from-a-better-cam": {
   "decision": "skip",
@@ -148627,10 +148645,10 @@
   "date": "2026-11-14"
  },
  "atlantic-city-council-617-resolution-511": {
-  "decision": "promising",
-  "reason": "triage: neighborhood preservation grant, $125k, use unclear",
+  "decision": "skip",
+  "reason": "Resolution 511 only accepts $125,000 in state Neighborhood Preservation Program money for Ducktown and doesn't say what it will pay for. That program funds a broad mix (public lighting and art, parklets, outdoor dining, small-business grants), and no source I could open names what this FY2026 award will deliver to residents, so I can't show a concrete benefit to working people.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "atlantic-city-council-617-resolution-512": {
   "decision": "skip",
@@ -148759,10 +148777,10 @@
   "date": "2026-11-14"
  },
  "atlantic-city-council-617-resolution-533": {
-  "decision": "promising",
-  "reason": "triage: funded pedestrian safety grant",
+  "decision": "skip",
+  "reason": "The resolution only accepts an $89,600 state grant and says nothing about what it pays for, and the minutes PDF is a scanned image I couldn't read for credits or the vote. Atlantic City police used the same program in 2025 for crosswalk enforcement that writes tickets to walkers as well as drivers, so I can't show a clear, tangible benefit to working people.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "atlantic-city-council-617-resolution-534": {
   "decision": "skip",
@@ -148825,10 +148843,11 @@
   "date": "2026-11-14"
  },
  "atlantic-city-council-617-resolution-544": {
-  "decision": "promising",
-  "reason": "triage: funded street repaving contract",
+  "decision": "drafted",
+  "reason": "The council approved a $2.93 million contract to repave two stretches of Pacific Avenue, a main city street. The work is paid for by a state grant, so residents get a repaired public road without a local tax increase.",
+  "file": "src/content/entries/local/atlantic-city-pacific-avenue-repaving.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "atlantic-city-council-617-resolution-545": {
   "decision": "skip",
@@ -149383,10 +149402,11 @@
   "date": "2026-11-14"
  },
  "atlantic-city-council-616-resolution-471": {
-  "decision": "promising",
-  "reason": "triage: funded $50k for local nursing/EMT students",
+  "decision": "drafted",
+  "reason": "City Council approved and funded a $50,000 grant agreement with American Rescue Plan money to support Atlantic City residents training as practical nurses and EMTs at Atlantic Cape Community College. That is direct job-training help for working people, and no existing entry covers it.",
+  "file": "src/content/entries/local/atlantic-city-atlantic-cape-nursing-emt-students-arpa.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "atlantic-city-council-616-resolution-472": {
   "decision": "skip",
@@ -159891,10 +159911,11 @@
   "date": "2026-11-14"
  },
  "gwinnett-county-council-2026-08-18-2026-1039": {
-  "decision": "promising",
-  "reason": "triage: Funded drainage fix on one road; small local project",
+  "decision": "drafted",
+  "reason": "The Gwinnett board awarded a $396,243 SPLOST-funded construction contract for new storm drain pipe, curb and gutter, and sidewalk at Moore Road and Crofton Landing Road. That is concrete infrastructure work that people in the area will use.",
+  "file": "src/content/entries/local/gwinnett-county-moore-road-crofton-landing-drainage.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "gwinnett-county-council-2026-08-18-2026-1048": {
   "decision": "skip",
@@ -160236,10 +160257,11 @@
   "date": "2026-11-14"
  },
  "chatham-county-council-1914-agenda-item-10-8-d": {
-  "decision": "promising",
-  "reason": "triage: grant-funded drug court treatment contract for veterans; small",
+  "decision": "drafted",
+  "reason": "The Chatham County Commission approved a grant-funded contract that keeps drug treatment and case management going for people in the Savannah-Chatham County Drug Court and its Veterans Division. That service directly helps residents, and it passes the net-impact test because state grants pay for it.",
+  "file": "src/content/entries/local/chatham-county-drug-court-treatment-recovery-place.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "chatham-county-council-1914-agenda-item-10-8-e": {
   "decision": "skip",
@@ -160440,10 +160462,11 @@
   "date": "2026-11-14"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-30": {
-  "decision": "promising",
-  "reason": "triage: Accessible restroom at public pool",
+  "decision": "drafted",
+  "reason": "Savannah's council approved and funded a fully accessible restroom, shower and adult changing table at its most-used public pool, a concrete accessibility upgrade that people can use. The agenda item and the minutes confirm the contract and the 7-0 vote.",
+  "file": "src/content/entries/local/savannah-daffin-park-pool-accessible-restroom.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-31": {
   "decision": "skip",
@@ -160626,16 +160649,18 @@
   "date": "2026-11-14"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-62": {
-  "decision": "promising",
-  "reason": "triage: accepted workforce grants for adults and dislocated workers",
+  "decision": "drafted",
+  "reason": "Savannah accepted $437,784 in federal WIOA money, the first PY26 allocation, for year-round job training for unemployed, underemployed and laid-off adults in a 10-county coastal region. This is a separate council action from the later \"$1.71 million more\" entry and the October dislocated-worker grant.",
+  "file": "src/content/entries/local/savannah-wioa-adult-dislocated-worker-training-py26.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-63": {
-  "decision": "promising",
-  "reason": "triage: accepted $1.08M youth workforce grant",
+  "decision": "drafted",
+  "reason": "On Aug. 13, 2026, Savannah City Council voted 9-0 to accept $1,083,397 in WIOA youth money. WorkSource Coastal will use it for job training, paid work experience, tutoring and help finishing school for low-income 16- to 24-year-olds in 10 coastal Georgia counties, through June 2028.",
+  "file": "src/content/entries/local/savannah-worksource-coastal-youth-job-training-2026.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-64": {
   "decision": "skip",
@@ -160650,22 +160675,23 @@
   "date": "2026-11-14"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-66": {
-  "decision": "promising",
-  "reason": "triage: $125k nutrition access grant funded",
+  "decision": "skip",
+  "reason": "The vote passes $110,000 of a private grant from the African American Mayors Association and the American Beverage Foundation to Healthy Savannah for \"research and collaboration\" by the Savannah Chatham Food Policy Council (the council's own agenda item and WTOC, Oct. 1, 2026). The money pays for setting priorities, raising awareness, and looking into SNAP doubling and produce prescriptions, not a service people can already use, so no direct, tangible benefit can be verified yet.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-67": {
-  "decision": "promising",
-  "reason": "triage: amendment to agreement, early learning center development",
+  "decision": "drafted",
+  "reason": "The amendment pays for the playground that state licensing requires, plus furniture and equipment, for a public child care center in East Savannah built for 144 children from 6 weeks to 4 years old, so it directly expands child care for working families.",
+  "file": "src/content/entries/local/savannah-east-savannah-child-care-center-playground-furniture.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-68": {
-  "decision": "promising",
-  "reason": "triage: road improvements funding agreement, few details",
+  "decision": "skip",
+  "reason": "The agreement only sets a 40/60 city-county split for 'improvements' to Bush Road that neither it nor the agenda item defines, with no cost estimate, funding source or schedule (no designer has been hired yet), so there's no concrete benefit to verify.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "savannah-council-actionminutes-2026-08-13-edited-agenda-item-69": {
   "decision": "skip",
@@ -160758,10 +160784,11 @@
   "date": "2026-11-14"
  },
  "marietta-council-3013-20260735": {
-  "decision": "promising",
-  "reason": "triage: playground funded from bond rebalance",
+  "decision": "drafted",
+  "reason": "Marietta's council voted 7-0 to steer leftover 2009 parks bond money to a playground at Kirby Park, which funds a tangible public amenity for neighborhood families.",
+  "file": "src/content/entries/local/marietta-kirby-park-playground-parks-bond.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "marietta-council-3013-20260737": {
   "decision": "skip",
@@ -161052,22 +161079,25 @@
   "date": "2026-11-14"
  },
  "cobb-county-council-1189-item-31": {
-  "decision": "promising",
-  "reason": "triage: small job training grant to CobbWorks; funded workforce services",
+  "decision": "drafted",
+  "reason": "On Aug. 11, 2026, Cobb commissioners voted 5-0 to accept a $250,000 grant for CobbWorks, the county's workforce board, to provide training and employment services. That's a funded job-training benefit for working people, and no existing entry covers this grant.",
+  "file": "src/content/entries/local/cobb-county-cobbworks-saef-apprenticeship-training-grant.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1189-item-32": {
-  "decision": "promising",
-  "reason": "triage: grant funds training for dislocated workers",
+  "decision": "drafted",
+  "reason": "On Aug. 11, 2026, the Cobb County board voted 5-0 to accept a $210,756 grant that pays for job training and employment services for laid-off workers through CobbWorks, which is direct help for workers and isn't covered by any existing entry.",
+  "file": "src/content/entries/local/cobb-county-dislocated-worker-training-cobbworks-2026.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1189-item-33": {
-  "decision": "promising",
-  "reason": "triage: grant funds adult job training",
+  "decision": "drafted",
+  "reason": "On Aug. 11, 2026, the Cobb County Board of Commissioners voted 5-0 to accept a $116,539 state grant that pays CobbWorks to give eligible adults job training and employment services. It is separate from the existing $250,000 CobbWorks entry, which covers item 31, the SAEF Program grant.",
+  "file": "src/content/entries/local/cobb-county-cobbworks-adult-job-training-grant.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1189-item-34": {
   "decision": "skip",
@@ -161082,10 +161112,11 @@
   "date": "2026-11-14"
  },
  "cobb-county-council-1189-item-37": {
-  "decision": "promising",
-  "reason": "triage: funded drainage repair on a street",
+  "decision": "drafted",
+  "reason": "The Cobb board approved and funded a $348,022 contract to repair the drainage system on a residential street, which is infrastructure that directly serves the people who live there. Cobb drainage repairs like the Baldwin Farms Drive entry are already on the site.",
+  "file": "src/content/entries/local/cobb-county-addie-lane-seven-springs-drainage-repair.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1189-item-38": {
   "decision": "skip",
@@ -161430,10 +161461,10 @@
   "date": "2026-11-14"
  },
  "columbus-ga-council-cg-meeting-minutes-08-11-2026-resolution-213-26": {
-  "decision": "promising",
-  "reason": "triage: funded citywide sidewalk construction and repair",
+  "decision": "skip",
+  "reason": "This is a routine yearly on-call contract for sidewalk services ($171,263, Resolution 213-26). The one-line minutes record names no project, location or amount of work, and the minutes PDF and bid documents couldn't be read to fill that in or to confirm who presided, so there isn't enough verifiable, concrete impact for an entry.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "columbus-ga-council-cg-meeting-minutes-08-11-2026-resolution-214-26": {
   "decision": "skip",
@@ -161442,16 +161473,16 @@
   "date": "2026-11-14"
  },
  "columbus-ga-council-cg-meeting-minutes-08-11-2026-resolution-215-26": {
-  "decision": "promising",
-  "reason": "triage: fire apparatus purchase; equipment for emergency service",
+  "decision": "skip",
+  "reason": "This is a routine purchase of one fire apparatus through a cooperative contract. The record doesn't say whether it adds service or just replaces an old truck, so its effect on residents can't be shown beyond the government's own fleet.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "columbus-ga-council-cg-meeting-minutes-08-11-2026-resolution-216-26": {
-  "decision": "promising",
-  "reason": "triage: three new fire pumpers, no amount; equipment purchase",
+  "decision": "skip",
+  "reason": "This is a routine fleet purchase of three fire pumpers with no stated cost and no source showing more coverage or faster response for residents, so its main effect is on the city's own equipment and I couldn't verify a concrete impact (the minutes PDF wouldn't extract, and the news results were about Columbus, Ohio).",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "columbus-ga-council-cg-meeting-minutes-08-11-2026-resolution-217-26": {
   "decision": "skip",
@@ -161605,10 +161636,11 @@
   "date": "2026-11-14"
  },
  "atlanta-council-4108-26-o-1410": {
-  "decision": "promising",
-  "reason": "triage: MOU for nonprofit to build community center on city parcels; modest local service",
+  "decision": "drafted",
+  "reason": "The council adopted an ordinance, 13-0, that lets a youth nonprofit build and run a $10 million community center on empty city land, at no cost to the city, with free programs for Atlanta Public Schools students and meeting rooms open to the public.",
+  "file": "src/content/entries/local/atlanta-center-hill-park-lead-youth-center.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "atlanta-council-4108-26-o-1411": {
   "decision": "skip",
@@ -161642,10 +161674,11 @@
   "date": "2026-11-14"
  },
  "atlanta-council-4108-26-o-1419": {
-  "decision": "promising",
-  "reason": "triage: contract renewal for unpaved roads paving; modest local",
+  "decision": "drafted",
+  "reason": "Funding is approved to finish paving unpaved stretches of five Atlanta streets, with curbs, sidewalks and ADA ramps. That is concrete infrastructure for the people who live and travel there, and no existing entry covers it.",
+  "file": "src/content/entries/local/atlanta-unpaved-streets-paving-phase-1-group-2.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "atlanta-council-4108-26-o-1420": {
   "decision": "skip",
@@ -161690,10 +161723,10 @@
   "date": "2026-11-14"
  },
  "atlanta-council-4108-26-r-3803": {
-  "decision": "promising",
-  "reason": "triage: joint use of school facilities for recreation; local service",
+  "decision": "skip",
+  "reason": "This is an agreement between two governments, the city parks department and Atlanta Public Schools, to share facilities, and I couldn't find out what it does for residents: which facilities, when the public can use them, what it costs, or how long it runs. The minutes PDF couldn't be read, and searches turned up no text for 26-R-3803.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "atlanta-council-4108-26-r-3804": {
   "decision": "skip",
@@ -161907,10 +161940,11 @@
   "date": "2026-11-14"
  },
  "gwinnett-county-council-2026-08-04-2026-0769": {
-  "decision": "promising",
-  "reason": "triage: Renewed funded respite and personal care services for residents, up to $354,000",
+  "decision": "drafted",
+  "reason": "On Aug. 4, 2026, Gwinnett commissioners voted 5-0 to renew a contract worth up to $354,000 that keeps in-home respite and personal care going through Sept. 2027 for older residents and the family members who care for them; the minutes and the county's own page back it.",
+  "file": "src/content/entries/local/gwinnett-county-respite-personal-care-seniors-through-sept-2027.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "gwinnett-county-council-2026-08-04-2026-0838": {
   "decision": "skip",
@@ -162167,10 +162201,10 @@
   "date": "2026-11-14"
  },
  "chatham-county-council-1911-action-calendar-3-item-11-3": {
-  "decision": "promising",
-  "reason": "triage: opioid settlement MOUs, vague on specifics but funded service",
+  "decision": "skip",
+  "reason": "The record gives no amounts, terms or specific agreements for these opioid-settlement MOUs, so the core claim can't be verified; its one named program, the Mediation Center's school Positive Peer Influencer program, appears to be covered already by chatham-county-council-1916-action-calendar-item-3-agenda-item-11-3.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "chatham-county-council-1911-action-calendar-4-item-11-4": {
   "decision": "skip",
@@ -162389,10 +162423,11 @@
   "date": "2026-11-14"
  },
  "chatham-county-council-1911-item-11-20-h": {
-  "decision": "promising",
-  "reason": "triage: single park playground; thin, but a local service",
+  "decision": "drafted",
+  "reason": "The Chatham County Commission approved a $294,341 contract to supply and install a new public playground at Charles C. Brooks Park. That is a funded, concrete improvement to a public park.",
+  "file": "src/content/entries/local/chatham-county-charles-brooks-park-new-playground.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "chatham-county-council-1911-item-11-20-i": {
   "decision": "skip",
@@ -162401,10 +162436,11 @@
   "date": "2026-11-14"
  },
  "chatham-county-council-1911-item-11-20-j": {
-  "decision": "promising",
-  "reason": "triage: grant-funded youth programming renewal, narrow",
+  "decision": "drafted",
+  "reason": "Chatham County renewed a state-grant-funded contract that keeps evidence-based treatment programs going for youth referred by the juvenile court, a concrete service for local kids and families.",
+  "file": "src/content/entries/local/chatham-county-court-referred-youth-evidence-based-programs.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "chatham-county-council-1911-item-11-20-l": {
   "decision": "skip",
@@ -162534,10 +162570,11 @@
   "date": "2026-11-14"
  },
  "cobb-county-council-1200-item-15": {
-  "decision": "promising",
-  "reason": "triage: traffic calming and speed signs, funded; small",
+  "decision": "drafted",
+  "reason": "Cobb commissioners approved a specific street safety project: traffic calming on two roads plus six speed display signs, paid for from the transportation budget. It is a separate item from the 18-street traffic calming entry approved at the same meeting (Item 13).",
+  "file": "src/content/entries/local/cobb-county-bishop-lake-argo-road-traffic-calming.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1200-item-16": {
   "decision": "skip",
@@ -162865,10 +162902,11 @@
   "date": "2026-11-14"
  },
  "athens-clarke-council-3015-awarded-heard-community-center-parking-and-improvements-cons": {
-  "decision": "promising",
-  "reason": "triage: community center parking and improvements, funded and awarded",
+  "decision": "drafted",
+  "reason": "The commission unanimously awarded a $637,095 construction contract for an accessible parking lot, switchback path and ADA plaza at East Athens' public Heard Park community center, which gives disabled visitors a tangible improvement in access.",
+  "file": "src/content/entries/local/athens-clarke-heard-park-community-center-accessible-path.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "athens-clarke-council-3015-ordinance-26-07-55": {
   "decision": "skip",
@@ -162997,10 +163035,11 @@
   "date": "2026-11-14"
  },
  "fulton-county-26-0401": {
-  "decision": "promising",
-  "reason": "triage: new chillers and boilers at a senior multipurpose facility",
+  "decision": "drafted",
+  "reason": "Fulton County approved and funded a $783,777 replacement of the worn-out cooling, heating and pool-humidity equipment at a senior center that serves hundreds of older adults. Site precedent treats upgrades to public buildings people use as qualifying, such as the Newark YMCA roof and AC.",
+  "file": "src/content/entries/local/fulton-county-helene-mills-senior-center-hvac-replacement.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "fulton-county-26-0402": {
   "decision": "skip",
@@ -163015,10 +163054,11 @@
   "date": "2026-11-14"
  },
  "fulton-county-26-0404": {
-  "decision": "promising",
-  "reason": "triage: funded summer youth job training for young people",
+  "decision": "drafted",
+  "reason": "On July 15, 2026, the Fulton County Board of Commissioners approved $250,000 from the county's general fund for nonprofits that gave Fulton County youth job training and paid summer work, a direct benefit that no existing entry covers.",
+  "file": "src/content/entries/local/fulton-county-summer-youth-job-training-2026.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1188-item-35": {
   "decision": "skip",
@@ -163081,28 +163121,32 @@
   "date": "2026-11-14"
  },
  "cobb-county-council-1188-item-45": {
-  "decision": "promising",
-  "reason": "triage: small drainage repair on one street",
+  "decision": "drafted",
+  "reason": "A funded construction contract to repair and replace failing county drainage on a residential Cobb street is built infrastructure. It isn't a duplicate: the existing Addie Lane at Seven Springs Circle entry is a different project (B22197, Advanced Sports Construction, Aug. 11, 2026).",
+  "file": "src/content/entries/local/cobb-county-seven-springs-circle-drainage-repair.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1188-item-46": {
-  "decision": "promising",
-  "reason": "triage: small drainage repair on one street",
+  "decision": "drafted",
+  "reason": "On July 14, 2026, the Cobb County Board of Commissioners voted 5-0 to fund a drainage repair contract for Jamie Way, a built public works project, and no existing entry covers this street.",
+  "file": "src/content/entries/local/cobb-county-jamie-way-drainage-repair.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1188-item-47": {
-  "decision": "promising",
-  "reason": "triage: small drainage repair on one road",
+  "decision": "drafted",
+  "reason": "A funded contract to repair a public road's failing drainage system is built infrastructure with a direct effect on residents and drivers, matching the site's existing Cobb drainage-repair entries, and the minutes confirm the 5-0 approval and amount.",
+  "file": "src/content/entries/local/cobb-county-stilesboro-road-drainage-repair.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1188-item-48": {
-  "decision": "promising",
-  "reason": "triage: small drainage repair on one court",
+  "decision": "drafted",
+  "reason": "Cobb commissioners approved and funded a $90,589.78 construction contract to repair a neighborhood drainage system. That is a tangible infrastructure fix paid for with voter-approved SPLOST money, and the site already runs similar entries for the same program.",
+  "file": "src/content/entries/local/cobb-county-apache-court-drainage-repair.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1188-item-49": {
   "decision": "skip",
@@ -163141,10 +163185,11 @@
   "date": "2026-11-14"
  },
  "cobb-county-council-1188-item-54": {
-  "decision": "promising",
-  "reason": "triage: park restroom construction contract",
+  "decision": "drafted",
+  "reason": "Cobb's commissioners voted 5-0 for an $872,148 contract to build a new public restroom at Noonday Creek Park and to make the old one ADA-compliant. That is a tangible public facility, and no existing entry covers it.",
+  "file": "src/content/entries/local/cobb-county-noonday-creek-park-new-restroom-building.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "cobb-county-council-1188-item-55": {
   "decision": "skip",
@@ -185380,10 +185425,10 @@
   "date": "2026-11-14"
  },
  "pinellas-county-26-1091a": {
-  "decision": "promising",
-  "reason": "triage: Funds permanent supportive housing operations for homeless people",
+  "decision": "skip",
+  "reason": "This amendment moves existing funding for Care Connect, a data-sharing platform between behavioral health agencies, into Boley Centers' current housing agreement. It's an administrative contract consolidation whose main effect is on how agencies share records, not a new or protected benefit residents can see.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "pinellas-county-26-1152a": {
   "decision": "skip",
@@ -185392,10 +185437,10 @@
   "date": "2026-11-14"
  },
  "pinellas-county-26-1174a": {
-  "decision": "promising",
-  "reason": "triage: Sewer force main replacement; local infrastructure to prevent failures",
+  "decision": "skip",
+  "reason": "This is a routine contract to replace 1,218 feet of aging sewer pipe, and no source ties it to sewage spills, outages or any other direct effect on residents.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "pinellas-county-26-1263a": {
   "decision": "skip",
@@ -185416,10 +185461,11 @@
   "date": "2026-11-14"
  },
  "pinellas-county-26-1271a": {
-  "decision": "promising",
-  "reason": "triage: Sidewalk trip hazard repair contract; modest safety gain",
+  "decision": "drafted",
+  "reason": "The Pinellas County Commission voted 7-0 to add $1.045 million to a countywide contract that removes sidewalk trip hazards and evens out sidewalks, which makes walking safer for residents, including wheelchair users.",
+  "file": "src/content/entries/local/pinellas-county-sidewalk-trip-hazard-repairs.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "pinellas-county-26-1284a": {
   "decision": "skip",
@@ -185759,10 +185805,11 @@
   "date": "2026-11-14"
  },
  "broward-county-26-789": {
-  "decision": "promising",
-  "reason": "triage: $831K state-funded assessments diverting youth from arrest",
+  "decision": "drafted",
+  "reason": "Broward accepted a three-year, $831,438 state contract that keeps paying for needs assessments for young people diverted from arrest through prearrest delinquency citations, a direct service to youth and families.",
+  "file": "src/content/entries/local/broward-youth-citation-assessments-through-2029.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "broward-county-26-794": {
   "decision": "skip",
@@ -185832,10 +185879,11 @@
   "date": "2026-11-14"
  },
  "broward-county-26-829": {
-  "decision": "promising",
-  "reason": "triage: $500K keeps I-75 Express bus running through mid-2027",
+  "decision": "drafted",
+  "reason": "Broward commissioners accepted $500,000 more in state money and extended the grant six months, to June 30, 2027, to keep running the I-75 Express commuter buses. It's a direct transit service for working commuters, and no existing entry covers this route.",
+  "file": "src/content/entries/local/broward-county-i-75-express-buses-through-june-2027.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "broward-county-26-830": {
   "decision": "skip",
@@ -186024,10 +186072,10 @@
   "date": "2026-11-14"
  },
  "fort-lauderdale-26-0796": {
-  "decision": "promising",
-  "reason": "triage: firefighter union contract ratified; pay terms unknown but enacted; writer checks",
+  "decision": "skip",
+  "reason": "A 2026–27 firefighter contract with raises would qualify, but I couldn't confirm what it gives firefighters: the city's memo, table of changes, cost exhibit and the contract itself are image or compressed PDFs I couldn't read, and no news coverage I found reports the pay terms.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "fort-lauderdale-26-0797": {
   "decision": "skip",
@@ -186156,10 +186204,11 @@
   "date": "2026-11-14"
  },
  "hialeah-council-1372-resolution-no-2026-168": {
-  "decision": "promising",
-  "reason": "triage: playground surfacing at two parks, funded purchase",
+  "decision": "drafted",
+  "reason": "The Hialeah City Council voted 5-0 to fund and install new fall-cushioning safety surfacing at two public playgrounds, a concrete safety improvement for kids who play there that isn't already on the site.",
+  "file": "src/content/entries/local/hialeah-wilde-center-mcdonald-park-playground-safety-surfacing.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "hialeah-council-1372-resolution-no-2026-169": {
   "decision": "skip",
@@ -186204,10 +186253,10 @@
   "date": "2026-11-14"
  },
  "hialeah-council-1372-resolution-no-2026-176": {
-  "decision": "promising",
-  "reason": "triage: annual HUD plan funding CDBG/HOME/ESG; writer checks specifics",
+  "decision": "skip",
+  "reason": "The resolution only adopts Hialeah's yearly HUD plan budgets, and I couldn't open the dollar amounts or funded activities in Exhibit A, the city's PY2026 plan PDF, or HUD's FY2026 allocation spreadsheet; without verifiable figures or a concrete benefit to name, the entry can't meet the sourcing standard.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "hialeah-council-1372-resolution-no-2026-177": {
   "decision": "skip",
@@ -186565,10 +186614,11 @@
   "date": "2026-11-14"
  },
  "jacksonville-2026-0571-e": {
-  "decision": "promising",
-  "reason": "triage: funds homeless-to-work program, enacted",
+  "decision": "drafted",
+  "reason": "An enacted ordinance gave $150,000 in city money to a Salvation Army program that pairs housing with job and career help for homeless Jacksonville residents, a direct service to working people that isn't already on the site.",
+  "file": "src/content/entries/local/jacksonville-salvation-army-homeless-to-work-150000.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "jacksonville-2026-0577-e": {
   "decision": "skip",
@@ -186722,10 +186772,10 @@
   "date": "2026-11-14"
  },
  "pinellas-county-26-1239a": {
-  "decision": "promising",
-  "reason": "triage: flood forecasting grant funded; modest",
+  "decision": "skip",
+  "reason": "The grant pays for Phase 1 of flood-forecasting models and a dashboard for county staff in three watersheds. It mostly makes government better at planning, and it builds nothing and gives residents no service or protection they can count on yet.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "tampa-council-2927-b2027-2": {
   "decision": "skip",
@@ -187463,10 +187513,10 @@
   "date": "2026-11-14"
  },
  "orange-county-fl-26-0891": {
-  "decision": "promising",
-  "reason": "triage: tax-exempt bonds for Carver Park East apartments; affordability unclear, writer checks",
+  "decision": "skip",
+  "reason": "Carver Park East is an Orlando Housing Authority partnership (CPE Apt, LP, with PMG Affordable and The Oughtness Group) building on vacant land at the Carver Park HOPE VI site, where 212-unit Carver Court public housing was demolished, so it falls under the guide's public housing redevelopment exclusion.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "orange-county-fl-26-0892": {
   "decision": "skip",
@@ -187565,10 +187615,10 @@
   "date": "2026-11-14"
  },
  "orange-county-fl-26-0920": {
-  "decision": "promising",
-  "reason": "triage: Habitat affordable single-family homes agreement",
+  "decision": "skip",
+  "reason": "This revision of a stalled 2016 Habitat deal cuts the Bithlo project from eight homes to six and adds no county money (budget \"N/A\"); its new timeline, income limits and affordability terms couldn't be checked from any readable source, so it adds no verifiable new benefit.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "orange-county-fl-26-0924": {
   "decision": "skip",
@@ -187812,10 +187862,11 @@
   "date": "2026-11-14"
  },
  "tampa-council-2784-resolution-2026-609": {
-  "decision": "promising",
-  "reason": "triage: funded neighborhood improvements, details unclear",
+  "decision": "drafted",
+  "reason": "Tampa City Council put $2.1 million into a funded project to resurface streets and add traffic calming and pedestrian improvements in West Riverside Heights. That is infrastructure people will use directly, and no existing entry covers it.",
+  "file": "src/content/entries/local/tampa-west-riverside-heights-resurfacing-traffic-calming.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "tampa-council-2784-resolution-2026-610": {
   "decision": "skip",
@@ -187976,10 +188027,11 @@
   "date": "2026-11-14"
  },
  "jacksonville-2026-0493-e": {
-  "decision": "promising",
-  "reason": "triage: Two park playgrounds funded; local amenity",
+  "decision": "drafted",
+  "reason": "An enacted Jacksonville ordinance puts $1.36 million into building a new public playground and adding amenities at a regional park, which is direct, tangible public infrastructure.",
+  "file": "src/content/entries/local/jacksonville-deerwood-rotary-playground-fort-family-park-amenities.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "jacksonville-2026-0494-e": {
   "decision": "skip",
@@ -187988,10 +188040,11 @@
   "date": "2026-11-14"
  },
  "jacksonville-2026-0495-e": {
-  "decision": "promising",
-  "reason": "triage: $1.7M for Timuquan Trail segment, walking/biking path",
+  "decision": "drafted",
+  "reason": "An enacted Jacksonville ordinance put $1.7 million in federal transportation money toward building Segment C of the Timucuan Trail along Fort Caroline Road, which is tangible public infrastructure. No existing entry covers it.",
+  "file": "src/content/entries/local/jacksonville-timucuan-trail-fort-caroline-road-1-7-million.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "jacksonville-2026-0496-e": {
   "decision": "skip",
@@ -188014,10 +188067,11 @@
   "date": "2026-11-16"
  },
  "jacksonville-2026-0499-e": {
-  "decision": "promising",
-  "reason": "triage: $610K emergency homelessness services grant",
+  "decision": "drafted",
+  "reason": "This enacted ordinance puts $610,307 in federal Emergency Solutions Grant money into homeless services in Jacksonville through a direct contract with the local Continuum of Care lead agency, so it directly helps people who are homeless or about to be.",
+  "file": "src/content/entries/local/jacksonville-esg-homeless-services-changing-homelessness-2026.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "jacksonville-2026-0500-a": {
   "decision": "skip",
@@ -188146,16 +188200,18 @@
   "date": "2026-11-14"
  },
  "miami-council-3629-ordinance-14484": {
-  "decision": "promising",
-  "reason": "triage: Cottage housing zoning allows more small homes; effect indirect",
+  "decision": "drafted",
+  "reason": "The enacted zoning change creates a by-right path for small detached homes on small Miami lots, much like the Athens small-home entry already on the site. Nothing in it is paid for by cutting services.",
+  "file": "src/content/entries/local/miami-cottage-homes-small-lots-near-transit.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-council-3629-ordinance-14485": {
-  "decision": "promising",
-  "reason": "triage: Construction pedestrian protection requirement; safety, modest",
+  "decision": "drafted",
+  "reason": "On July 23, 2026, the Miami City Commission voted 5-0 to adopt an ordinance that took effect right away. It requires large construction projects to keep a protected path open for people on foot, which is a direct pedestrian-safety benefit.",
+  "file": "src/content/entries/local/miami-construction-sites-sidewalk-protection.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-council-3629-ordinance-14486": {
   "decision": "skip",
@@ -188297,10 +188353,10 @@
   "date": "2026-11-14"
  },
  "miami-council-3629-r-26-0342": {
-  "decision": "promising",
-  "reason": "triage: senior rental assistance extended to 3 years",
+  "decision": "skip",
+  "reason": "The two-to-three-year extension appears only in the pipeline's summary. The record gives only the vote (\"adopted with modifications,\" with the changes unstated), the resolution text couldn't be read, and the city's program pages say assistance lasts up to 12 months and the District 4 lottery is on hold, so the core claim and current status can't be confirmed.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-council-3629-r-26-0343": {
   "decision": "skip",
@@ -188693,10 +188749,10 @@
   "date": "2026-11-14"
  },
  "miami-dade-county-council-5542-ordinance-26-59": {
-  "decision": "promising",
-  "reason": "triage: enacted same-day residential permitting; writer checks effect on homeowners",
+  "decision": "skip",
+  "reason": "Ordinance 26-59 mostly writes into county code a same-day permit practice Miami-Dade already ran, and its new pieces (a longer list of eligible projects and a fee discount when the county is late) depend on an implementing order I couldn't confirm; the county's ordinance text and release returned 403, so the final terms and whether the program has started rest only on pre-vote press accounts.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-dade-county-council-5542-procurement-ordinance-cone-of-silence-selection-committees-a": {
   "decision": "skip",
@@ -189066,10 +189122,11 @@
   "date": "2026-11-14"
  },
  "miami-dade-county-council-5542-r-633-26": {
-  "decision": "promising",
-  "reason": "triage: Funded homebuyer counseling awards, modest",
+  "decision": "drafted",
+  "reason": "The Miami-Dade commission adopted R-633-26 by a 12-0 vote, approving up to $750,000 in state SHIP housing money for HUD-approved agencies that run the homebuyer education and counseling buyers must finish to get SHIP purchase help. That money pays for a direct service to lower- and middle-income residents.",
+  "file": "src/content/entries/local/miami-dade-ship-homebuyer-education-counseling-2026.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-dade-county-council-5542-r-634-26": {
   "decision": "skip",
@@ -189182,10 +189239,11 @@
   "date": "2026-11-14"
  },
  "miami-dade-county-council-5542-r-693-26": {
-  "decision": "promising",
-  "reason": "triage: Funded $9.5M design contract for Ludlam Trail",
+  "decision": "drafted",
+  "reason": "On July 21, 2026, Miami-Dade commissioners voted 12-0 for a $9.5 million contract to design the 5.6-mile Ludlam Trail, a funded step toward building a public walking and biking path, and no existing entry covers it.",
+  "file": "src/content/entries/local/miami-dade-ludlam-trail-design-contract.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-dade-county-council-5542-r-694-26": {
   "decision": "skip",
@@ -189206,10 +189264,10 @@
   "date": "2026-11-14"
  },
  "miami-dade-county-council-5542-resolution-r-696-26": {
-  "decision": "promising",
-  "reason": "triage: Raises price cap on infill homes for qualified buyers; check affordability",
+  "decision": "skip",
+  "reason": "The resolution raises the cap on what income-qualified buyers can be charged for two developers' county-deeded infill homes (from $205,000 to the Ordinance 21-80 maximum), so its direct effect loosens an affordability limit for working-class buyers and mainly gives developers room to make the projects pay. It doesn't pass the net-impact test.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-dade-county-council-5542-resolution-r-697-26": {
   "decision": "skip",
@@ -189224,10 +189282,10 @@
   "date": "2026-11-14"
  },
  "pinellas-county-25-0434a": {
-  "decision": "promising",
-  "reason": "triage: Pump station design-build contract; sewer infrastructure",
+  "decision": "skip",
+  "reason": "The vote approved only the Phase 1 design and permitting contract; construction (Phase 2) still needs its own board approval, and no source says what the pump station rehab would change for residents.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "pinellas-county-26-0275a": {
   "decision": "skip",
@@ -189326,10 +189384,10 @@
   "date": "2026-11-14"
  },
  "pinellas-county-26-1002a": {
-  "decision": "promising",
-  "reason": "triage: $5M for sanitary sewer repairs; check specifics",
+  "decision": "skip",
+  "reason": "A routine change order that adds money and time to an as-needed countywide sewer repair contract, to keep the contractor available until a new contract starts; it names no project, place, or measurable benefit to residents, and the county isn't required to spend it.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "pinellas-county-26-1003a": {
   "decision": "skip",
@@ -189452,10 +189510,11 @@
   "date": "2026-11-14"
  },
  "miami-dade-county-council-5542-r-657-26": {
-  "decision": "promising",
-  "reason": "triage: behavioral health and methadone care at treatment facility; check funding and scale",
+  "decision": "drafted",
+  "reason": "The approved MOU lets Miami-Dade's New Direction residential addiction program store and give methadone on site, and add counseling and screening, at no cost to the county. That is a concrete expansion of treatment for people in recovery.",
+  "file": "src/content/entries/local/miami-dade-new-direction-on-site-methadone-treatment.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-dade-county-council-5542-r-658-26": {
   "decision": "skip",
@@ -189542,10 +189601,10 @@
   "date": "2026-11-14"
  },
  "miami-dade-county-council-5542-r-673-26": {
-  "decision": "promising",
-  "reason": "triage: funded affordable housing grant increase in Overtown; verify units and rents",
+  "decision": "skip",
+  "reason": "I couldn't confirm what this grant does for working people: the county's documents block my fetches, the earlier file describes the developer's site as planned entertainment facilities, and no source I could open gives an affordable unit count, income limits, or a sponsor, only a land-buying grant increase to a developer.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "miami-dade-county-council-5542-r-674-26": {
   "decision": "skip",
@@ -189861,16 +189920,16 @@
   "date": "2026-11-14"
  },
  "tampa-council-2815-resolution-2026-568": {
-  "decision": "promising",
-  "reason": "triage: small state grant accepted for flood risk reduction project phase",
+  "decision": "skip",
+  "reason": "The $186,518.40 state subaward pays for Phase I (the early design stage) of the South Howard flood project, and that project is already covered by tampa-council-2925-resolution-no-2026-775 (\"Flood-prone Parkland Estates and Palma Ceia Pines are getting a $100M drain\"), so this would be a small funding piece of an existing entry rather than a separate win.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "pinellas-county-26-1083a": {
-  "decision": "promising",
-  "reason": "triage: State-funded traffic signal tech on Duhme Road; funded construction, moderate local benefit",
+  "decision": "skip",
+  "reason": "The agreement pays for fiber, traffic cameras, message signs and vehicle detectors on Duhme Road/113th Street that feed the county's traffic monitoring system, so its main effect is on government operations. The only benefits the record gives are a vague promise to \"enhance flow of traffic\" and motorist alerts, and construction isn't funded until FY2027–28, so there is no direct, tangible effect on residents to report.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "pinellas-county-26-1084a": {
   "decision": "skip",
@@ -189945,10 +190004,10 @@
   "date": "2026-11-14"
  },
  "st-petersburg-council-2026-07-16-numbered-action-taken-agenda-pdf-t-202609281002580-resolution-2026-288": {
-  "decision": "promising",
-  "reason": "triage: Neighborhood crossings purchase, vague; small",
+  "decision": "skip",
+  "reason": "The record shows only a $425,958 construction award for \"Neighborhood Crossings – FY23\", and no source I could open says what the project builds or where (pedestrian crosswalks, greenway crossings, or something else), so its effect on residents can't be verified.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "st-petersburg-council-2026-07-16-numbered-action-taken-agenda-pdf-t-202609281002580-resolution-2026-289": {
   "decision": "skip",
@@ -190053,10 +190112,10 @@
   "date": "2026-11-14"
  },
  "tampa-council-2815-resolution-2026-520": {
-  "decision": "promising",
-  "reason": "triage: Restrooms and showers at two parks",
+  "decision": "skip",
+  "reason": "\"Cortez\" and \"Denali\" are CXT's names for prefab restroom building models, not Tampa parks, and the minutes, agenda, and item page don't say where the $268,672 buildings will go or who will use them, so the core claim about which park gets new restrooms can't be verified.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "tampa-council-2815-resolution-2026-521": {
   "decision": "drafted",
@@ -190078,10 +190137,11 @@
   "date": "2026-11-14"
  },
  "tampa-council-2815-resolution-2026-524": {
-  "decision": "promising",
-  "reason": "triage: $100,000 transitional housing for employed homeless men",
+  "decision": "drafted",
+  "reason": "Tampa City Council approved up to $100,000 for Portico Housing Solutions to provide low-rent transitional housing for working men who are homeless, a direct service to working people that no existing entry covers.",
+  "file": "src/content/entries/local/tampa-portico-housing-working-homeless-men.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-29"
  },
  "tampa-council-2815-resolution-2026-525": {
   "decision": "skip",
@@ -202223,10 +202283,11 @@
   "date": "2026-11-18"
  },
  "minneapolis-lims-2026-00852-2026-07-30": {
-  "decision": "promising",
-  "reason": "triage: Agreement for Grand Ave bridge over Greenway; modest infrastructure",
+  "decision": "drafted",
+  "reason": "The council approved and the mayor signed the agreement with the county railroad authority, which owns the Greenway corridor, to build the 1914 Grand Ave S bridge over the Midtown Greenway, an infrastructure project that serves the people who use the street above and the trail below.",
+  "file": "src/content/entries/local/minneapolis-grand-ave-s-bridge-midtown-greenway-rebuild.md",
   "impact": 2,
-  "date": "2026-11-18"
+  "date": "2026-11-29"
  },
  "minneapolis-lims-2026-00853-2026-07-30": {
   "decision": "skip",
@@ -202544,10 +202605,11 @@
   "date": "2026-11-18"
  },
  "minneapolis-lims-2026-00801-2026-07-30": {
-  "decision": "promising",
-  "reason": "triage: State grant funds family home visiting",
+  "decision": "drafted",
+  "reason": "The council accepted and spent a $150,000 state grant that pays for a direct service to Minneapolis families (family home visiting), and no existing entry covers it.",
+  "file": "src/content/entries/local/minneapolis-family-home-visiting-state-grant-150000.md",
   "impact": 2,
-  "date": "2026-11-18"
+  "date": "2026-11-29"
  },
  "minneapolis-lims-2026-00808-2026-07-30": {
   "decision": "skip",
@@ -202580,10 +202642,11 @@
   "date": "2026-11-18"
  },
  "minneapolis-lims-2026-00772-2026-07-16": {
-  "decision": "promising",
-  "reason": "triage: County funding for affordable housing projects; check details",
+  "decision": "drafted",
+  "reason": "Minneapolis approved, as state law requires, Hennepin County housing authority awards of about $11.6 million to 14 affordable rental projects in the city that would build or preserve 698 income-capped apartments, a direct housing benefit to lower-income renters.",
+  "file": "src/content/entries/local/minneapolis-hennepin-county-housing-money-14-projects.md",
   "impact": 2,
-  "date": "2026-11-18"
+  "date": "2026-11-29"
  },
  "minneapolis-lims-2026-00773-2026-07-16": {
   "decision": "skip",
