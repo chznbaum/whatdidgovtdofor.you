@@ -207131,5 +207131,17 @@
   "reason": "triage: Hazard alert, routine notice",
   "impact": 1,
   "date": "2026-11-28"
+ },
+ "hampton-news-6097": {
+  "decision": "skip",
+  "reason": "triage: Routine request to report storm damage; no enacted action",
+  "impact": 1,
+  "date": "2026-11-29"
+ },
+ "nj-eo-057-32": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration ahead of storm; no tangible benefit enacted",
+  "impact": 1,
+  "date": "2026-11-29"
  }
 }

@@ -29,7 +29,7 @@ credit:
     note: Worked with the development team on Community Board 16’s demand that no apartment exceed 70% of area median income
   - official: genese-morgan
     role: championed
-    note: Led Community Board 16 when it made the 70%-of-AMI cap a condition of its support and worked with the development team on the change
+    note: Led Community Board 16 when it demanded 30%-to-70%-of-AMI tiers and met with the development team about the change; the board recommended disapproval of the land-use applications
   - official: alicka-ampry-samuel
     role: secured-funding
     note: Allocated $2 million in City Council capital funding to the project as the Council member for District 41
@@ -120,9 +120,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
+    date: 2026-11-29
   verdict: corrected
-  notes: Confirmed the project, unit mix, income limits, financing, approvals, and construction status. Narrowed an affordability-credit claim, added Community Board 16’s former chair, replaced a dead Council source, and shortened the body to the required length.
+  notes: Confirmed the unit mix and financing against the [HDC memo](https://www.nychdc.com/sites/default/files/2025-05/0.%20Approval%20of%20an%20Authorizing%20Resolution%202025%20Series%20CDEF%20-FINAL.pdf), and construction status against [CB16’s April 2026 minutes](https://www.nyc.gov/assets/brooklyncb16/downloads/pdf/minutes/2026/4.28.26%20General%20Board%20Minutes%20.pdf). Corrected the description of Community Board 16’s position.
 source_key: nyc-mayor-2025-09-most-pro-housing-administration-in-city-history-mayor-adams-gi
 ---
 

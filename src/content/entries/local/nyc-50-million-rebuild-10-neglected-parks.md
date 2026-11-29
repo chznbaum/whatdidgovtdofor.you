@@ -67,9 +67,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
-  verdict: corrected
-  notes: Confirmed the funding, 10 sites, beneficiary estimate, current design activity, and credited officials. Corrected the action to the June 30 adopted capital budget rather than the March 5 announcement.
+    date: 2026-11-29
+  verdict: pass
+  notes: Confirmed the funding, park list, beneficiary estimate, adopted budget resolution, credited officials, community-design activity, and current status. No later cancellation or funding removal was found.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 

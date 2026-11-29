@@ -58,9 +58,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
-  verdict: corrected
-  notes: Confirmed the launch, beneficiary and unit counts, outcomes, credited officials, and current status. Corrected the program history, contract terms, referral process, credit order, source dates, and status evidence.
+    date: 2026-11-29
+  verdict: pass
+  notes: Confirmed the launch and expansion history, beneficiary and unit counts, retention figure, credited officials, referral process, contract awards, and current status through November 29, 2026.
 source_key: nyc-mayor-2024-02-mayor-adams-launches-program-create-1-500-permanent-affordable-homes-new-yorkers-shelter
 ---
 

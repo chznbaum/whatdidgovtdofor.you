@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
-  verdict: corrected
-  notes: Confirmed the funding transfer, project scope, figures, beneficiaries, committee attribution, and current status. Added the council members named in the official roll call, including the two nonvoters.
+    date: 2026-11-29
+  verdict: pass
+  notes: Confirmed the funding transfer, project scope, beneficiaries, figures, committee attribution, 13-0 roll call, and funding source. Current searches found no later completion, cancellation, or funding reversal.
 source_key: atlanta-council-4108-26-o-1413
 ---
 

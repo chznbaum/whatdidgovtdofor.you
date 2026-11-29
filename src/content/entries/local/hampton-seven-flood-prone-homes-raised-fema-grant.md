@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
+    date: 2026-11-29
   verdict: pass
-  notes: Confirmed the council action, funding arithmetic, seven-versus-eight discrepancy, homeowner costs, credit, and current cautious status. No later completion, cancellation, repeal, court block, or funding termination was found.
+  notes: Confirmed the council action, funding arithmetic, homeowner costs, seven-versus-eight discrepancy, credit, and cautious status after checking for later completion, cancellation, or funding changes through Nov. 29, 2026.
 source_key: hampton-24-0158
 ---
 

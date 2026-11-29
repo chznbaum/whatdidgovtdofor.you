@@ -21,8 +21,8 @@ impact:
     label: settlement money NYC had received by the end of June 2026
 status:
   state: in-effect
-  as_of: 2026-09-03
-  note: The city's Summer 2026 report documents continuing settlement-funded services and $68 million appropriated for fiscal year 2027.
+  as_of: 2026-11-12
+  note: The city's November 2026 update confirms that settlement-funded peer and recovery services remain active; its Summer 2026 report documents continuing services and $68 million appropriated for fiscal year 2027.
 credit:
   - official: letitia-james
     role: negotiated
@@ -30,9 +30,6 @@ credit:
   - official: eric-adams
     role: implemented
     note: His administration put the first $150 million, over five years, into harm reduction, hospital addiction teams and family support
-  - official: zohran-mamdani
-    role: implemented
-    note: His administration committed $12 million over four years to recovery centers and peer-led outreach programs in May 2026
 sources:
   - title: Mayor Adams and Attorney General James Fight Opioid Crisis With First of $286 Million in Payments for New York City
     publisher: New York City Office of the Mayor
@@ -46,14 +43,14 @@ sources:
     publisher: New York City Office of the Mayor
     url: https://www.nyc.gov/mayors-office/news/2022/06/mayor-adams-how-opioid-settlement-fund-dollars-will-lay-pathbreaking-way-forward-for
     date: 2022-06-29
-  - title: Mayor Mamdani Invests $12 Million to Expand Peer-Led Substance Use Services
-    publisher: New York City Office of the Mayor
-    url: https://www.nyc.gov/mayors-office/news/2026/05/mayor-mamdani-invests--12-million-to-expand-peer-led-substance-u
-    date: 2026-05-07
   - title: Opioid Settlement Funds Report, Summer 2026
     publisher: New York City Department of Health and Mental Hygiene
     url: https://www.nyc.gov/assets/doh/downloads/pdf/basas/opioid-settlement-funds-report-09032026.pdf
     date: 2026-09-03
+  - title: Mayor Mamdani Announces Overdose Deaths at Lowest Rates Since 2019, Down 58% From 2022 Peak
+    publisher: New York City Office of the Mayor
+    url: https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-announces-overdose-deaths-at-lowest-rates-since-20
+    date: 2026-11-12
 featured: false
 verification:
   writer:
@@ -63,14 +60,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-28
+    date: 2026-11-29
   verdict: corrected
-  notes: Confirmed the settlements, spending plan, credited officials, and ongoing services. Added the official “up to” qualifier, updated the latest receipt and status figures, and corrected source metadata.
+  notes: Confirmed the settlement amounts, services, spending figures, and current status. Removed an implementation credit that belonged to the prior administration and updated the status with the latest official evidence.
 source_key: nyc-mayor-2022-04-mayor-adams-attorney-general-james-fight-opioid-crisis-first-286-million-payments
 ---
 
 New York City is getting its share of the money drug companies agreed to pay New York over the opioid crisis: up to $286 million over 18 years. The first payments came from the distributors McKesson, Cardinal Health and AmerisourceBergen and began arriving in April 2022, with nearly $89 million due that year. Settlements with drugmakers added more later.
 
-You don't apply for this money. It pays for services the city runs or funds. The Adams administration put the first $150 million, spread over five years, into syringe service programs that run overdose prevention centers, Street Health Outreach and Wellness vans, addiction consult teams working around the clock in the emergency rooms of 11 public hospitals, and help for families who lost someone to an overdose. By the end of June 2026, the city had received $214.2 million. In May 2026, Mayor Zohran Mamdani's administration committed $12 million over four years to recovery centers and peer-led outreach programs.
+You don't apply for this money. It pays for services the city runs or funds. The Adams administration put the first $150 million, spread over five years, into syringe service programs that run overdose prevention centers, Street Health Outreach and Wellness vans, addiction consult teams working around the clock in the emergency rooms of 11 public hospitals, and help for families who lost someone to an overdose. By the end of June 2026, the city had received $214.2 million.
 
 Attorney General Letitia James reached the distributor deal in July 2021. It is worth up to $1.1 billion statewide, paid over 17 years. By April 2022, the city said settlements James had secured would bring New York approximately $1.5 billion. Mayor Eric Adams's administration decided how the city would spend its first $150 million.
