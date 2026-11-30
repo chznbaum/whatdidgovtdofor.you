@@ -120,9 +120,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
-  verdict: corrected
-  notes: Confirmed the unit mix and financing against the [HDC memo](https://www.nychdc.com/sites/default/files/2025-05/0.%20Approval%20of%20an%20Authorizing%20Resolution%202025%20Series%20CDEF%20-FINAL.pdf), and construction status against [CB16’s April 2026 minutes](https://www.nyc.gov/assets/brooklyncb16/downloads/pdf/minutes/2026/4.28.26%20General%20Board%20Minutes%20.pdf). Corrected the description of Community Board 16’s position.
+    date: 2026-11-30
+  verdict: pass
+  notes: Confirmed the homes, income limits, formerly homeless set-aside, financing, application route, land-use credits, and construction timeline against the cited primary sources. Later 2026 construction records showed continued work and no cancellation or funding loss.
 source_key: nyc-mayor-2025-09-most-pro-housing-administration-in-city-history-mayor-adams-gi
 ---
 

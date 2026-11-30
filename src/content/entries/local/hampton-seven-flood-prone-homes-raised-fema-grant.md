@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
+    date: 2026-11-30
   verdict: pass
-  notes: Confirmed the council action, funding arithmetic, homeowner costs, seven-versus-eight discrepancy, credit, and cautious status after checking for later completion, cancellation, or funding changes through Nov. 29, 2026.
+  notes: Confirmed the funding, seven-versus-eight discrepancy, council action, credit, homeowner costs, and Biden-era funding origin against the [official resolution](https://hampton.legistar.com/LegislationDetail.aspx?ID=6613351&GUID=1D3E20E1-1DF5-4762-B836-FA8C80C4AF2F). Status searches through Nov. 30, 2026 found no project-specific completion, cancellation, or rollback, so the cautious dated status remains appropriate.
 source_key: hampton-24-0158
 ---
 

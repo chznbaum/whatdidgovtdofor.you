@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
+    date: 2026-11-30
   verdict: pass
-  notes: Confirmed the ordinance, executed $100 million grant, $135.81 million budget, project figures, appropriations, credited roles and unanimous council action. The latest public procurement evidence still shows the contract unawarded, so the dated phasing-in status is appropriately qualified.
+  notes: Confirmed the ordinance, executed $100 million grant, project figures, 9–0 council adoption, funding history, credited roles, and 2035 deadline. A current search found no public procurement update newer than the entry’s dated August 2026 status evidence.
 source_key: richmond-ord-2025-223
 ---
 

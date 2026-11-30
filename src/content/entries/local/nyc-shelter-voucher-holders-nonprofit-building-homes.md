@@ -58,9 +58,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
+    date: 2026-11-30
   verdict: pass
-  notes: Confirmed the launch and expansion history, beneficiary and unit counts, retention figure, credited officials, referral process, contract awards, and current status through November 29, 2026.
+  notes: Confirmed the expansion, beneficiary and unit counts, 92% retention figure, referral process, credited roles, and contract awards in the cited NYC sources. Current [NYC planning materials](https://www.nyc.gov/assets/equity/html/nyc-racial-equity-plan-2026/index.html) support the in-effect status, with no later repeal or cancellation found through November 30, 2026.
 source_key: nyc-mayor-2024-02-mayor-adams-launches-program-create-1-500-permanent-affordable-homes-new-yorkers-shelter
 ---
 
