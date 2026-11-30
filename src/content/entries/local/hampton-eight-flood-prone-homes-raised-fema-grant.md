@@ -83,9 +83,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
+    date: 2026-11-30
   verdict: pass
-  notes: Confirmed the eight-home scope, exact funding split, homeowner process, council roster and 7–0 vote. Searches through Nov. 29, 2026 found no project-specific completion, extension, cancellation or rollback report, so the cautious dated status remains appropriate.
+  notes: Confirmed the eight-home scope, funding split, homeowner process, council roster, 7–0 vote, and Donnie Tuck’s presiding role. Current searches found no project-specific completion, extension, cancellation, or rollback report, so the cautious dated status remains appropriate.
 source_key: hampton-24-0053
 ---
 

@@ -20,9 +20,9 @@ impact:
     label: Old Oaks wells confirmed contaminated with gasoline, with 18 more at risk
 status:
   state: delivered
-  as_of: 2026-06-02
-  note: Completed in fiscal year 2020 and conveyed to Aqua Virginia in February 2020. Virginia's active-waterworks listing, updated June 2, 2026, still includes Crozier.
-  source: https://www.vdh.virginia.gov/drinking-water/information-for-consumers/listing-of-waterworks-and-owners/
+  as_of: 2026-10-14
+  note: Completed in fiscal year 2020 and conveyed to Aqua Virginia in February 2020. EPA's 2026 third-quarter data, released Oct. 14, 2026, still lists Crozier as active.
+  source: https://echo.epa.gov/detailed-facility-report?fid=VA4075100&sys=SDWIS
 credit:
   - official: manuel-alvarez
     role: led
@@ -35,6 +35,17 @@ votes:
     date: 2019-02-05
     yes: 5
     no: 0
+    members:
+      - official: susan-lascolette
+        vote: yes
+      - official: manuel-alvarez
+        vote: yes
+      - official: robert-minnick
+        vote: yes
+      - official: ken-peterson
+        vote: yes
+      - official: john-lumpkins
+        vote: yes
     source: https://goochlandcountyva.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1227
 sources:
   - title: Board of Supervisors Regular Meeting, Feb. 5, 2019
@@ -49,10 +60,10 @@ sources:
     publisher: Goochland County Department of Public Utilities
     url: https://www.goochlandva.us/DocumentCenter/View/6958/DPU-Annual-Report---FY20pdf
     date: 2020-06-30
-  - title: Listing of Waterworks and Owners
-    publisher: Virginia Department of Health
-    url: https://www.vdh.virginia.gov/drinking-water/information-for-consumers/listing-of-waterworks-and-owners/
-    date: 2026-06-02
+  - title: Detailed Facility Report — Crozier (VA4075100)
+    publisher: U.S. Environmental Protection Agency
+    url: https://echo.epa.gov/detailed-facility-report?fid=VA4075100&sys=SDWIS
+    date: 2026-10-14
   - title: Alvarez, Lascolette to lead Goochland County Board of Supervisors in 2019
     publisher: Goochland County
     url: https://goochlandva.us/CivicAlerts.aspx?AID=277&ARC=407
@@ -65,9 +76,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
-  verdict: pass
-  notes: Confirmed the contract, funding, contamination figures, 5-0 vote, credited chair and party, completion, and conveyance against official records. EPA’s October 2026 data still lists the Crozier system as active, with no rollback or cancellation found.
+    date: 2026-11-30
+  verdict: corrected
+  notes: Confirmed the project, funding, contamination figures, completion, credit, and 5–0 vote. Added the five named voters and updated the status using EPA’s October 2026 data.
 source_key: goochland-council-iqm2-1227-3063
 ---
 
@@ -75,4 +86,4 @@ Families in the Old Oaks community in Crozier relied on private wells until a re
 
 On Feb. 5, 2019, the Goochland County Board of Supervisors approved a $1,512,400 contract with Fielder's Choice Enterprises to build a new water line, storage tank and pump station, creating 25 new water connections. The board also appropriated $1,634,670 to finish the project. County staff had bargained the lowest bid down from $1,571,550 so the project would fit its budget.
 
-The Virginia Department of Environmental Quality paid the construction cost, with Goochland acting on the agency's behalf. The board, chaired that year by Supervisor Manuel Alvarez Jr., approved the contract 5-0. The county reports that the project was completed in fiscal year 2020 and the new infrastructure was conveyed to Aqua Virginia in February 2020. The Crozier system remained on Virginia's active-waterworks list in June 2026.
+The Virginia Department of Environmental Quality paid the construction cost, with Goochland acting on the agency's behalf. The board, chaired that year by Supervisor Manuel Alvarez Jr., approved the contract 5-0. The county reports that the project was completed in fiscal year 2020 and the new infrastructure was conveyed to Aqua Virginia in February 2020. EPA still listed the Crozier system as active in its October 2026 data.

@@ -5,7 +5,7 @@ level: local
 jurisdiction: nyc
 action:
   type: budget
-  name: Fiscal Year 2027 Adopted Capital Budget
+  name: Executive Capital Budget for Fiscal Year 2027 and Capital Program for the Ensuing Three Years, as Modified (Resolution B)
   identifier: Res. 0542-2026
   date: 2026-06-30
 topics:
@@ -22,7 +22,7 @@ impact:
 status:
   state: phasing-in
   as_of: 2026-09-29
-  note: "Funded for fiscal 2027. As of Sept. 29, 2026, community design was underway: NYC Parks held a community input meeting for Morris Mesa Playground that day. Full park reconstructions usually take three to four years."
+  note: "Included in the fiscal 2027 adopted capital budget. As of Sept. 29, 2026, community design was underway: NYC Parks scheduled a community input meeting for Morris Mesa Playground for that day. The renovations are expected to take three to four years."
   source: https://www.nycgovparks.org/events/2026/09/29/morris-mesa-playground-reconstruction-community-input-meetin
 credit:
   - official: zohran-mamdani
@@ -51,6 +51,10 @@ sources:
     publisher: Brooklyn Paper
     url: https://www.brooklynpaper.com/neglected-brooklyn-parks-upgraded-investment/
     date: 2026-03-05
+  - title: Green glow-up — 10 NYC parks are getting a makeover thanks to new community investment initiative
+    publisher: amNewYork
+    url: https://www.amny.com/news/nyc-parks-getting-renovated-through-investment/
+    date: 2026-03-05
   - title: Morris Mesa Playground Reconstruction Community Input Meeting
     publisher: NYC Parks
     url: https://www.nycgovparks.org/events/2026/09/29/morris-mesa-playground-reconstruction-community-input-meetin
@@ -67,14 +71,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
-  verdict: pass
-  notes: Confirmed the funding, park list, beneficiary estimate, adopted budget resolution, credited officials, community-design activity, and current status. No later cancellation or funding removal was found.
+    date: 2026-11-30
+  verdict: corrected
+  notes: Confirmed the funding, 10-site list, beneficiary estimate, credits, budget adoption, and continuing design activity. Tightened two source-dependent claims and corrected the action’s official name.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 
 New York City is spending $50 million to fully rebuild 10 neighborhood parks and playgrounds that have gone without major upgrades for years. The sites are in neighborhoods with high need: Mott, Fountain of Youth and Morris Mesa playgrounds in the Bronx; Van Dyke, Roebling and Elizabeth Stroud playgrounds in Brooklyn; Vladeck Park and the 133rd Street playground in St. Nicholas Park in Manhattan; Corona Health Sanctuary in Queens; and Kaltenmeier Playground on Staten Island. The three Bronx sites alone get $19.5 million.
 
-You don't need to apply for anything. Before each design is drawn, NYC Parks holds community meetings where neighbors say how they use the park and what they want, such as new play equipment, seating, courts and more green space. Full rebuilds usually take three to four years.
+You don't need to apply for anything. Before each design is drawn, NYC Parks holds community meetings where neighbors say how they use the park and what they want, such as new play equipment, seating, courts and more green space. Full rebuilds are expected to take three to four years.
 
 Mayor Zohran Mamdani and Parks Commissioner Tricia Shimamura announced the money in March 2026 as part of the mayor's proposed fiscal 2027 capital spending. The City Council adopted the capital budget on June 30, and the September commitment plan continued to list the reconstruction projects. The work runs through the Community Parks Initiative, which has finished 70 park rebuilds over the past decade. With these 10, the program has 57 active projects. Advocates noted that the mayor's overall parks budget still fell short of his campaign pledge to give parks 1% of city spending.

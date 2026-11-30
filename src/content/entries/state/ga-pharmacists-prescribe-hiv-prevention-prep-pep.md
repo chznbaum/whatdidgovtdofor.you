@@ -21,9 +21,9 @@ impact:
     label: Georgians newly diagnosed with HIV in 2024
 status:
   state: phasing-in
-  as_of: 2026-08-19
-  note: The law took effect July 1, 2026, but pharmacists cannot use this authority until they complete training approved by the Georgia State Board of Pharmacy. On Aug. 19, the board paused further PrEP work while seeking clarification from the Department of Public Health; we found no later implementation update in its published materials.
-  source: https://gbp.georgia.gov/document/minutes/august-19-2026-pharmacy-board-meeting-open-session-minutes/download
+  as_of: 2026-10-14
+  note: The law took effect July 1, 2026, but pharmacists cannot use this authority until they complete training approved by the Georgia State Board of Pharmacy. On Aug. 19, the board paused further PrEP work while seeking clarification from the Department of Public Health; its Oct. 14 agenda still listed HIV PEP therapy as work in progress.
+  source: https://gbp.georgia.gov/document/agenda/october-14-2026-pharmacy-board-meeting/download
 credit:
   - official: chuck-hufstetler
     role: sponsored
@@ -91,6 +91,10 @@ sources:
     publisher: Georgia State Board of Pharmacy
     url: https://gbp.georgia.gov/document/minutes/august-19-2026-pharmacy-board-meeting-open-session-minutes/download
     date: 2026-08-19
+  - title: October 14, 2026 Pharmacy Board Meeting Agenda
+    publisher: Georgia State Board of Pharmacy
+    url: https://gbp.georgia.gov/document/agenda/october-14-2026-pharmacy-board-meeting/download
+    date: 2026-10-14
 featured: false
 verification:
   writer:
@@ -100,9 +104,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
-  verdict: pass
-  notes: Confirmed the enacted law, dates, impact figures, credits, parties, and all three vote totals. The latest published Pharmacy Board materials still support the phasing-in status and August 19 evidence date.
+    date: 2026-11-30
+  verdict: corrected
+  notes: Confirmed the law, impact figures, credits, parties, and all three vote totals. Updated the implementation status to the Pharmacy Board’s later October 14 agenda.
 source_key: ga-20252026-sb195
 ---
 

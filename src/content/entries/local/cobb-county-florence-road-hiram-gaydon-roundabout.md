@@ -19,9 +19,9 @@ impact:
     label: time the contractor has to finish once work is ordered to start
 status:
   state: phasing-in
-  as_of: 2026-10-01
-  note: The latest available county report, dated Oct. 1, 2026, listed the project as on track and said construction was scheduled to begin in late October; a later official update was not found as of Nov. 15, 2026.
-  source: https://assets.cobbcounty.gov/files/2026-10/2022-SPLOST-Status-10-01-2026.pdf
+  as_of: 2026-11-01
+  note: Cobb County's November report said a preconstruction meeting was held in October and construction was scheduled to begin in January 2027.
+  source: https://assets.cobbcounty.gov/files/2026-11/2022-SPLOST-Status-11-01-2026.pdf
 credit:
   - official: lisa-cupid
     role: led
@@ -44,10 +44,10 @@ sources:
     publisher: Cobb County Department of Transportation
     url: https://assets.cobbcounty.gov/files/2026-04/B2448%20Website%20Legal%20Ad.pdf
     date: 2026-05-01
-  - title: 2022 SPLOST project status report, October 2026
+  - title: 2022 SPLOST project status report, November 2026
     publisher: Cobb County
-    url: https://assets.cobbcounty.gov/files/2026-10/2022-SPLOST-Status-10-01-2026.pdf
-    date: 2026-10-01
+    url: https://assets.cobbcounty.gov/files/2026-11/2022-SPLOST-Status-11-01-2026.pdf
+    date: 2026-11-01
   - title: Roundabouts
     publisher: Federal Highway Administration
     url: https://highways.dot.gov/safety/intersection-safety/intersection-types/roundabouts
@@ -59,9 +59,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-15
+    date: 2026-11-30
   verdict: corrected
-  notes: Confirmed the contract, scope, amount, term, vote, credit, and funding. Corrected the unsupported construction status, funding description, pedestrian claims, topic tags, and source list.
+  notes: Confirmed the contract, scope, amount, term, funding, vote, and credit. Updated the construction schedule from Cobb County’s newer November report.
 source_key: cobb-county-council-1190-item-38
 ---
 
@@ -69,4 +69,4 @@ Cobb County is rebuilding the spot where Florence Road meets Hiram Road and Gayd
 
 You don't need to do anything to benefit. Once the work is finished, people who drive through the intersection will use the new layout and lighting.
 
-On Sept. 8, 2026, the Cobb County Board of Commissioners, chaired by Lisa Cupid, approved a contract with Bartow Paving Company worth up to $753,051.96 to build it. The vote was 4-0, with Commissioner Erick Allen absent. The contractor has 270 days to finish once the county orders work to begin. B2448 is one of Cobb County's 2024 LMIG Supplement projects, funded through a Georgia Department of Transportation Local Road Assistance grant that requires no local match. The latest county report found, dated Oct. 1, said construction was scheduled to begin in late October.
+On Sept. 8, 2026, the Cobb County Board of Commissioners, chaired by Lisa Cupid, approved a contract with Bartow Paving Company worth up to $753,051.96 to build it. The vote was 4-0, with Commissioner Erick Allen absent. The contractor has 270 days to finish once the county orders work to begin. B2448 is one of Cobb County's 2024 LMIG Supplement projects, funded through a Georgia Department of Transportation Local Road Assistance grant that requires no local match. The county's Nov. 1 report said a preconstruction meeting was held in October and construction was scheduled to begin in January 2027.

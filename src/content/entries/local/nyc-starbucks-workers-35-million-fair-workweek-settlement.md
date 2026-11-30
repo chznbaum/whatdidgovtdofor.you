@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
+    date: 2026-11-30
   verdict: pass
-  notes: Confirmed the settlement terms, eligibility, figures, action date, credit, source links, and current payment status. No later reliable record confirms that all replacement payments were completed.
+  notes: Confirmed the settlement terms, eligibility, figures, action date, credit, source links, and payment status against the consent order, city records, later reporting, and worker payment reports.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 

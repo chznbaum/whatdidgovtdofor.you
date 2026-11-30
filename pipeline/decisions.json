@@ -207403,5 +207403,11 @@
   "reason": "triage: Emergency declaration ahead of storm; no tangible benefit enacted",
   "impact": 1,
   "date": "2026-11-29"
+ },
+ "union-county-news-126383": {
+  "decision": "skip",
+  "reason": "triage: Public hearing notice only; no enacted action",
+  "impact": 1,
+  "date": "2026-11-30"
  }
 }

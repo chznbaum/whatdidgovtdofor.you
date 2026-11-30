@@ -60,9 +60,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
+    date: 2026-11-30
   verdict: pass
-  notes: Confirmed the ordinance, quantities, vote, credited roles, reimbursement structure, and status through Nov. 29, 2026. A 2026 PlanRVA listing uses an older funding snapshot, so the Dec. 9, 2025 CTB action remains the latest substantive project-specific record found.
+  notes: Confirmed the ordinance, scope, funding, credited roles, unanimous 8–0 vote, and project status. No later cancellation, completion, or superseding project update was found through Nov. 30, 2026.
 source_key: richmond-ord-2024-289
 ---
 

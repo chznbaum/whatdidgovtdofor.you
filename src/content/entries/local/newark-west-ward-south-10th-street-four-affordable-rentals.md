@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
-  verdict: corrected
-  notes: Confirmed the project terms, sponsors, and 9-0 roll call. Clarified that only the sale authorization—not the transfer—has been confirmed, added the permitted deadline extensions, and linked the official final minutes.
+    date: 2026-11-30
+  verdict: pass
+  notes: Confirmed the project terms, sponsors, 9-0 vote, deadlines, sale terms, and current status against Newark’s legislation record and final minutes. No later official record found confirms execution or transfer.
 source_key: newark-26-0849
 ---
 
