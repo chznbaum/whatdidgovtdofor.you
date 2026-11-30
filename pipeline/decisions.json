@@ -6973,10 +6973,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb312": {
-  "decision": "promising",
-  "reason": "triage: Glass repair consumer notices, emissions waiver",
+  "decision": "drafted",
+  "reason": "Enacted and in effect since July 1, 2026, the law requires Virginia auto glass shops to tell drivers about driver-assist recalibration and whether it worked, and it adds an emissions waiver for cars whose computers aren't ready at retest: a direct consumer safety and cost protection.",
+  "file": "src/content/entries/state/va-auto-glass-shops-must-disclose-driver-assist-recalibration.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb318": {
   "decision": "skip",
@@ -6985,10 +6986,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb320": {
-  "decision": "promising",
-  "reason": "triage: Bans livestreaming while driving, safety",
+  "decision": "drafted",
+  "reason": "HB 320 is an enacted Virginia road-safety law, in effect since July 1, 2026, that bans drivers from social media live streaming, and no existing entry covers it.",
+  "file": "src/content/entries/state/va-no-live-streaming-while-driving.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb328": {
   "decision": "skip",
@@ -7133,16 +7135,16 @@
   "date": "2026-11-11"
  },
  "va-2026-hb773": {
-  "decision": "promising",
-  "reason": "triage: Easier fixing of absentee ballot errors",
+  "decision": "skip",
+  "reason": "HB 773 (Ch. 1069) makes the same absentee-ballot cure changes as SB 582 (Ch. 1018), which already has an entry (va-2026-sb582): it drops the Friday receipt cutoff and moves the application cure deadline to noon the Monday after the election, so a separate entry would duplicate it; consider adding Del. Virgil Thornton as a credit on that entry instead.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb774": {
-  "decision": "promising",
-  "reason": "triage: Voters notified to fix provisional ballot errors",
+  "decision": "skip",
+  "reason": "HB 774 is the House version of SB 582 (Chapter 1018). Both require registrars to contact voters about provisional ballot errors, allow cures until noon the Monday after the election, and move the absentee-application cure deadline, so the change is already covered by the existing entry va-2026-sb582.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb796": {
   "decision": "skip",
@@ -7157,10 +7159,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb857": {
-  "decision": "promising",
-  "reason": "triage: Pregnant and postpartum defendants get home incarceration",
+  "decision": "drafted",
+  "reason": "HB 857 became law as Chapter 1073 and took effect July 1, 2026. It requires Virginia courts to place pregnant and postpartum people on home/electronic incarceration instead of jail, before trial and after sentencing, unless a listed exception applies. That is a direct, concrete change in how people are held, and no existing entry covers it.",
+  "file": "src/content/entries/state/va-pregnant-postpartum-home-monitoring-instead-of-jail.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb871": {
   "decision": "drafted",
@@ -7188,10 +7191,10 @@
   "date": "2026-11-11"
  },
  "nyc-int-2026-0388": {
-  "decision": "promising",
-  "reason": "triage: Enacted local law creating discrimination hotline; narrow",
+  "decision": "skip",
+  "reason": "Local Law 86 of 2026 tells the Commission on Human Rights to \"establish a hotline,\" but the commission already ran its Infoline at (212) 416-0197 and an online reporting form, the law sets no channels, hours, languages or new services, and no source shows a new line has launched, so its only verifiable new effect is hotline data reporting starting in September 2027, which falls on government itself.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-gov-1116804": {
   "decision": "skip",
@@ -7284,10 +7287,10 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1046": {
-  "decision": "promising",
-  "reason": "triage: Construction worker safety training requirement on public contracts",
+  "decision": "skip",
+  "reason": "HB 1046 is the House companion of SB 324 (McPike), which was folded into it, and the site already covers that same procurement law in va-2026-sb324 (\"Virginia public projects will screen contractors for safety training and labor records\").",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1065": {
   "decision": "skip",
@@ -7334,10 +7337,10 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1273": {
-  "decision": "promising",
-  "reason": "triage: Rideshare safety rules for riders and drivers",
+  "decision": "skip",
+  "reason": "HB 1273 (Chapter 1095) takes effect only if the 2027 General Assembly reenacts it, so it has no effect on anyone yet; most of what it adds is new background-check, ID-verification and penalty rules for rideshare drivers, so its net benefit to workers isn't clear either.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1279": {
   "decision": "drafted",
@@ -7371,10 +7374,10 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1524": {
-  "decision": "promising",
-  "reason": "triage: Public carry ban on assault firearms; safety, writer to verify",
+  "decision": "skip",
+  "reason": "HB 1524's carry ban was signed, but the 2026 budget pushed its start to July 1, 2027. Its patron, Del. Garrett McGuire, says the wording as passed could allow open carry of guns with large-capacity magazines in places where it's now banned, and plans a cleanup bill in January 2027. So the law's real effect on public safety can't be established yet, and the LIS bill record (text and votes) couldn't be loaded to check the final language.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1525": {
   "decision": "skip",
@@ -7451,16 +7454,17 @@
   "date": "2026-11-11"
  },
  "va-2026-sb106": {
-  "decision": "promising",
-  "reason": "triage: Penalties on retailers for unsafe product; modest safety effect",
+  "decision": "skip",
+  "reason": "Tianeptine was already a Schedule I banned drug in Virginia, so selling it was already a crime; SB 106 (Chapter 987) only adds a $2,500/$5,000 civil fine for retailers on top of that ban, a change to how prosecutors can enforce it rather than a new direct benefit or protection for working people.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-sb107": {
-  "decision": "promising",
-  "reason": "triage: Jury exemption for caregivers; real but narrow",
+  "decision": "drafted",
+  "reason": "SB 107 became law as Chapter 988 and took effect July 1, 2026. It lets parents of seriously ill children under 18 and full-time family caregivers ask to be excused from jury duty, which is a concrete protection for people caring for sick relatives.",
+  "file": "src/content/entries/state/va-caregivers-can-opt-out-of-jury-duty.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-sb125": {
   "decision": "skip",
@@ -7500,10 +7504,10 @@
   "date": "2026-11-11"
  },
  "va-2026-sb197": {
-  "decision": "promising",
-  "reason": "triage: Interest deferral on flood fund loans to localities; flood protection benefit",
+  "decision": "skip",
+  "reason": "SB 197 only lets localities and tribes put off interest and repayment on Community Flood Preparedness Fund loans until their projects or studies are finished. That changes loan terms for governments, so its main effect is on government itself, and it doesn't fund or build any specific flood protection that people can point to.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-sb215": {
   "decision": "drafted",
@@ -7519,10 +7523,11 @@
   "date": "2026-11-11"
  },
  "va-2026-sb24": {
-  "decision": "promising",
-  "reason": "triage: Defendants get copies of discovery; criminal procedure rights",
+  "decision": "drafted",
+  "reason": "An enacted Virginia law, in effect since July 1, 2026, gives people charged with crimes a concrete fair-trial protection: their lawyers get copies of police reports, records, and dashcam and bodycam video. No existing entry covers it or its House companion, HB 118.",
+  "file": "src/content/entries/state/va-defense-lawyers-get-copies-of-police-reports-and-bodycam-video.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-sb250": {
   "decision": "skip",
@@ -7622,10 +7627,10 @@
   "date": "2026-11-11"
  },
  "va-2026-sb490": {
-  "decision": "promising",
-  "reason": "triage: Pilot loans for mixed-income housing construction; modest, study-focused",
+  "decision": "skip",
+  "reason": "SB 490 is identical to HB 196 and HB 820, which created the two-year mixed-income housing loan pilot, and the existing entry va-gov-1119115 (\"$20 million for low-interest loans to build mixed-income homes in Virginia\", from the June 1, 2026 Rocky Mount signing) already covers that pilot, so this would be a duplicate.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-sb508": {
   "decision": "skip",
@@ -7725,10 +7730,10 @@
   "date": "2026-11-12"
  },
  "va-2026-sb767": {
-  "decision": "promising",
-  "reason": "triage: glass repair notices and emissions waiver; small consumer protection",
+  "decision": "skip",
+  "reason": "SB 767 is identical to HB 312, and the site already covers that law in entry va-2026-hb312 (\"Auto glass shops must tell you if your driver-assist needs recalibrating\").",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-sb783": {
   "decision": "skip",
@@ -8010,10 +8015,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1244": {
-  "decision": "promising",
-  "reason": "triage: Emergency absentee ballot for hospitalized voters; small voting-access gain",
+  "decision": "drafted",
+  "reason": "HB 1244 is an enacted law (Chapter 761, signed April 13, 2026, in effect since July 1, 2026). It gives voters a new way to cast a ballot: someone who applied for an absentee ballot on time but is hospitalized or has an emergency and whose ballot hasn't arrived 10 days before the election can request an emergency ballot.",
+  "file": "src/content/entries/state/va-emergency-ballot-when-absentee-ballot-never-arrives.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb125": {
   "decision": "skip",
@@ -8028,10 +8034,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1262": {
-  "decision": "promising",
-  "reason": "triage: AG can investigate notaries giving fake immigration advice; fraud protection",
+  "decision": "drafted",
+  "reason": "Enacted law (Ch. 763, in effect since July 1, 2026) that protects immigrants and other Virginians from notary fraud: it raises fines fivefold and lets the Attorney General investigate and win restitution for victims.",
+  "file": "src/content/entries/state/va-notaries-posing-as-lawyers-face-bigger-fines.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1278": {
   "decision": "drafted",
@@ -8077,10 +8084,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1298": {
-  "decision": "promising",
-  "reason": "triage: Expands vacatur for trafficking victims; narrow group, real relief",
+  "decision": "drafted",
+  "reason": "This is an enacted Virginia law, Chapter 770, in effect since July 1, 2026. It lets trafficking survivors clear any misdemeanor or nonviolent felony a trafficker drove them to commit, plus related arrests, charges and probation violations. Before, only a short list of offenses qualified. No existing entry covers it.",
+  "file": "src/content/entries/state/va-trafficking-survivors-can-clear-more-charges.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1305": {
   "decision": "skip",
@@ -8114,10 +8122,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1325": {
-  "decision": "promising",
-  "reason": "triage: Manufactured home tenants get lease copies in 10 days; small tenant protection",
+  "decision": "drafted",
+  "reason": "An enacted law that gives Virginians who rent a lot in a manufactured home park a flood-insurance warning in their lease and their lease paperwork faster; it took effect July 1, 2026 and is in the Code now.",
+  "file": "src/content/entries/state/va-mobile-home-park-leases-flood-insurance-warning.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1336": {
   "decision": "skip",
@@ -8162,10 +8171,10 @@
   "date": "2026-11-11"
  },
  "va-2026-hb173": {
-  "decision": "promising",
-  "reason": "triage: Prison visitation standards; narrow group, but enacted rights for families",
+  "decision": "skip",
+  "reason": "HB 173 is identical to SB 276, and the site already has that law as va-2026-sb276 (\"Visits at Virginia state prisons must last at least two hours\").",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb178": {
   "decision": "skip",
@@ -8204,10 +8213,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb191": {
-  "decision": "promising",
-  "reason": "triage: Enacted protection for trafficked minors; narrow group",
+  "decision": "drafted",
+  "reason": "An enacted law, signed and in effect since July 1, 2026, that protects trafficked children from arrest and prosecution for prostitution and sends them to social services instead.",
+  "file": "src/content/entries/state/va-trafficked-kids-cant-be-charged-with-prostitution.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb199": {
   "decision": "skip",
@@ -8228,10 +8238,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb218": {
-  "decision": "promising",
-  "reason": "triage: Casino worker permits faster, fewer record lookbacks; narrow",
+  "decision": "drafted",
+  "reason": "HB 218 is in effect. It changes the occupational permit Virginia casino workers need: wagering, fraud or drug convictions more than 8 years old no longer force a denial, the Lottery must decide within 30 business days, permits last 10 years, and the application fee is refundable.",
+  "file": "src/content/entries/state/va-old-convictions-no-longer-bar-casino-job-permits.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb22": {
   "decision": "skip",
@@ -8424,10 +8435,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1386": {
-  "decision": "promising",
-  "reason": "triage: Car buyers can recover unpaid judgments for broken service contracts from fund",
+  "decision": "drafted",
+  "reason": "Enacted consumer protection (Acts 2026 ch. 837, in effect since July 1, 2026): Virginia car buyers who win a court judgment against a dealer that broke an extended service contract can now collect the unpaid amount from the dealer-funded Motor Vehicle Transaction Recovery Fund.",
+  "file": "src/content/entries/state/va-car-buyers-can-recover-broken-dealer-service-contracts.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb139": {
   "decision": "skip",
@@ -8479,10 +8491,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1408": {
-  "decision": "promising",
-  "reason": "triage: Easier lease protection for family abuse victims",
+  "decision": "drafted",
+  "reason": "HB 1408 became law as Chapter 844 and took effect July 1, 2026. It strengthens housing protection for renters who are victims of family abuse by dropping a rule that could cost them their lease if the barred abuser came back and they didn't promptly tell the landlord.",
+  "file": "src/content/entries/state/va-abuse-survivors-keep-lease-without-reporting-abusers-return.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1414": {
   "decision": "skip",
@@ -8516,10 +8529,10 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1439": {
-  "decision": "promising",
-  "reason": "triage: Solar contract disclosures protect consumers",
+  "decision": "skip",
+  "reason": "HB 1439 is identical to SB 823, and the site already covers that action in va-2026-sb823 (\"Home solar sellers in Virginia must spell out your costs before you sign\"), so a new entry would be a duplicate; the HB 1439 patron, Irene Shin, can be added to that entry's credits instead.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1443": {
   "decision": "skip",
@@ -8552,10 +8565,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1464": {
-  "decision": "promising",
-  "reason": "triage: State pays strangulation victims' evidence exam costs",
+  "decision": "drafted",
+  "reason": "An enacted Virginia law (Chapter 858, in effect July 1, 2026) has the state's Victims Fund pay for forensic evidence exams for strangulation survivors, with no police report or cooperation required. That is a direct, tangible benefit to crime victims, and no existing entry covers it.",
+  "file": "src/content/entries/state/va-state-pays-strangulation-evidence-exams-no-police-report.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1467": {
   "decision": "skip",
@@ -8624,10 +8638,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb153": {
-  "decision": "promising",
-  "reason": "triage: Data center noise assessment before rezoning protects residents",
+  "decision": "drafted",
+  "reason": "Enacted law (Chapter 567, in effect since July 1, 2026) that requires anyone seeking local approval for a new 100-megawatt-plus facility, such as a big data center, to first study its noise on homes and schools within 500 feet, a concrete protection for neighbors at no cost to working people.",
+  "file": "src/content/entries/state/va-data-centers-must-study-noise-on-nearby-homes-and-schools.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb16": {
   "decision": "drafted",
@@ -8831,10 +8846,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb1115": {
-  "decision": "promising",
-  "reason": "triage: medical transport fee disclosure",
+  "decision": "drafted",
+  "reason": "An enacted Virginia law (Chapter 736, signed April 13, 2026) makes companies that drive patients to and from medical care give a standard form listing every fee before the ride is arranged, a direct protection from surprise costs.",
+  "file": "src/content/entries/state/va-medical-rides-must-list-fees-up-front.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-11-30"
  },
  "va-2026-hb1120": {
   "decision": "skip",
@@ -80256,10 +80272,11 @@
   "date": "2026-11-12"
  },
  "nyc-rule-noise-monitoring-rules": {
-  "decision": "promising",
-  "reason": "triage: Construction sites must monitor noise; modest resident benefit",
+  "decision": "drafted",
+  "reason": "An adopted, in-effect DEP rule that requires large new-building sites working after hours within 50 feet of homes to monitor their noise around the clock and report it to the city, giving neighbors a concrete enforcement tool.",
+  "file": "src/content/entries/local/nyc-big-construction-sites-after-hours-noise-monitoring.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-11-30"
  },
  "nyc-rule-amendment-of-stipulated-fine-program-and-commercial-abatement-fine-program-rules": {
   "decision": "skip",
@@ -80268,10 +80285,10 @@
   "date": "2026-11-12"
  },
  "nyc-rule-restaurant-surcharges": {
-  "decision": "promising",
-  "reason": "triage: Rule on surcharges and gratuities for workers and diners",
+  "decision": "skip",
+  "reason": "The amendment mostly loosens NYC's surcharge ban so restaurants can add mandatory gratuities, which costs diners and pays workers, so the net effect on working people is unclear; the adopted rule text (PDF) couldn't be read to check what limits apply, and no press release or reliable coverage explains it.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-11-30"
  },
  "nyc-rule-rules-relating-to-the-childcare-center-tax-abatement": {
   "decision": "skip",
@@ -88637,16 +88654,17 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2026-078": {
-  "decision": "promising",
-  "reason": "triage: Grant funds for youth violence prevention services; modest, narrow",
+  "decision": "drafted",
+  "reason": "Richmond adopted an ordinance that accepts and spends a $249,917 state grant, with no city match, on violence prevention services for newcomer, immigrant and refugee youth through YWCA Richmond and the city's immigrant office. That is a concrete service funded for residents, and no existing entry covers it.",
+  "file": "src/content/entries/local/richmond-violence-prevention-immigrant-refugee-youth.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-11-30"
  },
  "richmond-ord-2026-079": {
-  "decision": "promising",
-  "reason": "triage: Funding for Operation Ceasefire gun violence program; funded grant",
+  "decision": "skip",
+  "reason": "The $344,100 grant acceptance is confirmed, but sources disagree on what it pays for: the city's transmittal letter says credible messengers through nonprofits plus fixes in hotspot neighborhoods, while WTVR reports more police patrols in Shockoe Bottom, a spring-break operation, ambassadors and environmental-design work, and says the money \"could shift.\" There is also no count of people served, no confirmation the money was spent, and the state cut the Operation Ceasefire Grant Fund from its June 29, 2026 budget, so I can't state a concrete, verified benefit or a current status.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-11-30"
  },
  "richmond-ord-2026-080": {
   "decision": "skip",
@@ -134281,10 +134299,11 @@
   "date": "2026-11-13"
  },
  "mn-2026-ch77": {
-  "decision": "promising",
-  "reason": "triage: bridge suicide-prevention railings",
+  "decision": "drafted",
+  "reason": "This is a signed state law with a direct safety effect. Minnesota must now track bridge suicides, and state and local bridge projects with railing work must add suicide-reduction railings wherever the new criteria find them appropriate and feasible.",
+  "file": "src/content/entries/state/mn-bridge-projects-suicide-prevention-railings.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "mn-2026-ch78": {
   "decision": "skip",
@@ -134299,10 +134318,11 @@
   "date": "2026-11-13"
  },
  "mn-2026-ch80": {
-  "decision": "promising",
-  "reason": "triage: abuse survivors can end abuser's contract-for-deed interest",
+  "decision": "drafted",
+  "reason": "Enacted law (Laws 2026, ch. 80) that gives unmarried survivors of domestic abuse, sexual assault or harassment a court process to take over an abuser's share of a contract for deed on their home. It is a concrete housing protection, and no existing entry covers it.",
+  "file": "src/content/entries/state/mn-abuse-survivors-remove-abuser-from-contract-for-deed.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "mn-2026-ch62": {
   "decision": "skip",
@@ -134336,16 +134356,18 @@
   "date": "2026-11-13"
  },
  "mn-2026-ch67": {
-  "decision": "promising",
-  "reason": "triage: Safe at Home protections for survivors",
+  "decision": "drafted",
+  "reason": "This enacted, signed law protects Minnesota's address-confidentiality program for abuse and stalking survivors. It bars discrimination against participants in housing, banking and education. It also sets court safeguards before a participant's address can be disclosed, raises the penalty when a leak leads to injury, and makes the program card count as proof of residence.",
+  "file": "src/content/entries/state/mn-safe-at-home-survivors-protected-from-discrimination.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "mn-2026-ch68": {
-  "decision": "promising",
-  "reason": "triage: insurers can't exclude police-caused damage",
+  "decision": "drafted",
+  "reason": "This is an enacted Minnesota law. From 2027 it requires homeowner's policies to cover tear gas, smoke and flash-bang damage that police cause to the homes of innocent people, which closes a gap where insurers had denied such claims.",
+  "file": "src/content/entries/state/mn-home-insurance-must-cover-police-tear-gas-damage.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "mn-2026-ch69": {
   "decision": "skip",
@@ -134360,10 +134382,11 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-26-837": {
-  "decision": "promising",
-  "reason": "triage: Restitution order against valet firm; likely worker tips/wages, unclear",
+  "decision": "drafted",
+  "reason": "The council ordered $21,658 in back pay and damages for seven valet workers who were paid below Saint Paul's minimum wage. That is concrete money for workers, the same kind of action as the existing St. Paws restitution entry.",
+  "file": "src/content/entries/local/saint-paul-valet-workers-minimum-wage-restitution.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "saint-paul-res-26-839": {
   "decision": "skip",
@@ -134372,10 +134395,11 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-ph-26-106": {
-  "decision": "promising",
-  "reason": "triage: Twins donation for youth baseball equipment and fees",
+  "decision": "drafted",
+  "reason": "The council took a $100,000 Twins gift, with no city match required, to pay league fees and equipment so Saint Paul youth baseball and softball cost families nothing in 2026; that is direct, money-in-pocket help, and no existing entry covers it.",
+  "file": "src/content/entries/local/saint-paul-twins-free-youth-baseball-softball-2026.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "saint-paul-res-ph-26-107": {
   "decision": "skip",
@@ -134384,10 +134408,11 @@
   "date": "2026-11-13"
  },
  "saint-paul-res-ph-26-108": {
-  "decision": "promising",
-  "reason": "triage: Funds added to sidewalk reconstruction program",
+  "decision": "drafted",
+  "reason": "The council adopted the resolution and the mayor signed it. It puts $600,000 into building sidewalk on a stretch of Cleveland Avenue, which is concrete pedestrian infrastructure like many existing local entries, and no existing entry covers it.",
+  "file": "src/content/entries/local/saint-paul-cleveland-avenue-sidewalk-near-montreal.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "saint-paul-res-ph-26-117": {
   "decision": "skip",
@@ -134446,10 +134471,11 @@
   "date": "2026-11-13"
  },
  "hennepin-26-0171": {
-  "decision": "promising",
-  "reason": "triage: Funds child abuse assessments for victims",
+  "decision": "drafted",
+  "reason": "The Hennepin County Board extended and added funding to its long-running CornerHouse contract, so children referred for sexual abuse keep getting child-friendly forensic interviews, medical exams and coordinated investigations through 2026.",
+  "file": "src/content/entries/local/hennepin-cornerhouse-child-abuse-interviews-2026.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "hennepin-26-0172": {
   "decision": "skip",
@@ -134542,10 +134568,11 @@
   "date": "2026-11-13"
  },
  "mn-2026-ch106": {
-  "decision": "promising",
-  "reason": "triage: Retirement policy; lowers contributions for correctional workers, mostly pension administration",
+  "decision": "drafted",
+  "reason": "Chapter 106 is an enacted law, funded by state aid, that lets probation officers and 911 telecommunicators retire at 60 instead of 66, lowers pension contributions for St. Paul teachers and correctional workers, and shortens the wait for police and fire retirees' cost-of-living raises.",
+  "file": "src/content/entries/state/mn-911-dispatchers-probation-officers-retire-at-60.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "mn-2026-ch107": {
   "decision": "skip",
@@ -134591,10 +134618,10 @@
   "date": "2026-11-13"
  },
  "mn-2026-ch102": {
-  "decision": "promising",
-  "reason": "triage: Election administration changes and absentee voting",
+  "decision": "skip",
+  "reason": "Laws 2026, ch. 102 mostly changes election administration: clerk training, canvass windows, printed copies of election law, ballot envelope markings, and timing for county special elections. Its betting ban covers only candidates. Nothing in it gives working people a concrete benefit that our sources can verify.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "mn-2026-ch70": {
   "decision": "skip",
@@ -134639,10 +134666,10 @@
   "date": "2026-11-13"
  },
  "mn-2026-ch58": {
-  "decision": "promising",
-  "reason": "triage: Mortgage fee/penalty change may help borrowers; writer checks",
+  "decision": "skip",
+  "reason": "Chapter 58 adds an exception: Minnesota's limits on residential mortgage fees and penalties (§ 58.137) no longer apply to investment-only purchase, first-lien and DSCR loans where no borrower lives in the home. It loosens rules for real estate investors and does nothing direct for working people.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-11-30"
  },
  "mn-2026-ch59": {
   "decision": "skip",
@@ -144282,11 +144309,11 @@
   "date": "2026-11-30"
  },
  "newark-26-0490": {
-  "decision": "error",
-  "reason": "invalid after repair: impact.0.label: Too big: expected string to have <=80 characters",
+  "decision": "drafted",
+  "reason": "Newark's council adopted a contract of up to $284,700 for Isaiah House to give homeless Newark residents emergency shelter from April 2026 to March 2027. Shelter for homeless people is a direct, tangible service, and no existing entry covers this provider.",
+  "file": "src/content/entries/local/newark-isaiah-house-emergency-housing.md",
   "impact": 2,
-  "date": "2026-11-30",
-  "attempts": 1
+  "date": "2026-11-30"
  },
  "newark-26-0492": {
   "decision": "drafted",
@@ -144622,10 +144649,10 @@
   "date": "2026-11-14"
  },
  "newark-26-0713": {
-  "decision": "promising",
-  "reason": "triage: $500k grant for climate-resilient park space at firefighters memorial park",
+  "decision": "skip",
+  "reason": "This is the budget step for the same $500,000 state utilities board (NJBPU) grant that resolution 26-0706 accepted, and the site already covers that grant as newark-26-0706 (\"An Ironbound park will get trees and cooling for heat waves\"), so a new entry would be a duplicate.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "newark-26-0729": {
   "decision": "skip",
@@ -144676,10 +144703,10 @@
   "date": "2026-11-14"
  },
  "newark-26-0751": {
-  "decision": "promising",
-  "reason": "triage: $65k youth boxing program grant, narrow",
+  "decision": "skip",
+  "reason": "This resolution is a temporary emergency appropriation, a budget step that lets the city spend a $65,000 state youth boxing grant before its 2026 budget passes. The grant itself is accepted under a separate resolution (26-0681), and neither the record nor any source says what the police-run program delivers or how many young people it serves.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "newark-26-0752": {
   "decision": "skip",
@@ -145161,16 +145188,17 @@
   "date": "2026-11-14"
  },
  "nj-pl2026-c11": {
-  "decision": "promising",
-  "reason": "triage: enacted mercury-free flooring rule for schools and child care",
+  "decision": "drafted",
+  "reason": "Signed law (P.L.2026, c.11) that protects children and school workers from mercury vapor by requiring mercury-free certification, testing, or removal of flooring in schools, child care centers, and community centers.",
+  "file": "src/content/entries/state/nj-new-school-child-care-floors-must-be-mercury-free.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "nj-pl2026-c12": {
-  "decision": "promising",
-  "reason": "triage: restaurant reservation resale ban, small consumer protection",
+  "decision": "skip",
+  "reason": "P.L.2026, c.12 mainly protects restaurant owners from third-party sites that list or resell their reservations without a contract; its only consumer piece is the right to sue for fees paid on such reservations, which are mostly at sought-after restaurants, so it doesn't have the direct, tangible effect on working people that the guide requires.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "nj-gov-20260506a": {
   "decision": "skip",
@@ -170051,10 +170079,11 @@
   "date": "2026-11-14"
  },
  "savannah-council-actionminutes-2026-05-14-26-001109-za": {
-  "decision": "promising",
-  "reason": "triage: Buffers shield homes from industry; modest tangible protection",
+  "decision": "drafted",
+  "reason": "Savannah's council passed a zoning change 9-0 that requires much wider buffers, berms and fences when heavy industry like warehouses and rail yards is built next to homes. That is a concrete protection for residents and doesn't duplicate the existing Chatham County entry, which covers the county's separate ordinance.",
+  "file": "src/content/entries/local/savannah-industrial-buffers-near-homes.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "savannah-council-actionminutes-2026-05-14-26-001606-za": {
   "decision": "skip",
@@ -170063,10 +170092,11 @@
   "date": "2026-11-14"
  },
  "savannah-council-actionminutes-2026-05-14-27": {
-  "decision": "promising",
-  "reason": "triage: Small WIOA youth workforce grant; modest job training",
+  "decision": "drafted",
+  "reason": "Savannah's council took $75,000 in state-passed federal WIOA money for year-round job training, work experience and schooling help for low-income 16- to 24-year-olds in ten coastal Georgia counties. This award is separate from the PY25 youth grant the site already covers.",
+  "file": "src/content/entries/local/savannah-75000-youth-job-training-coastal-georgia.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "savannah-council-actionminutes-2026-05-14-28": {
   "decision": "skip",
@@ -170135,10 +170165,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1234": {
-  "decision": "promising",
-  "reason": "triage: Funeral payment from state employee life insurance; narrow, helps families pay",
+  "decision": "drafted",
+  "reason": "Signed law (Act 631) that lets beneficiaries of Georgia state workers' and retirees' group life insurance assign the payout straight to a funeral home, so grieving families don't have to front funeral costs; ERS now offers the assignment form.",
+  "file": "src/content/entries/state/ga-state-retiree-life-insurance-can-pay-funeral-home.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1247": {
   "decision": "skip",
@@ -170394,10 +170425,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1283": {
-  "decision": "promising",
-  "reason": "triage: enables family violence help centers; effective July 2026",
+  "decision": "drafted",
+  "reason": "Signed into law (Act 719, May 12, 2026, effective July 1, 2026), HB 1283 makes Georgia police keep evidence from sexual assaults that weren't reported at the time for 10 years instead of 12 months. It also sets rules for Family Justice Centers, which give abuse victims help in one place and keep what victims tell them confidential.",
+  "file": "src/content/entries/state/ga-unreported-rape-kits-kept-10-years-family-justice-centers.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1344": {
   "decision": "skip",
@@ -170466,10 +170498,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb350": {
-  "decision": "promising",
-  "reason": "triage: safe haven newborn drop-off at ambulances and safety devices",
+  "decision": "drafted",
+  "reason": "HB 350 was signed and took effect July 1, 2026. It gives parents in crisis a legal, anonymous way to surrender a newborn through monitored baby boxes, adds ambulance services as safe havens, and extends the surrender window to 45 days. Georgia's first box is now operating.",
+  "file": "src/content/entries/state/ga-newborn-baby-boxes-safe-haven-45-days.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb369": {
   "decision": "skip",
@@ -170484,10 +170517,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb447": {
-  "decision": "promising",
-  "reason": "triage: new gift card crimes protect consumers from fraud",
+  "decision": "skip",
+  "reason": "HB 447 only creates new gift card theft, forgery and fraud crimes with prison terms and fines; it gives victims no refunds, remedies or required retailer safeguards, so it has no direct, tangible effect for working people beyond stiffer penalties for conduct already prosecutable as theft or fraud.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb455": {
   "decision": "skip",
@@ -170545,16 +170578,17 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb143": {
-  "decision": "promising",
-  "reason": "triage: firefighters pension retire at 50, small group",
+  "decision": "drafted",
+  "reason": "Enacted Georgia law, in effect since July 1, 2026, that lets veteran firefighters collect their state firefighter pension while still on the job and stops their monthly dues.",
+  "file": "src/content/entries/state/ga-firefighters-55-with-25-years-draw-pension-keep-working.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb179": {
-  "decision": "promising",
-  "reason": "triage: schools must send transfer records in five days; helps families",
+  "decision": "skip",
+  "reason": "The caption describes faster records transfers and violence-prevention programs, but those provisions were moved into 2025's HB 268, and SB 179 as signed (Act 625) instead adds a computer science graduation requirement for the class of 2037, raises the Georgia Virtual School tuition cap from $250 to $350, and gives patriotic societies access to students, none of which is a direct tangible win for working people.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb207": {
   "decision": "drafted",
@@ -170656,10 +170690,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1086": {
-  "decision": "promising",
-  "reason": "triage: Truss-construction notice on buildings protects firefighters",
+  "decision": "drafted",
+  "reason": "This is an enacted Georgia law that improves job safety for firefighters: owners of commercial, industrial and apartment buildings built with lightweight trusses must post warning signs.",
+  "file": "src/content/entries/state/ga-lightweight-truss-buildings-must-warn-firefighters.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1096": {
   "decision": "skip",
@@ -170668,10 +170703,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1097": {
-  "decision": "promising",
-  "reason": "triage: Background checks for mental health facility staff improve patient safety",
+  "decision": "skip",
+  "reason": "HB 1097 mostly gives Georgia's behavioral health department (DBHDD) the legal authority to run and centralize background checks for residential mental health and addiction programs, whose licensing it took over on Jan. 1, 2026; staff at these programs already had to pass criminal background checks under the old DCH rules (Ga. Comp. R. & Regs. 111-8-19-.10(7)), so the change mainly affects government itself, and I couldn't read the enacted text to confirm any added protection for patients.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1112": {
   "decision": "skip",
@@ -170796,10 +170831,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1328": {
-  "decision": "promising",
-  "reason": "triage: Small military scholarship expansion; narrow",
+  "decision": "skip",
+  "reason": "HB 1328 only allows more UNG military scholarships \"subject to available funding,\" and I couldn't confirm that money was ever provided: the FY2027 budget line ($3,709,694) matches the roughly $3.7 million Rep. Wade described as the program's existing budget, so I can't verify that any extra students get a scholarship.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1349": {
   "decision": "skip",
@@ -170850,10 +170885,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb256": {
-  "decision": "promising",
-  "reason": "triage: Foster parents' rights extended to relative caregivers",
+  "decision": "drafted",
+  "reason": "Signed law (Act 475) that gives relatives and fictive kin raising children in Georgia state custody the rights in the foster parents' bill of rights, and adds new protections such as freedom from retaliation for complaining to DFCS. It is in effect and doesn't duplicate an existing entry.",
+  "file": "src/content/entries/state/ga-relatives-fictive-kin-foster-placements-bill-of-rights.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb328": {
   "decision": "skip",
@@ -170880,10 +170916,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb485": {
-  "decision": "promising",
-  "reason": "triage: Lets social work grads take licensing exam earlier; narrow but real",
+  "decision": "skip",
+  "reason": "The House substitute turned SB 485 into a multi-profession licensing bill, which passed the House 121-46. Besides the narrow social-work exam change, it covers real-estate wholesalers and home inspectors, and secondary sources say it requires REAL ID-compliant ID and a posted photo for nail technician apprentices, which could shut some immigrant workers out. I couldn't open the enrolled text (the official PDFs and trackers wouldn't load), so I can't show that working people come out ahead under the whole law.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb489": {
   "decision": "skip",
@@ -170911,10 +170947,11 @@
   "date": "2026-11-18"
  },
  "ga-20252026-sb542": {
-  "decision": "promising",
-  "reason": "triage: Clergy can be charged for sexual contact offenses; protects victims, narrow",
+  "decision": "drafted",
+  "reason": "This is an enacted, signed Georgia law in effect since July 1, 2026. It makes sexual contact by clergy with people under their pastoral care a crime, which directly protects congregants, and no existing entry covers it.",
+  "file": "src/content/entries/state/ga-clergy-can-be-charged-for-sexual-contact-with-people-they-counsel.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb552": {
   "decision": "skip",
@@ -170929,10 +170966,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb556": {
-  "decision": "promising",
-  "reason": "triage: HOPE GPA counts fine arts AP/IB; small gain for students",
+  "decision": "drafted",
+  "reason": "SB 556 as enacted grew into Georgia's need-based DREAMS Scholarship law, a direct, funded benefit of up to $3,000 a year for Pell-eligible students at Georgia's public colleges. No existing entry covers it.",
+  "file": "src/content/entries/state/ga-dreams-need-based-college-scholarship.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb570": {
   "decision": "skip",
@@ -170965,10 +171003,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1128": {
-  "decision": "promising",
-  "reason": "triage: Workers' comp notice to guardian; narrow procedural",
+  "decision": "drafted",
+  "reason": "HB 1128 is a signed law. It reopened state indemnification claims for public safety workers left brain-damaged by line-of-duty injuries, and it requires that their guardians be told about benefits. That is a concrete benefit for injured workers, and the existing entries don't cover it.",
+  "file": "src/content/entries/state/ga-brain-injured-officers-new-chance-to-claim-aid.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1159": {
   "decision": "skip",
@@ -170977,10 +171016,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb117": {
-  "decision": "promising",
-  "reason": "triage: Seafood origin labeling at restaurants; consumer information",
+  "decision": "drafted",
+  "reason": "An enacted Georgia law that gives diners a concrete right to know when restaurant shrimp is foreign imported, at no cost to working people; no existing entry covers it.",
+  "file": "src/content/entries/state/ga-restaurants-must-tell-you-if-shrimp-is-imported.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1202": {
   "decision": "skip",
@@ -171055,10 +171095,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb433": {
-  "decision": "promising",
-  "reason": "triage: Rio's Law: special plates for autism families, plus related provisions; modest help",
+  "decision": "drafted",
+  "reason": "Rio's Law is enacted. It gives Georgians with autism or developmental disabilities a voluntary plate that warns officers before a traffic stop, and it requires basic police training on how to deal with them safely. That is a concrete safety and rights protection, similar to the existing Florida blue envelope entry.",
+  "file": "src/content/entries/state/ga-autism-license-plates-and-police-training.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb435": {
   "decision": "skip",
@@ -171067,10 +171108,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb452": {
-  "decision": "promising",
-  "reason": "triage: Higher 401(k) match for state law enforcement officers; pay benefit for public workers",
+  "decision": "drafted",
+  "reason": "The enacted law, in effect since July 1, 2026, raises the state's 401(k) match for POST-certified state law enforcement officers from a 9% cap to 15% of pay. That is a direct retirement-pay gain for public workers, paid for from the state budget.",
+  "file": "src/content/entries/state/ga-state-officers-401k-match-up-to-15-percent.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb547": {
   "decision": "skip",
@@ -171116,10 +171158,11 @@
   "date": "2026-11-18"
  },
  "ga-20252026-hb438": {
-  "decision": "promising",
-  "reason": "triage: Retirement at 55 for state officers; check cost",
+  "decision": "drafted",
+  "reason": "An enacted and funded pension benefit for working state law enforcement officers: it extends retirement at 55 with full benefits beyond troopers to all sworn Department of Public Safety officers, and ERS lists them as eligible.",
+  "file": "src/content/entries/state/ga-all-sworn-public-safety-officers-retire-at-55.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb445": {
   "decision": "skip",
@@ -171128,10 +171171,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb463": {
-  "decision": "promising",
-  "reason": "triage: Senior volunteer homestead exemption; check funding",
+  "decision": "skip",
+  "reason": "HB 463 only takes effect if voters approve it statewide and local governments then set their own terms; I found no source confirming the referendum was on the Nov. 3, 2026 ballot or passed (a Georgia ballot guide lists only three constitutional amendments, and Ballotpedia shows the measure as \"proposed\"), and none showing any local government has adopted it, so the core claim can't be verified.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb541": {
   "decision": "skip",
@@ -171164,10 +171207,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb943": {
-  "decision": "promising",
-  "reason": "triage: Autism screening pilot for foster children",
+  "decision": "skip",
+  "reason": "HB 943 sets up its foster-care autism pilot only \"subject to appropriations,\" and Gov. Kemp cut the $800,000 for it from the FY2027 budget (per one outlet, The Georgia Virtue; the veto document itself couldn't be read), so the law isn't funded yet and has no direct effect on children yet.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb945": {
   "decision": "drafted",
@@ -171183,10 +171226,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb985": {
-  "decision": "promising",
-  "reason": "triage: Veterans cemetery burial eligibility",
+  "decision": "drafted",
+  "reason": "HB 985 (Act 441), signed May 11, 2026 and in effect since July 1, 2026, makes Georgia residents who served honorably in the Hmong Laotian special guerrilla units eligible for burial in Georgia's state veterans cemeteries, a concrete benefit not on the site yet.",
+  "file": "src/content/entries/state/ga-hmong-secret-war-veterans-state-veterans-cemetery-burial.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb986": {
   "decision": "skip",
@@ -171273,10 +171317,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb384": {
-  "decision": "promising",
-  "reason": "triage: Optional five-year vehicle registration",
+  "decision": "skip",
+  "reason": "SB 384 adds an optional five-year tag renewal. It costs five times the annual fee up front with no discount, bars refunds if you sell the car, and still requires yearly emissions checks, so it is a convenience option, not money saved, a service gained, or a right protected for working people.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb395": {
   "decision": "skip",
@@ -171285,10 +171329,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb399": {
-  "decision": "promising",
-  "reason": "triage: 911 told where defibrillators are",
+  "decision": "drafted",
+  "reason": "SB 399, now Act 507, is signed and took effect July 1, 2026; it puts AED locations in front of 911 dispatchers and requires call-takers to be trained to coach CPR and AED use, a concrete safety gain for anyone who calls 911 about cardiac arrest.",
+  "file": "src/content/entries/state/ga-911-dispatchers-direct-callers-to-nearest-aed.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb402": {
   "decision": "skip",
@@ -171303,10 +171348,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb427": {
-  "decision": "promising",
-  "reason": "triage: License pathway for foreign-trained doctors",
+  "decision": "skip",
+  "reason": "SB 427 (Act 509) was signed May 11, 2026, but it has a contingent effective date and the Georgia Composite Medical Board says the provisional-license pathway is \"on hold pending funding,\" so no internationally trained doctors are licensed under it yet and I couldn't read the enacted text to verify the contingency.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb428": {
   "decision": "skip",
@@ -171321,10 +171366,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb431": {
-  "decision": "promising",
-  "reason": "triage: Foster kids enrolled within two school days",
+  "decision": "drafted",
+  "reason": "Enacted and in effect: Georgia law now requires public schools to enroll a child in foster care within three school business days of receiving a completed enrollment form, even if records from the old school haven't arrived, which directly affects foster children's schooling.",
+  "file": "src/content/entries/state/ga-foster-kids-enrolled-in-school-within-3-days.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb432": {
   "decision": "skip",
@@ -171461,10 +171507,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1123": {
-  "decision": "promising",
-  "reason": "triage: Pre-K kids get access to after-school programs; enacted, modest group",
+  "decision": "drafted",
+  "reason": "HB 1123 is a signed Georgia law (Act 393) that has been in effect since the 2026–27 school year. It requires public schools that run both state pre-K and an after-school program to let pre-K children into that program, a concrete child care gain for working parents.",
+  "file": "src/content/entries/state/ga-pre-k-kids-can-join-school-after-school-programs.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb1181": {
   "decision": "skip",
@@ -171516,10 +171563,10 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb1374": {
-  "decision": "promising",
-  "reason": "triage: Providers' payment methods, avoids extra fees; patient/provider fee protection, check",
+  "decision": "skip",
+  "reason": "HB 1374 protects healthcare providers from processing fees when insurers pay them by virtual credit card. It mainly affects payments between insurers and medical or dental practices, and sources show no direct, tangible benefit to working people or patients.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb162": {
   "decision": "drafted",
@@ -171565,10 +171612,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb535": {
-  "decision": "promising",
-  "reason": "triage: Credit for time served on probation revocation; direct liberty effect",
+  "decision": "drafted",
+  "reason": "Enacted Georgia law (Act 384, signed May 5, 2026) requiring full credit toward a revocation sentence for each day a probationer spent confined since the violation, a direct rights protection for people on probation.",
+  "file": "src/content/entries/state/ga-probation-revocation-jail-time-counts.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb571": {
   "decision": "skip",
@@ -171577,16 +171625,18 @@
   "date": "2026-11-14"
  },
  "ga-20252026-hb659": {
-  "decision": "promising",
-  "reason": "triage: Loan program adds optometrists to rural care; small",
+  "decision": "drafted",
+  "reason": "HB 659 was signed and is in effect. It created a state-funded program that pays off up to $150,000 of school loans for optometrists who practice in underserved rural Georgia counties, and the first applications are open now.",
+  "file": "src/content/entries/state/ga-rural-optometrists-150000-school-loan-repayment.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-hb907": {
-  "decision": "promising",
-  "reason": "triage: Requires school systems to provide dropout-completion programs for teens",
+  "decision": "drafted",
+  "reason": "HB 907 was signed as Act 392 on May 5, 2026, and is in effect. It requires Georgia school districts in a completion special school's zone to give high schoolers at risk of dropping out either that school's programs or comparable dropout-prevention and credit-recovery programs. It also requires districts to pass the contact details of students who leave school to the completion school, so it can reach them.",
+  "file": "src/content/entries/state/ga-at-risk-teens-dropout-recovery-completion-schools.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb148": {
   "decision": "skip",
@@ -171663,10 +171713,11 @@
   "date": "2026-11-14"
  },
  "ga-20252026-sb284": {
-  "decision": "promising",
-  "reason": "triage: Securities commissioner can order return of money to defrauded investors",
+  "decision": "drafted",
+  "reason": "Enacted Georgia law (Act 377, signed April 22, 2026) lets the securities commissioner order fraudsters to repay investors directly instead of only collecting fines for the state, a concrete consumer-protection gain for fraud victims.",
+  "file": "src/content/entries/state/ga-investment-fraudsters-ordered-to-repay-victims.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "ga-20252026-sb566": {
   "decision": "skip",
@@ -198337,10 +198388,10 @@
   "date": "2026-11-14"
  },
  "fort-lauderdale-26-0060": {
-  "decision": "promising",
-  "reason": "triage: Street lights on NE 4 Ave; small local improvement",
+  "decision": "skip",
+  "reason": "This is paperwork letting Fort Lauderdale put streetlights in the state's right-of-way on NE 4th Avenue, for a lighting project funded separately by a Broward County grant to the redevelopment agency. The memo, agreement and resolution are image-only scans I couldn't read, so I couldn't confirm the scope, the number of lights, who pays, the vote or when the lights go on.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fort-lauderdale-26-0164": {
   "decision": "skip",
@@ -198361,10 +198412,11 @@
   "date": "2026-11-14"
  },
  "fort-lauderdale-26-0336": {
-  "decision": "promising",
-  "reason": "triage: $500k state grant for street safety construction",
+  "decision": "drafted",
+  "reason": "Fort Lauderdale accepted a $500,000 state FDOT grant to build street safety work on Galt Ocean Drive: new sidewalks, lighting and safer crossings that people walking and driving there will use.",
+  "file": "src/content/entries/local/fort-lauderdale-galt-ocean-drive-safety-improvements.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fort-lauderdale-26-0344": {
   "decision": "skip",
@@ -198385,10 +198437,10 @@
   "date": "2026-11-14"
  },
  "fort-lauderdale-26-0378": {
-  "decision": "promising",
-  "reason": "triage: Violence intervention contract, $218k; modest",
+  "decision": "skip",
+  "reason": "This is a $218,000 consulting contract for the police department, which hired CUNY's Research Foundation to help it run a police-led group violence intervention strategy, so its main effect is on government itself, and the record shows no service delivered directly to residents.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fort-lauderdale-26-0380": {
   "decision": "skip",
@@ -198517,10 +198569,10 @@
   "date": "2026-11-14"
  },
  "miami-council-3569-ordinance-14461": {
-  "decision": "promising",
-  "reason": "triage: Waives unsafe-structure cost recovery for seniors, low-income",
+  "decision": "skip",
+  "reason": "The pipeline record confirms Ordinance 14461 passed 5-0, but I couldn't open its text (the city's PDFs come back unreadable and Municode returns 403), so the entry can't say who qualifies, which costs are waived, how to apply, or who sponsored it.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "miami-council-3569-ordinance-14462": {
   "decision": "skip",
@@ -198595,10 +198647,11 @@
   "date": "2026-11-14"
  },
  "miami-council-3569-r-26-0218": {
-  "decision": "promising",
-  "reason": "triage: Funded senior transportation for 27 facilities",
+  "decision": "drafted",
+  "reason": "The Miami City Commission voted 5-0 on May 14, 2026 to give $125,000 to a program that gives low- and moderate-income seniors in District 3's subsidized housing free door-to-door grocery trips and monthly outings, a direct service to working-class elders.",
+  "file": "src/content/entries/local/miami-district-3-seniors-grocery-trips-outings-sunshine-for-all.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "miami-council-3569-r-26-0219": {
   "decision": "skip",
@@ -198638,10 +198691,10 @@
   "date": "2026-11-18"
  },
  "miami-council-3569-r-26-0225": {
-  "decision": "promising",
-  "reason": "triage: $2.4M seawall contract, flood protection",
+  "decision": "skip",
+  "reason": "The record shows only a $2.4 million RFQ award to Harbour Construction for unnamed \"District 2\" seawall work done in phases, and no source I could open says which seawalls or neighborhoods it covers. It may also be the construction contract for the Morningside seawalls already covered by miami-council-3569-r-26-0224 from the same meeting, so the core claim can't be verified and the entry could be a duplicate.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "miami-council-3569-r-26-0226": {
   "decision": "skip",
@@ -198680,10 +198733,10 @@
   "date": "2026-11-14"
  },
  "miami-council-3569-r-26-0232": {
-  "decision": "promising",
-  "reason": "triage: Funds water quality devices on river",
+  "decision": "skip",
+  "reason": "This is a one-year, $360,000 deployment of one vendor's bacteria-cleaning machines in Wagner Creek; its main effect is on the creek's water quality, and no source I found ties it to a direct, tangible benefit for residents. The only evidence it works is the vendor's free trial, as reported by the Miami River Commission, so it doesn't clear the bar for a direct effect on working people.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "miami-council-3569-r-26-0233": {
   "decision": "skip",
@@ -198698,10 +198751,10 @@
   "date": "2026-11-14"
  },
  "st-petersburg-council-2026-05-14-numbered-action-taken-agenda-pdf-t-202609280846130-2026-171": {
-  "decision": "promising",
-  "reason": "triage: Fire apparatus replacement funded, public safety",
+  "decision": "skip",
+  "reason": "This is a routine purchase of three replacement fire trucks plus budget moves among existing replacement projects; it keeps the same service running and changes nothing for residents, so its main effect is on the city's own fleet.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "st-petersburg-council-2026-05-14-numbered-action-taken-agenda-pdf-t-202609280846130-2026-172": {
   "decision": "skip",
@@ -198728,10 +198781,11 @@
   "date": "2026-11-14"
  },
  "st-petersburg-council-2026-05-14-numbered-action-taken-agenda-pdf-t-202609280846130-2026-176": {
-  "decision": "promising",
-  "reason": "triage: Funded afterschool program, three years",
+  "decision": "drafted",
+  "reason": "St. Petersburg City Council approved a three-year, $750,000 contract to pay for a hands-on afterschool STEM program for students in grades 6–12, a city-funded service for local kids.",
+  "file": "src/content/entries/local/st-petersburg-genius-lab-afterschool-stem-grades-6-12.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "st-petersburg-council-2026-05-14-numbered-action-taken-agenda-pdf-t-202609280846130-2026-177": {
   "decision": "skip",
@@ -198842,10 +198896,10 @@
   "date": "2026-11-14"
  },
  "orange-county-fl-26-0576": {
-  "decision": "promising",
-  "reason": "triage: bonds to acquire and rehab apartments; check affordability",
+  "decision": "skip",
+  "reason": "This is a TEFRA approval, a step federal tax law requires before the housing authority can issue up to $47 million in conduit bonds, and the county spends nothing; Stonebridge Landings has had income limits since 2000, I found no sign the bonds were issued, and no source shows renters will get better rents or longer protection.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "orange-county-fl-26-0579": {
   "decision": "skip",
@@ -198854,10 +198908,11 @@
   "date": "2026-11-14"
  },
  "orange-county-fl-26-0580": {
-  "decision": "promising",
-  "reason": "triage: bonds to build apartments; check affordability",
+  "decision": "drafted",
+  "reason": "Orange County commissioners approved up to $20 million in tax-exempt housing bonds for Gale Vista, a 100-unit Apopka rental where all units are income-capped and 15 are reserved for families at or below 30% of area median income. The approval is enacted financing for homes working families can afford, and no existing entry covers it.",
+  "file": "src/content/entries/local/orange-county-fl-gale-vista-apopka-income-capped-apartments.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "orange-county-fl-26-0582": {
   "decision": "skip",
@@ -198896,10 +198951,11 @@
   "date": "2026-11-14"
  },
  "orange-county-fl-26-0595": {
-  "decision": "promising",
-  "reason": "triage: firefighter union contract with raises",
+  "decision": "drafted",
+  "reason": "Orange County's unanimous approval of a three-year contract that raised starting pay for nearly 1,500 firefighters, paramedics, dispatchers and inspectors by about 30% is an enacted, direct wage gain for public workers.",
+  "file": "src/content/entries/local/orange-county-fl-firefighter-contract-starting-pay-raise.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "pinellas-county-26-0480a": {
   "decision": "skip",
@@ -198986,10 +199042,11 @@
   "date": "2026-11-14"
  },
  "miami-council-3569-ordinance-14459": {
-  "decision": "promising",
-  "reason": "triage: firefighter retirement benefits restored; check cost",
+  "decision": "drafted",
+  "reason": "Enacted ordinance that restores pre-2010 pension benefits for Miami firefighters vested by Sept. 26, 2015 and extends their DROP option to seven years, as their union negotiated; it's a direct retirement benefit for workers, like other worker-pension entries on the site.",
+  "file": "src/content/entries/local/miami-firefighters-pre-2010-pension-benefits-restored.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "st-petersburg-council-2026-05-14-numbered-action-taken-agenda-pdf-t-202609280846130-2026-180": {
   "decision": "skip",
@@ -199130,10 +199187,11 @@
   "date": "2026-11-14"
  },
  "fl-2026-77": {
-  "decision": "promising",
-  "reason": "triage: vets must disclose right to written prescription; lets pet owners shop prices",
+  "decision": "drafted",
+  "reason": "This enacted, signed Florida law gives pet owners a tangible consumer right that costs taxpayers nothing: vets must tell clients they can take a written prescription to any pharmacy, so owners can shop for cheaper medicine.",
+  "file": "src/content/entries/state/fl-vets-must-tell-you-pet-prescriptions-can-be-filled-elsewhere.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fl-2026-78": {
   "decision": "skip",
@@ -199275,10 +199333,11 @@
   "date": "2026-11-14"
  },
  "fl-2026-59": {
-  "decision": "promising",
-  "reason": "triage: Disclosure of free services for blind people; small, narrow",
+  "decision": "drafted",
+  "reason": "Chapter 2026-59 created s. 413.0114, a consumer protection now in force: anyone who charges blind or visually impaired Floridians for services must tell them in writing, before taking payment, that similar help may be free from the state. The omnibus cuts no services, and its one cost to workers (it widens an existing collective-bargaining exemption) is small next to this.",
+  "file": "src/content/entries/state/fl-blind-services-must-disclose-free-options.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fl-2026-54": {
   "decision": "skip",
@@ -199329,10 +199388,10 @@
   "date": "2026-11-14"
  },
  "fl-2026-50": {
-  "decision": "promising",
-  "reason": "triage: Funeral licensing changes; unclear consumer effect",
+  "decision": "skip",
+  "reason": "Chapter 2026-50 is mostly industry housekeeping (licensing paths, cemetery acreage, preneed notice methods, and letting funeral homes dispose of unclaimed remains after 90 days). Its one possibly consumer-facing rule, a ban on funeral homes being the exclusive provider for a hospice or hospital, has no source (the Senate summary, the enrolled text, or any coverage) describing a direct benefit to families, so the benefit can't be verified.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fl-2026-51": {
   "decision": "skip",
@@ -199347,10 +199406,10 @@
   "date": "2026-11-14"
  },
  "fl-2026-53": {
-  "decision": "promising",
-  "reason": "triage: Habitual offender definition; license consequences unclear",
+  "decision": "skip",
+  "reason": "Chapter 2026-53 (CS/HB 35) adds driving without a valid license to the offenses that count toward Florida's habitual traffic offender label, which brings a license revocation and a possible third-degree felony for driving afterward; that widens penalties instead of giving working people a benefit, so it fails the site's net-impact test.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fl-2026-43": {
   "decision": "skip",
@@ -199450,10 +199509,10 @@
   "date": "2026-11-14"
  },
  "fl-2026-32": {
-  "decision": "promising",
-  "reason": "triage: Crime victim identity kept from public records; real protection",
+  "decision": "skip",
+  "reason": "Ch. 2026-32 mixes a small extension of crime victims' existing Marsy's Law protections (adding their names) with a provision that keeps the names of officers who say they were assaulted or threatened on duty secret for 72 hours, then exempt for 60 more days; WUSF reports this brings back the police-name shield the Florida Supreme Court rejected and that police have used to block coverage of use of force, so it doesn't clearly pass the net-impact test.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-11-30"
  },
  "fl-2026-30": {
   "decision": "skip",
@@ -203205,11 +203264,11 @@
   "date": "2026-11-18"
  },
  "minneapolis-lims-2026-00636-2026-06-11": {
-  "decision": "error",
-  "reason": "invalid after repair: votes.0.members.0: Invalid input: expected object, received string; votes.0.members.1: Invalid input: expected object, received string; votes.0.members.2: Invalid input: expected object, received string; votes.0.members.3: Invalid input: expected object, received string; votes.0.members.4: Invalid input: expected object, received string; votes.0.members.5: Invalid input: expected object, received string; votes.0.members.6: Invalid input: expected object, received string; votes.0.members.7: Invalid input: expected object, received string; votes.0.members.8: Invalid input: expected object, received string; votes.0.members.9: Invalid input: expected object, received string; votes.0.members.10: Invalid input: expected object, received string; votes.0.members.11: Invalid input: expected object, received string; votes.0.members.12: Invalid input: expected object, received string",
+  "decision": "drafted",
+  "reason": "The council approved and the mayor signed $2.83 million for another year of street violence-interruption outreach in Minneapolis neighborhoods, a direct public-safety service. No existing entry covers it.",
+  "file": "src/content/entries/local/minneapolis-violence-interrupters-2027.md",
   "impact": 2,
-  "date": "2026-11-30",
-  "attempts": 1
+  "date": "2026-11-30"
  },
  "minneapolis-lims-2026-00637-2026-06-11": {
   "decision": "skip",
