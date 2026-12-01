@@ -18193,10 +18193,11 @@
   "date": "2026-11-11"
  },
  "us-law-119-39": {
-  "decision": "promising",
-  "reason": "triage: IRS notice procedures for math errors; modest taxpayer protection",
+  "decision": "drafted",
+  "reason": "This enacted law gives taxpayers a direct protection. From Nov. 26, 2026, every IRS math error notice must name the specific error and show the IRS's math. It must also print the 60-day deadline to challenge the change in bold on page 1. The IRS sends several million of these notices a year.",
+  "file": "src/content/entries/federal/irs-math-error-notices-show-what-changed.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-40": {
   "decision": "skip",
@@ -18273,16 +18274,18 @@
   "date": "2026-11-11"
  },
  "ny-2025-a1672": {
-  "decision": "promising",
-  "reason": "triage: bans repossession clauses on pet financing; narrow",
+  "decision": "drafted",
+  "reason": "This is an enacted consumer protection, Chapter 507 of 2025, and it's in effect now: it extends New York's ban on clauses that let a seller repossess a dog or cat, which already covered pet stores, to pets bought or financed through online websites.",
+  "file": "src/content/entries/state/ny-online-pet-financing-no-repossession.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a1797": {
-  "decision": "promising",
-  "reason": "triage: hair relaxer chemical labels; modest safety info",
+  "decision": "drafted",
+  "reason": "The bill was signed into law as Chapter 508 of 2025. Starting May 21, 2027, hair relaxers sold in New York must carry a clear warning label if they contain known carcinogens or reproductive toxicants. That's a concrete safety protection for consumers.",
+  "file": "src/content/entries/state/ny-hair-relaxer-cancer-warning-labels.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a1944": {
   "decision": "skip",
@@ -18291,10 +18294,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a2311": {
-  "decision": "promising",
-  "reason": "triage: free stillbirth certificate; small fee waiver for grieving families",
+  "decision": "drafted",
+  "reason": "Signed into law as Chapter 510 of 2025 and in effect now: New York can no longer charge grieving parents a fee (previously $30 a copy) for a certificate of stillbirth or pregnancy loss.",
+  "file": "src/content/entries/state/ny-free-stillbirth-pregnancy-loss-certificates.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a2398": {
   "decision": "skip",
@@ -18400,10 +18404,10 @@
   "date": "2026-11-13"
  },
  "ny-2025-a7427": {
-  "decision": "promising",
-  "reason": "triage: bars outsourcing of SUNY Albany jobs; protects workers, narrow",
+  "decision": "skip",
+  "reason": "Chapter 528 of 2025 adds an outsourcing ban for SUNY Albany's unclassified staff on top of Chapter 670 of 2024, which already barred displacing state workers and privatizing their work; the sponsor memo calls it a clarification, and no source shows a concrete change for any worker or a number affected.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a7561": {
   "decision": "skip",
@@ -18590,10 +18594,11 @@
   "date": "2026-12-01"
  },
  "nyc-int-2024-1001": {
-  "decision": "promising",
-  "reason": "triage: text reminders for child health program",
+  "decision": "drafted",
+  "reason": "Local Law 163 of 2025 is enacted, took effect Nov. 28, 2026, and requires a new city service: texts reminding parents about kids' checkups, shots and school deadlines, with sign-up by phone number only.",
+  "file": "src/content/entries/local/nyc-text-reminders-kids-checkups-school-deadlines.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1016": {
   "decision": "skip",
@@ -18621,10 +18626,11 @@
   "date": "2026-11-13"
  },
  "nyc-int-2025-1231": {
-  "decision": "promising",
-  "reason": "triage: tax preparer fee transparency",
+  "decision": "drafted",
+  "reason": "Local Law 168 of 2025 is an enacted consumer protection, in effect since May 2026, that requires NYC tax preparers to give customers a signed, itemized fee statement before doing any work and an itemized receipt afterward, which helps working people avoid hidden tax-prep charges.",
+  "file": "src/content/entries/local/nyc-tax-preparers-itemized-fees.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1284": {
   "decision": "skip",
@@ -18640,10 +18646,11 @@
   "date": "2026-11-13"
  },
  "nyc-int-2025-1290": {
-  "decision": "promising",
-  "reason": "triage: licensing of self-storage operators",
+  "decision": "drafted",
+  "reason": "Local Law 171 of 2025 makes every NYC self-storage facility get a city license and give renters a signed schedule of all rates and charges before they sign, with fines for violations. It is a different law from the existing 60-day rate-increase notice entry (Int. 495-2024).",
+  "file": "src/content/entries/local/nyc-self-storage-license-fee-schedule.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1393": {
   "decision": "skip",
@@ -18911,10 +18918,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8374": {
-  "decision": "promising",
-  "reason": "triage: child support mediation pilot, enacted, modest group",
+  "decision": "drafted",
+  "reason": "Chapter 571 of 2025 is an enacted law that requires a state-funded pilot giving parents in Family Court child support cases free mediation and navigator help in at least three counties, which is a direct, tangible service.",
+  "file": "src/content/entries/state/ny-free-mediation-navigators-child-support-cases.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8382": {
   "decision": "skip",
@@ -19086,10 +19094,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a5921": {
-  "decision": "promising",
-  "reason": "triage: jockey health insurance fund, niche group",
+  "decision": "skip",
+  "reason": "Chapter 493 of 2025 only lets NYRA and the jockeys' organization agree to put leftover money from the existing 2014 jockey health insurance program into an optional reserve account, and to send it back to purses later. It's a funding change that gives no jockey new coverage or a lower cost, so there's no direct, tangible effect to report.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a6558": {
   "decision": "drafted",
@@ -19197,10 +19205,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0925": {
-  "decision": "promising",
-  "reason": "triage: Enacted steam radiator inspections protect tenants from burns; modest",
+  "decision": "drafted",
+  "reason": "Enacted local law (Local Law 151 of 2025) that requires landlords to inspect and fix steam radiators in apartments where children under 6 live. It is a direct safety protection for tenants, enforced by HPD since May 9, 2026, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-steam-radiator-inspections-young-kids.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0928": {
   "decision": "skip",
@@ -19245,10 +19254,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2025-1390": {
-  "decision": "promising",
-  "reason": "triage: Cooling tower inspections for Legionnaires safety; modest",
+  "decision": "drafted",
+  "reason": "Local Law 159 of 2025 has a direct public-health effect: after the deadly 2025 Harlem Legionnaires' outbreak, NYC building owners must test cooling towers for Legionella every month instead of every 90 days and treat them during warm weather. This is a different action from the existing state-law entry on twice-yearly certification.",
+  "file": "src/content/entries/local/nyc-cooling-towers-monthly-legionella-testing.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a29": {
   "decision": "skip",
@@ -19405,16 +19415,18 @@
   "date": "2026-11-13"
  },
  "ny-2025-a3470": {
-  "decision": "promising",
-  "reason": "triage: 90-day notice before HOA foreclosure",
+  "decision": "drafted",
+  "reason": "This signed 2025 law, in effect now, protects homeowners: New York condo boards and incorporated HOAs must give owners 90 days' written notice, with the amount owed, before suing to foreclose over unpaid charges, fines or fees.",
+  "file": "src/content/entries/state/ny-hoa-condo-foreclosure-90-day-notice.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a355": {
-  "decision": "promising",
-  "reason": "triage: Tax break for low-income land trust buyers",
+  "decision": "drafted",
+  "reason": "Enacted law (Ch. 432 of 2025) letting New York localities give low-income households buying or leasing homes from land banks, nonprofits, land trusts or government a 25% to 75% property tax exemption, a targeted benefit for working families that isn't paid for with service cuts, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-tax-break-low-income-buyers-nonprofit-land-trust-homes.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a3795": {
   "decision": "skip",
@@ -19429,10 +19441,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a56": {
-  "decision": "promising",
-  "reason": "triage: Caps landlord bounced-check fees",
+  "decision": "skip",
+  "reason": "This is a duplicate. A56-B/S3845-B (Chapter 431, signed Oct. 16, 2025) is the bounced-rent-check fee limit already covered by the existing entry \"Bounced rent check? Your landlord's fee is capped at $20 or actual cost\", which was written from the governor's Oct. 16, 2025 signing release for the same package.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a6556": {
   "decision": "skip",
@@ -19466,10 +19478,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a7617": {
-  "decision": "promising",
-  "reason": "triage: Patients can list at multiple transplant programs",
+  "decision": "drafted",
+  "reason": "Chapter 453 of 2025 was signed and took effect immediately. It ended New York's 1990 ban on organ transplant candidates joining more than one in-state waiting list. The ban fell hardest on Medicaid patients, who generally can't list out of state.",
+  "file": "src/content/entries/state/ny-organ-transplant-patients-can-list-at-multiple-centers.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a7634": {
   "decision": "skip",
@@ -19960,10 +19973,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1034": {
-  "decision": "promising",
-  "reason": "triage: Notices help seniors/disabled keep rent and tax exemptions; check scope",
+  "decision": "drafted",
+  "reason": "Local Law 147 of 2025 makes it a legal requirement for NYC to warn SCRIE/DRIE rent-freeze tenants before their benefit lapses, to copy a trusted adult they name, and to tell surviving household members they may be able to take over the benefit. These protections now stand in law rather than depending on agency practice.",
+  "file": "src/content/entries/local/nyc-rent-freeze-renewal-notices-required.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1271": {
   "decision": "skip",
@@ -20209,16 +20223,18 @@
   "date": "2026-11-11"
  },
  "ny-2025-s2590": {
-  "decision": "promising",
-  "reason": "triage: Requires AEDs at nonpublic schools; safety improvement",
+  "decision": "drafted",
+  "reason": "This is an enacted law, in effect since July 1, 2026. It requires defibrillators and trained staff at New York's private and religious schools. Before it, the requirement covered only public schools. No existing entry covers it: the camps and youth-league AED entry and the public-school cardiac plan entry are different laws.",
+  "file": "src/content/entries/state/ny-private-schools-must-keep-defibrillators.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s4767": {
-  "decision": "promising",
-  "reason": "triage: Police training on autism, safety and rights for a niche group",
+  "decision": "drafted",
+  "reason": "New York enacted a law, signed Sept. 26, 2025 as Chapter 423, that requires police training on emergencies involving people with autism and other developmental disabilities to cover appropriate use of force and de-escalation. That is a concrete safety and rights protection, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-police-autism-training-use-of-force-de-escalation.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s4911": {
   "decision": "skip",
@@ -20425,10 +20441,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s4554": {
-  "decision": "promising",
-  "reason": "triage: May affect WTC responders' benefit access; writer to check",
+  "decision": "drafted",
+  "reason": "Chapter 390 of 2025 is in effect. It lets NYC police pension members prove their 9/11 rescue and recovery work with a sworn notice of participation they filed on time, instead of waiting as long as 18 months while officials search old records, so their WTC disability and death benefit claims move faster.",
+  "file": "src/content/entries/state/ny-nyc-police-9-11-notice-proves-wtc-participation.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s5446": {
   "decision": "skip",
@@ -20703,10 +20720,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1100": {
-  "decision": "promising",
-  "reason": "triage: Expands supportive housing eligibility to a niche group",
+  "decision": "drafted",
+  "reason": "Local Law 132 of 2025 is in effect. Since March 12, 2026, it requires NYC to count time spent in jail, prison or court-ordered mental health confinement toward the homelessness requirement for city-funded supportive housing, so leaving custody no longer costs people their place in line for a home.",
+  "file": "src/content/entries/local/nyc-jail-time-counts-toward-supportive-housing.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-09-mayor-adams-chancellor-aviles-ramos-cut-ribbon-at-city-s-first": {
   "decision": "skip",
@@ -21108,16 +21126,17 @@
   "date": "2026-11-11"
  },
  "ny-2025-a2730": {
-  "decision": "promising",
-  "reason": "triage: apprenticeship requirements for energy construction workers",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2025-s8752, which covers the same apprenticeship-agreement requirement for clean energy projects. S8752 (Chapter 37 of 2026) is the chapter amendment to this bill, A2730 (Chapter 362 of 2025), so both describe one action.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a779": {
-  "decision": "promising",
-  "reason": "triage: preserves public employee layoff rights",
+  "decision": "drafted",
+  "reason": "A.779/S.12 (Chapter 361 of 2025) makes New York's civil service layoff law a floor, so stronger layoff protections that public-sector unions negotiated still apply. That is a direct workers' rights protection, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-public-workers-keep-union-contract-layoff-protections.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s2457": {
   "decision": "skip",
@@ -21126,10 +21145,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s5254": {
-  "decision": "promising",
-  "reason": "triage: wage protection for investigation participants",
+  "decision": "skip",
+  "reason": "This duplicates an existing entry: \"ny-gov-governor-hochul-signs-legislation-strengthen-and-expand-worker-and-labor-protections\" (\"Public workers keep their pay when joining workplace violence checks\") already covers S5254 (Ch. 364 of 2025, signed Sept. 5, 2025), which guarantees public employees no pay cut for taking part in workplace violence inspections and reviews under Labor Law §27-b.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8034": {
   "decision": "skip",
@@ -21211,10 +21230,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0607": {
-  "decision": "promising",
-  "reason": "triage: Enacted law keeps displaced tenants near home",
+  "decision": "drafted",
+  "reason": "Local Law 106 of 2025 is an enacted law with a direct effect on tenants. Since February 2026 it has required HPD, when asked, to relocate tenants displaced by fires or emergencies within or next to their own community district, and it ended any deadline to apply for relocation help.",
+  "file": "src/content/entries/local/nyc-displaced-tenants-relocated-near-home.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0737": {
   "decision": "drafted",
@@ -21224,10 +21244,10 @@
   "date": "2026-11-13"
  },
  "nyc-int-2024-0738": {
-  "decision": "promising",
-  "reason": "triage: Tip option before ordering delivery; could raise worker pay",
+  "decision": "skip",
+  "reason": "Local Law 108 of 2025 is the companion to Int 0737-2024, which already has an entry (nyc-int-2024-0737). That entry's body already covers this law's requirement that apps show the tip option before or when you order, with the same sponsor (Abreu), dates, covered apps, Jan. 26, 2026 start and DoorDash/Uber lawsuit, so a separate entry would repeat it.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0749": {
   "decision": "skip",
@@ -21254,10 +21274,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0859": {
-  "decision": "promising",
-  "reason": "triage: Delivery workers get pay calculation data; transparency right",
+  "decision": "drafted",
+  "reason": "Local Law 113 of 2025 has been in force since January 26, 2026. It requires NYC delivery apps to pay workers, tips included, within 7 days of a pay period ending and to give itemized statements showing how pay was calculated. No existing entry covers it.",
+  "file": "src/content/entries/local/nyc-delivery-apps-pay-within-7-days-itemized-statements.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1020": {
   "decision": "skip",
@@ -21266,10 +21287,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1077": {
-  "decision": "promising",
-  "reason": "triage: Luggage for foster youth, enacted tangible help",
+  "decision": "drafted",
+  "reason": "Local Law 115 of 2025 requires NYC's Administration for Children's Services to give real luggage to foster youth when they enter care, change homes, or leave care. That is a direct, tangible benefit to children, and it is a separate city action from the existing state-law entry.",
+  "file": "src/content/entries/local/nyc-foster-youth-get-luggage-not-trash-bags.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1245": {
   "decision": "skip",
@@ -21278,10 +21300,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2025-1246": {
-  "decision": "promising",
-  "reason": "triage: Enacted support program for foster youth",
+  "decision": "drafted",
+  "reason": "Local Law 117 of 2025 put the Fair Futures program into city law. The program gives coaching, tutoring, career guidance, and referrals for housing and mental health help to youth in or formerly in NYC foster care, from age 11 up to age 26; the program was still running and growing in ACS's May 2026 budget testimony.",
+  "file": "src/content/entries/local/nyc-foster-youth-fair-futures-coaching-by-law.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1257": {
   "decision": "skip",
@@ -21825,10 +21848,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a7928": {
-  "decision": "promising",
-  "reason": "triage: Keeps injury compensation fund for black car drivers three more years",
+  "decision": "drafted",
+  "reason": "Chapter 235 of 2025 kept the Black Car Fund's free dental, vision, telehealth, hearing and mental health benefits for New York black car and app drivers for three more years. Without it, the authority for those benefits would have ended in December 2025.",
+  "file": "src/content/entries/state/ny-black-car-app-drivers-keep-free-health-benefits-through-2028.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a8074": {
   "decision": "skip",
@@ -21837,10 +21861,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a8113": {
-  "decision": "promising",
-  "reason": "triage: Keeps ombudsman access to assisted living residents through 2027",
+  "decision": "skip",
+  "reason": "The bill only pushes back a sunset date in Chapter 462 of 2015, and the summary's claim that it extends ombudsman access to assisted living is misleading: assisted living residences are covered permanently in both versions of Elder Law §218(1). What actually gets extended is a fallback role for managed long-term care plan enrollees that applies only \"within amounts appropriated,\" and no source I found shows that role delivers any service, so the real effect on people can't be verified.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a8155": {
   "decision": "skip",
@@ -22527,10 +22551,10 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0003": {
-  "decision": "promising",
-  "reason": "triage: derelict vehicle removal, minor local improvement",
+  "decision": "skip",
+  "reason": "The enacted Int. 3-A (Local Law 94 of 2025) only names DSNY as the lead agency for removing plateless derelict cars, which the sponsor said \"puts that work into law\" since DSNY already does it and state law already gives DSNY that role; the earlier 72-hour removal deadline isn't confirmed in the final text, so the law mainly affects government, and the deadlines residents feel are in the companion bill Int. 857-B.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0030": {
   "decision": "drafted",
@@ -22570,10 +22594,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0980": {
-  "decision": "promising",
-  "reason": "triage: Notice requirement and higher penalties protect immigrants from fraud",
+  "decision": "drafted",
+  "reason": "Local Law 101 of 2025 is in effect. It raises NYC's fines on immigration assistance providers who break the rules, up to $20,000 for a repeat violation. It also requires the legal notice on their image ads, protecting immigrants from notario fraud.",
+  "file": "src/content/entries/local/nyc-immigration-help-scams-fines-up-to-20000.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1281": {
   "decision": "skip",
@@ -22781,10 +22806,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a785": {
-  "decision": "promising",
-  "reason": "triage: Signed law; school cardiac emergency plans, safety",
+  "decision": "skip",
+  "reason": "Duplicate: A.785A/S.5539A (Desha's Law, signed July 24, 2025 at Bills training camp) is already covered by the existing entry \"Every New York public school must have a plan for cardiac arrests\" (ny-gov-keeping-kids-safe-governor-hochul-signs-legislation-buffalo-bills-training-camp-requiring).",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-07-mayor-adams-dcwp-celebrate-efforts-to-protect-hotel-workers-and": {
   "decision": "skip",
@@ -22842,10 +22867,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8241": {
-  "decision": "promising",
-  "reason": "triage: Septic upgrade reimbursement, water quality; check scope",
+  "decision": "skip",
+  "reason": "This repeats an existing entry: \"New York now covers up to $25,000 of a cleaner septic system\" (key ny-gov-governor-hochul-announces-30-million-and-signs-legislation-make-it-more-affordable-protect) is built on the governor's July 23, 2025 signing release for this same bill, S8241-A/A8807 by Harckham and Kassay.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-07-mayor-adams-chancellor-aviles-ramos-announce-passage-of-new-yor": {
   "decision": "skip",
@@ -23031,10 +23056,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0206": {
-  "decision": "promising",
-  "reason": "triage: Naloxone in jail housing; enacted, small group",
+  "decision": "drafted",
+  "reason": "Local Law 91 of 2025 is now in effect. It requires New York City's jails to stock naloxone in every housing area, train all uniformed staff to use it, offer training to people in custody, and give overdose kits to people being released, which is a concrete safety protection.",
+  "file": "src/content/entries/local/nyc-jails-naloxone-every-housing-unit.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0272": {
   "decision": "skip",
@@ -23043,10 +23069,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0573": {
-  "decision": "promising",
-  "reason": "triage: Enacted law: drinking fountains at park entrances",
+  "decision": "drafted",
+  "reason": "Local Law 93 of 2025 requires NYC Parks to install at least 50 new outdoor drinking fountains, each within 100 feet of a park entrance, by June 1, 2035: public infrastructure that gives park users free water, at city expense.",
+  "file": "src/content/entries/local/nyc-park-entrance-drinking-fountains.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-07-mayor-adams-launches-benefits-your-block-bringing-city-resources-the-doorsteps-new": {
   "decision": "skip",
@@ -23122,10 +23149,11 @@
   "date": "2026-11-11"
  },
  "us-law-119-22": {
-  "decision": "promising",
-  "reason": "triage: Alaska Native trust payments not counted for SNAP etc. eligibility; narrow group",
+  "decision": "drafted",
+  "reason": "An enacted law that stops settlement trust payments to Alaska Natives who are aged, blind or disabled from cutting their SSI, SNAP, Medicaid or housing aid; it costs working people nothing and no existing entry covers it.",
+  "file": "src/content/entries/federal/alaska-native-trust-payments-dont-cost-ssi-snap.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-23": {
   "decision": "skip",
@@ -23248,10 +23276,10 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1050": {
-  "decision": "promising",
-  "reason": "triage: Caps TLC insurance requirements; unclear worker benefit, could reduce driver costs",
+  "decision": "skip",
+  "reason": "Local Law 90 of 2025 halves the no-fault (PIP) coverage TLC vehicles must carry, from $200,000 to $100,000 per person; the driver savings are only an estimate (about $300 a year, per Insurance Journal), TLC Chair David Do doubted insurers would pass them on, and experts quoted by Streetsblog and disability advocates (in testimony reported by an industry newsletter) said it shifts crash costs onto injured pedestrians, riders and drivers, so it fails the net-impact test as relief that shifts costs onto working people.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-07-mayor-adams-continues-we-outside-summer-announcing-largest-ever-summer-streets-more": {
   "decision": "skip",
@@ -23290,10 +23318,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8344": {
-  "decision": "promising",
-  "reason": "triage: Extends school speed zones; technical",
+  "decision": "skip",
+  "reason": "S8344 (Chapter 184 of 2025, signed June 30, 2025) is the extension of NYC's school-zone speed cameras to July 1, 2030, and the existing entry \"NYC's school-zone speed cameras keep running through 2030\" already covers it, using the Governor's June 30, 2025 signing release.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-06-best-budget-ever-gets-even-better-mayor-adams-on-unanimous-passage-fiscal-year": {
   "decision": "skip",
@@ -23326,10 +23354,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0412": {
-  "decision": "promising",
-  "reason": "triage: Notify contacts when jailed person is hurt; jail oversight, small group",
+  "decision": "drafted",
+  "reason": "Local Law 83 of 2025 is in effect and requires the city's jail health service to notify a detained person's lawyer and chosen emergency contact within set deadlines after a suicide attempt, hospitalization, or serious injury, which directly affects people in custody and their families.",
+  "file": "src/content/entries/local/nyc-jail-injuries-notify-lawyer-emergency-contact.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0676": {
   "decision": "skip",
@@ -23344,10 +23373,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1037": {
-  "decision": "promising",
-  "reason": "triage: Posting info in stabilized buildings; transparency for tenants",
+  "decision": "drafted",
+  "reason": "Local Law 86 of 2025 is enacted and has been in effect since Jan. 26, 2026. It requires every NYC building with rent-stabilized units to post a notice telling tenants how to check their unit's status and rent history, which directly helps renters catch illegal overcharges and deregulation.",
+  "file": "src/content/entries/local/nyc-rent-stabilized-buildings-must-post-notice.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1067": {
   "decision": "skip",
@@ -23459,10 +23489,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a8276": {
-  "decision": "promising",
-  "reason": "triage: Extends lung disability presumption for volunteer firefighters",
+  "decision": "drafted",
+  "reason": "Signed into law as Chapter 167 of 2025, it kept volunteer firefighters' lung-disease presumption for disability and death benefits from expiring and extended it to June 30, 2030.",
+  "file": "src/content/entries/state/ny-volunteer-firefighters-lung-disease-presumption-through-2030.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-06-mayor-adams-rev-a-bernard-celebrate-vision-over-450-affordable-homes-heart-east-new": {
   "decision": "skip",
@@ -24249,10 +24280,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1086": {
-  "decision": "promising",
-  "reason": "triage: Notice of deed recording to interested parties; may help deed theft victims, unclear",
+  "decision": "drafted",
+  "reason": "Local Law 69 of 2025 is in effect and gives NYC homeowners a concrete protection against deed theft: the Department of Finance must mail each owner, lienholder and known executor a notice within 30 days when a deed or mortgage document is recorded on their property, along with steps to take if it looks fraudulent.",
+  "file": "src/content/entries/local/nyc-deed-mortgage-filing-mailed-notice-30-days.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1150": {
   "decision": "skip",
@@ -24304,10 +24336,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a6762": {
-  "decision": "promising",
-  "reason": "triage: Consumer protection for unclaimed deposits and refunds from energy companies",
+  "decision": "drafted",
+  "reason": "This is an enacted law (Chapter 129 of 2025, in effect since July 1, 2025). It stops energy services companies from keeping deposits and court- or regulator-ordered refunds owed to former customers, and sends that money to the state, where customers can claim it.",
+  "file": "src/content/entries/state/ny-esco-unclaimed-refunds-go-to-comptroller.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a7424": {
   "decision": "skip",
@@ -24702,10 +24735,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0671": {
-  "decision": "promising",
-  "reason": "triage: Exam fee waivers save money for applicants",
+  "decision": "drafted",
+  "reason": "Local Law 57 of 2025 is in effect: since July 2026 the city has rolled it out and charges no exam fee to NYC high school students or to first-time applicants. Those fees ran $41 to $101 and stood between people and city jobs.",
+  "file": "src/content/entries/local/nyc-civil-service-exams-free-high-schoolers-first-timers.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0694": {
   "decision": "skip",
@@ -25298,16 +25332,17 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1047": {
-  "decision": "promising",
-  "reason": "triage: enacted local law, sleep apnea screening pilot",
+  "decision": "skip",
+  "reason": "Local Law 52 of 2025 was enacted without the mayor's signature, and it required the health department to start a free sleep apnea screening pilot within 180 days, but I could find no public record (no nyc.gov program page, health department announcement or news report) that the pilot ever launched. I can't verify that anyone can actually get these screenings, so the entry should wait until the city shows the program running.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1194": {
-  "decision": "promising",
-  "reason": "triage: enacted local law on HIV/AIDS services",
+  "decision": "drafted",
+  "reason": "Local Law 53 of 2025 puts into city law that anyone diagnosed with HIV qualifies for HASA's housing, benefits and case management. Before, the law covered only people with AIDS or HIV symptoms, and the 2016 expansion to everyone with HIV was agency policy that a future administration could undo.",
+  "file": "src/content/entries/local/nyc-hasa-services-for-everyone-with-hiv-by-law.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-04-mayor-adams-dob-commissioner-oddo-release-annual-construction-safety-report-highlight-safest": {
   "decision": "skip",
@@ -25696,10 +25731,10 @@
   "date": "2026-11-11"
  },
  "us-eo-14254": {
-  "decision": "promising",
-  "reason": "triage: Orders action against ticket fees; may cut costs, check enforcement",
+  "decision": "skip",
+  "reason": "E.O. 14254 only tells the Attorney General, FTC and Treasury to enforce existing laws and send reports and recommendations, so its main effect is on government itself; any benefit to ticket buyers would come from later enforcement actions, each of which would be its own entry.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-eo-14255": {
   "decision": "skip",
@@ -25708,10 +25743,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0009": {
-  "decision": "promising",
-  "reason": "triage: Info on counsel in eviction/proceedings; extends right to counsel access",
+  "decision": "drafted",
+  "reason": "Local Law 29 of 2025 is in effect. It requires ACS caseworkers to tell parents under a child protective investigation where to get free or low-cost legal help from the first contact, which protects a right for working families and duplicates no existing entry.",
+  "file": "src/content/entries/local/nyc-acs-investigations-legal-help-info.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0498": {
   "decision": "skip",
@@ -25720,10 +25756,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0565": {
-  "decision": "promising",
-  "reason": "triage: Guidance for DV survivors on voting; narrow",
+  "decision": "drafted",
+  "reason": "Local Law 31 of 2025 is in effect. It requires New York City to write guidance for domestic violence survivors and hand it out through Family Justice Centers and city-funded services, explaining how to keep their voter address confidential and vote by special ballot, and to help them with the sworn paperwork. It protects survivors' safety and their right to vote.",
+  "file": "src/content/entries/local/nyc-abuse-survivors-help-keeping-voter-address-private.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0794": {
   "decision": "skip",
@@ -25738,16 +25775,18 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1092": {
-  "decision": "promising",
-  "reason": "triage: Education programs on elder fraud; modest",
+  "decision": "drafted",
+  "reason": "Local Law 34 of 2025 is enacted and creates a lasting city service: NYC Aging must make scam-warning and money-planning guides and get them to older adults at centers and at home, with sources confirming the requirements, sponsor, and 42-0 vote.",
+  "file": "src/content/entries/local/nyc-senior-centers-scam-warning-guides.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1101": {
-  "decision": "promising",
-  "reason": "triage: Police identity theft info and training; modest",
+  "decision": "drafted",
+  "reason": "Local Law 35 of 2025 is in effect. It requires the NYPD to publish how to report identity theft and to train officers on handling those complaints. That helps victims get the police reports they need to fight fraudulent debts and fix their credit, and the site already runs similar police-training laws.",
+  "file": "src/content/entries/local/nyc-nypd-identity-theft-reporting-info-officer-training.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1126": {
   "decision": "drafted",
@@ -26106,10 +26145,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0888": {
-  "decision": "promising",
-  "reason": "triage: Disclosure of market value in unsolicited home offers protects homeowners",
+  "decision": "drafted",
+  "reason": "Enacted NYC local law, in effect since July 2025: anyone making an unsolicited offer on a 1–3 family home must tell the owner in writing the home's city-listed market value and that they can get an independent appraisal. It's a concrete protection against lowball and predatory buyers, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-unsolicited-home-offers-must-list-market-value.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0901": {
   "decision": "skip",
@@ -26811,10 +26851,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a1475": {
-  "decision": "promising",
-  "reason": "triage: Hospitals record accommodation needs; small gain, narrow",
+  "decision": "drafted",
+  "reason": "A signed New York law that requires every general hospital to ask, at intake, whether a patient needs a disability accommodation and to record the answer, which is a concrete protection for disabled patients; no existing entry covers it.",
+  "file": "src/content/entries/state/ny-hospitals-ask-disability-accommodation-at-intake.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a1476": {
   "decision": "skip",
@@ -26859,10 +26900,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a2250": {
-  "decision": "promising",
-  "reason": "triage: Breast cancer screening for incarcerated people; narrow group",
+  "decision": "drafted",
+  "reason": "Signed law (Ch. 67 of 2025, amending the Eleonora Legacy Act, Ch. 570 of 2024) that makes New York prisons and jails offer breast cancer screening and follow-up tests at no cost, on a schedule set by medical guidelines; no existing entry covers it.",
+  "file": "src/content/entries/state/ny-incarcerated-free-breast-cancer-screening.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a2432": {
   "decision": "skip",
@@ -26914,10 +26956,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a430": {
-  "decision": "promising",
-  "reason": "triage: Insurance must cover scalp cooling for chemo patients; narrow group",
+  "decision": "drafted",
+  "reason": "A signed and now-effective New York law requires large group health plans to cover scalp cooling during chemotherapy, a direct health and cost benefit for cancer patients, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-large-group-plans-cover-scalp-cooling-chemo.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s794": {
   "decision": "skip",
@@ -27154,10 +27197,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a434": {
-  "decision": "promising",
-  "reason": "triage: Domestic violence victims can cut vehicle tracking within 2 days",
+  "decision": "drafted",
+  "reason": "This 2025 chapter amendment finished New York's law making carmakers cut an abuser's remote access to a survivor's car within two business days at no cost. The law took effect May 15, 2025, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-abuse-survivors-cut-abuser-off-car-apps.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a440": {
   "decision": "skip",
@@ -27178,10 +27222,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a519": {
-  "decision": "promising",
-  "reason": "triage: Smoke detectors required in shared spaces",
+  "decision": "skip",
+  "reason": "A519 of 2025 (Chapter 21) is a chapter amendment to the 2024 common-area smoke alarm law (S.3249-B/A.5730-B), which the existing entry ny-2023-a5730 already covers, so it duplicates that action; any changes it made, such as the Dec. 31, 2025 effective date and the expanded definition of buildings, belong in that entry.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a692": {
   "decision": "skip",
@@ -27202,10 +27246,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a752": {
-  "decision": "promising",
-  "reason": "triage: School heat safety plan at 88 degrees",
+  "decision": "skip",
+  "reason": "A752 (Ch. 25 of 2025) is a chapter amendment to S3397-A (Ch. 596 of 2024), which already has an entry (ny-2023-s3397); it adds no new benefit and replaces the original's flat ban on using rooms at 88°F with a plan to move people out \"where practicable\", so any change belongs in that entry's body or status, not a separate entry.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a814": {
   "decision": "skip",
@@ -27312,10 +27356,11 @@
   "date": "2026-11-13"
  },
  "ny-2025-s751": {
-  "decision": "promising",
-  "reason": "triage: Tenants notified of bed bugs",
+  "decision": "drafted",
+  "reason": "This is a signed state law, the 2025 chapter amendment that set the final terms of New York's 2024 bed bug notice law. It gives renters a concrete right to be warned of infestations nearby, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-landlords-must-warn-neighbors-of-bed-bugs.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s753": {
   "decision": "skip",
@@ -27368,10 +27413,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s787": {
-  "decision": "promising",
-  "reason": "triage: Wheelchair-accessible EV charging space",
+  "decision": "drafted",
+  "reason": "Enacted law (Chapter 86 of 2025, amending Chapter 618 of 2024) that requires New York Power Authority EV charging stations to include a space large enough for wheelchair-accessible vans, which is a concrete accessibility right for disabled drivers and riders; no existing entry covers it.",
+  "file": "src/content/entries/state/ny-state-ev-chargers-must-fit-wheelchair-vans.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s792": {
   "decision": "skip",
@@ -28204,10 +28250,11 @@
   "date": "2026-11-11"
  },
  "us-law-118-238": {
-  "decision": "promising",
-  "reason": "triage: Free TSA PreCheck for some disabled veterans; enacted, small group",
+  "decision": "drafted",
+  "reason": "An enacted law that removes the TSA PreCheck fee for veterans blinded, paralyzed or who lost a limb in service. It is working now through VA fee-waiver letters, and it bars TSA from raising other applicants' fees to pay for it.",
+  "file": "src/content/entries/federal/severely-disabled-veterans-free-tsa-precheck.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-118-246": {
   "decision": "skip",
@@ -28241,10 +28288,11 @@
   "date": "2026-11-11"
  },
  "us-law-118-271": {
-  "decision": "promising",
-  "reason": "triage: Burial headstones extension for military families; narrow",
+  "decision": "drafted",
+  "reason": "The law keeps a real benefit for working military families, burial in a VA national cemetery or a memorial headstone for the spouses and children of active-duty troops, from lapsing in 2025 and extends it through Sept. 30, 2032. No existing entry covers it.",
+  "file": "src/content/entries/federal/military-families-national-cemetery-burial-through-2032.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-118-272": {
   "decision": "skip",
@@ -28265,10 +28313,11 @@
   "date": "2026-11-11"
  },
  "us-fr-2025-01044": {
-  "decision": "promising",
-  "reason": "triage: final rule: VA telemedicine prescribing for veterans",
+  "decision": "drafted",
+  "reason": "This final rule by DEA and HHS permanently lets VA clinicians prescribe controlled medicines by telehealth to any veteran a VA clinician has already seen in person. The rule was delayed twice in 2025, took effect Dec. 31, 2025, and is still in the eCFR as 21 CFR 1306.52.",
+  "file": "src/content/entries/federal/veterans-va-telehealth-controlled-medicine-prescriptions.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-fr-2025-01049": {
   "decision": "drafted",
@@ -28314,10 +28363,10 @@
   "date": "2026-11-11"
  },
  "us-fr-2025-00508": {
-  "decision": "promising",
-  "reason": "triage: final rule bars unfair poultry grower pay practices",
+  "decision": "skip",
+  "reason": "USDA delayed the poultry tournament-pay rule before it could take effect (from July 1, 2026 to Dec. 31, 2027) and has listed its rescission on the federal regulatory agenda, so it has never protected a grower and may never do so.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-fr-2025-00592": {
   "decision": "skip",
@@ -28374,10 +28423,10 @@
   "date": "2026-11-11"
  },
  "us-fr-2025-00724": {
-  "decision": "promising",
-  "reason": "triage: final rule on income-contingent student loan repayment options",
+  "decision": "skip",
+  "reason": "This narrow stopgap rule kept the ICR and PAYE plans open to new enrollees until July 1, 2027, but later law and rules overtook it. The One Big Beautiful Bill Act ends both plans by 2028, and the sources I checked disagree on whether a 2026 rule closed new enrollment on July 1, 2026. I couldn't confirm the current status from a primary source.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-01-mayor-adams-in-response-governor-hochul-s-state-the-state-address": {
   "decision": "skip",
@@ -28726,10 +28775,10 @@
   "date": "2026-11-13"
  },
  "us-law-118-160": {
-  "decision": "promising",
-  "reason": "triage: Enacted child abuse treatment grants, narrow group",
+  "decision": "skip",
+  "reason": "The law authorizes no new funding (Sec. 3: \"No additional amounts are authorized\") and mostly changes how agencies administer existing tribal child-protection grants: who runs them, a renamed center, standards and reports to Congress. I found no evidence that its required changes (the national center, caseload standards, a caseworker for each tribe) have been put in place or reached families.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-118-162": {
   "decision": "skip",
@@ -29038,10 +29087,11 @@
   "date": "2026-11-11"
  },
  "us-law-118-173": {
-  "decision": "promising",
-  "reason": "triage: Campus safety: hazing incidents must be disclosed",
+  "decision": "drafted",
+  "reason": "This is an enacted federal law that makes colleges count and report hazing, publish their hazing policies, run prevention programs, and name student groups found responsible, which is a direct safety protection for students and families; no existing entry covers it.",
+  "file": "src/content/entries/federal/colleges-must-report-hazing-and-name-groups-found-responsible.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-118-174": {
   "decision": "skip",
@@ -29068,10 +29118,11 @@
   "date": "2026-11-11"
  },
  "us-law-118-178": {
-  "decision": "promising",
-  "reason": "triage: Reauthorized child emergency care grants to states",
+  "decision": "drafted",
+  "reason": "The law renewed, through FY2029 and with $2 million a year more, the only federal program that prepares ERs and ambulance crews to treat children. That is a protected service with a direct effect on families, and no existing entry covers it.",
+  "file": "src/content/entries/federal/emergency-care-for-children-grants-renewed-through-2029.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-118-179": {
   "decision": "skip",
@@ -81046,10 +81097,10 @@
   "date": "2026-11-12"
  },
  "nyc-rule-examination-of-indoor-air-in-basements-and-cellar-apartments-for-radon-and-certain-organic-chemical-vapors": {
-  "decision": "promising",
-  "reason": "triage: Air testing for cellar apartments conversions; tenant safety, writer checks",
+  "decision": "skip",
+  "reason": "I couldn't read the adopted rule text, so I can't confirm its vapor limits, which chemicals it covers, or who issued it; it is also an implementing step of the basement and ADU legalization already covered by nyc-int-2024-1128, and the 2 pCi/L radon limit dates back to Local Law 49 of 2019.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "nyc-rule-debt-collectors-and-collection-agencies": {
   "decision": "skip",
@@ -81094,10 +81145,10 @@
   "date": "2026-11-12"
  },
  "nyc-rule-driver-minimum-pay-rule-amendment": {
-  "decision": "promising",
-  "reason": "triage: Adjusts driver per-mile pay for trips leaving NYC; rate increase for drivers",
+  "decision": "skip",
+  "reason": "This amendment fixed a math error in the June 2025 pay rules, and the fix lowered the out-of-town per-mile minimum for non-WAV Uber and Lyft drivers from $1.758 to $1.700, so it's a small pay cut, not a gain for drivers; the general 2023 raise already has its own entry (nyc-rule-minimum-driver-payment-for-high-volume-for-hire-services).",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "nyc-rule-amendment-of-rules-relating-to-disclosure-of-individually-identifying-information": {
   "decision": "skip",
@@ -81370,10 +81421,11 @@
   "date": "2026-11-12"
  },
  "nyc-rule-fire-egress-rules": {
-  "decision": "promising",
-  "reason": "triage: Fire safety required for loft tenants' buildings, with fines",
+  "decision": "drafted",
+  "reason": "The Loft Board adopted a rule, in effect since May 31, 2025, that makes owners of NYC loft-law buildings keep fire escapes, stairs and hallways safe and clear, inspect them every year and certify the results, with fines for violations — a direct safety protection for residents.",
+  "file": "src/content/entries/local/nyc-loft-buildings-yearly-fire-escape-inspections.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "nyc-rule-proposed-rule-to-amend-cannabis-judgments-to-designate-judgment-debtor-by-correct-legal-name": {
   "decision": "skip",
@@ -81532,10 +81584,10 @@
   "date": "2026-11-12"
  },
  "nyc-rule-accessible-e-hail": {
-  "decision": "promising",
-  "reason": "triage: adopted rule requiring accessible e-hail service for disabled riders",
+  "decision": "skip",
+  "reason": "The rule mainly hands wheelchair-accessible taxi dispatch from a city contractor to licensed e-hail apps (Arro, Curb, Myle), and 14 disability groups warned this could make service worse; none of the TLC rule PDFs would open, so I couldn't confirm any new, concrete benefit for riders.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "nyc-rule-increasing-upfront-tif-payments": {
   "decision": "skip",
@@ -81604,10 +81656,10 @@
   "date": "2026-11-25"
  },
  "nyc-rule-proposed-amendments-to-prevailing-wage-for-building-service-worker-rules": {
-  "decision": "promising",
-  "reason": "triage: adopted prevailing wage enforcement for building service workers in subsidized housing",
+  "decision": "skip",
+  "reason": "This HPD rule only carries out wage requirements that state law already created (RPTL 485-x and 467-m, enacted April 2024). The adopted text, which holds the rule's own additions (sanctions, revocation steps, exemptions), exists only as PDFs I couldn't read, so I can't verify what the rule itself changed for workers.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "nyc-rule-proposed-amendments-to-revocation-of-tax-benefits-rules": {
   "decision": "skip",
@@ -81714,10 +81766,10 @@
   "date": "2026-11-12"
  },
  "nyc-rule-amendment-of-rules-governing-groceries-to-go-program": {
-  "decision": "promising",
-  "reason": "triage: subsidized grocery delivery program rule changes; check effect",
+  "decision": "skip",
+  "reason": "The 2025 amendment rations Groceries to Go rather than expanding it: it narrows eligibility from people at risk of food insecurity to people already food insecure, caps how many credits a participant can bank at three months' worth, and removes people after three months of non-participation, all to move a waitlist of more than 2,150 people forward within the same budget, so it doesn't pass the net-impact test as a win, and the adopted rule text (a PDF that couldn't be read as text) couldn't be checked against the proposal.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "ny-gov-safer-streets-governor-hochul-announces-new-law-strengthening-states-red-flag-law-now-effect": {
   "decision": "skip",
@@ -89705,10 +89757,10 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-222": {
-  "decision": "promising",
-  "reason": "triage: towing fee limits; unclear direction, writer checks",
+  "decision": "skip",
+  "reason": "The ordinance raises what tow companies can charge people whose cars are towed from private property: the towing cap goes from $135 to $195, storage from $45 to $50 a day, and the night fee from $25 to $30, with a separate $30 weekend or holiday fee that can now be added on top of it. That makes it a cost to working people, not a win.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-225": {
   "decision": "skip",
@@ -89808,10 +89860,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-202": {
-  "decision": "promising",
-  "reason": "triage: $4.4M state funds for downtown trail project",
+  "decision": "drafted",
+  "reason": "Richmond accepted $4.39 million in state money through VDOT to build a public walking and biking path, with safer crossings, for the Fall Line Trail through Kanawha Plaza. The state pays all of it, so it passes the net-impact test, and no existing entry covers this segment.",
+  "file": "src/content/entries/local/richmond-fall-line-trail-kanawha-plaza-path.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-203": {
   "decision": "skip",
@@ -90079,10 +90132,11 @@
   "date": "2026-11-12"
  },
  "hampton-25-0308": {
-  "decision": "promising",
-  "reason": "triage: Funds West Queen St road diet, sidewalks and path; writer verifies",
+  "decision": "drafted",
+  "reason": "Hampton City Council accepted and appropriated $577,022 in state SMART SCALE money to finish designing a West Queen Street road diet with a shared-use path and sidewalks, a funded step toward safer walking and biking infrastructure.",
+  "file": "src/content/entries/local/hampton-west-queen-street-path-design-funding.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-079": {
   "decision": "skip",
@@ -90249,10 +90303,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-182": {
-  "decision": "promising",
-  "reason": "triage: city lots sold to Habitat for affordable homes; modest",
+  "decision": "drafted",
+  "reason": "Richmond's council adopted an ordinance selling 11 vacant city lots, assessed at $727,000, to Habitat for Humanity for $100,000, so it can build homes for sale to low- and moderate-income buyers; that is a concrete, enacted affordable-housing action.",
+  "file": "src/content/entries/local/richmond-habitat-homes-barton-heights-city-lots.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-188": {
   "decision": "skip",
@@ -90598,10 +90653,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-064": {
-  "decision": "promising",
-  "reason": "triage: Funded peer recovery services for opioid crisis; part of opioid settlement set",
+  "decision": "drafted",
+  "reason": "Richmond approved a $74,732 opioid-settlement grant to put peer recovery specialists to work at the McShin Foundation, a direct service for residents in addiction recovery, and no existing entry covers this grant.",
+  "file": "src/content/entries/local/richmond-mcshin-peer-recovery-specialists.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-065": {
   "decision": "skip",
@@ -90876,10 +90932,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-005": {
-  "decision": "promising",
-  "reason": "triage: energy efficiency aid for low-income residents",
+  "decision": "drafted",
+  "reason": "Richmond put $250,000 in federal EECBG money toward energy audits and energy-saving fixtures for about 60 lower-income, owner-occupied homes in its Healthy Homes repair program, a direct and tangible benefit.",
+  "file": "src/content/entries/local/richmond-healthy-homes-energy-audits.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-006": {
   "decision": "skip",
@@ -91032,10 +91089,10 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-027": {
-  "decision": "promising",
-  "reason": "triage: Funded Free Rides to Work program for job seekers; check details",
+  "decision": "skip",
+  "reason": "This ordinance takes in the FY2024–25 Virginia Transit Association grant for Richmond's Free Rides to Work van program, and the site already covers that program in richmond-ord-2026-085 (\"Free van rides to work for Richmond parents with low incomes\"), which describes the same service and the 2025 expansion this grant paid for; a second entry would duplicate it.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-028": {
   "decision": "skip",
@@ -111994,10 +112051,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-110": {
-  "decision": "promising",
-  "reason": "triage: funds peer recovery specialists for opioid crisis; enacted grant",
+  "decision": "drafted",
+  "reason": "Richmond adopted a grant agreement giving $67,777 in state opioid abatement money to the Richmond Ambulance Authority to fund a peer recovery specialist, and the authority hired one in 2025. That is a concrete new service for people with opioid use disorder, and no existing entry covers it.",
+  "file": "src/content/entries/local/richmond-ambulance-authority-peer-recovery-specialist.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-111": {
   "decision": "drafted",
@@ -112501,16 +112559,18 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-163": {
-  "decision": "promising",
-  "reason": "triage: winter surge shelter funding for homeless, small",
+  "decision": "drafted",
+  "reason": "Richmond put $309,000 into a 60-bed CARITAS overflow shelter that ran from Dec. 1, 2025 to March 31, 2026 and was full through January; it's the season before the one in the existing richmond-ord-2026-204 entry.",
+  "file": "src/content/entries/local/richmond-caritas-surge-shelter-winter-2025-26.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-164": {
-  "decision": "promising",
-  "reason": "triage: small rapid rehousing grant",
+  "decision": "drafted",
+  "reason": "Richmond's adopted ordinance put $83,930 in federal Emergency Solutions Grant money into a new St. Joseph's Villa rapid rehousing project, which pays for help moving homeless people into permanent homes.",
+  "file": "src/content/entries/local/richmond-st-josephs-villa-rapid-rehousing.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-165": {
   "decision": "skip",
@@ -112615,10 +112675,10 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-124": {
-  "decision": "promising",
-  "reason": "triage: jail opioid treatment pilot continued, narrow",
+  "decision": "skip",
+  "reason": "This ordinance only added one year (through June 30, 2026), with no new money, to the Richmond jail's opioid-medication pilot, and the site already covers that same program as it runs now in richmond-ord-2026-276.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-125": {
   "decision": "skip",
@@ -112675,10 +112735,10 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-134": {
-  "decision": "promising",
-  "reason": "triage: utility shutoff rules aligned with state law; unclear effect",
+  "decision": "skip",
+  "reason": "The ordinance only rewrites Richmond's City Code to match protections that Virginia's 2024 law (Acts 2024, cc. 790 and 824, Va. Code §§ 15.2-2121.1–2121.3) already placed on city-owned utilities: no gas disconnection until 45 days in arrears, and notice by mail, email, text, phone or door hanger. The benefit to residents comes from the state law, not from this conforming ordinance, which mainly affects the government itself.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-135": {
   "decision": "skip",
@@ -112706,10 +112766,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-141": {
-  "decision": "promising",
-  "reason": "triage: state funds for Complete Streets safety projects",
+  "decision": "drafted",
+  "reason": "The ordinance puts $1.39 million in enacted VDOT paving money toward milling, resurfacing and ADA curb-ramp upgrades on four named stretches of Southside Richmond road, which is a tangible infrastructure benefit, and no existing entry covers it.",
+  "file": "src/content/entries/local/richmond-commerce-bells-broad-rock-roads-repaving.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "chesterfield-news-7666": {
   "decision": "skip",
@@ -117903,10 +117964,10 @@
   "date": "2026-11-12"
  },
  "goochland-council-iqm2-1555-6317": {
-  "decision": "promising",
-  "reason": "triage: emergency shelter agreement amendment, thin detail",
+  "decision": "skip",
+  "reason": "This is a routine three-year extension of a vendor agreement that gives the county 10% off hotel rooms for residents, staff and volunteers it places. No money is set aside, no one is guaranteed a room, nobody is counted as helped, and the payment source is decided stay by stay, so its main effect is on county operations rather than a concrete benefit people can rely on.",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "goochland-council-iqm2-1538-6144": {
   "decision": "skip",
@@ -134925,10 +134986,10 @@
   "date": "2026-11-13"
  },
  "mn-eo-25-11": {
-  "decision": "promising",
-  "reason": "triage: Emergency order addressing veterans' food insecurity",
+  "decision": "skip",
+  "reason": "EO 25-11 only directs Minnesota Veterans Affairs to coordinate a veteran food pantry network using existing resources, with no new funding, and I found no source showing the network was ever set up or served anyone.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-eo-25-10": {
   "decision": "skip",
@@ -134950,10 +135011,11 @@
   "date": "2026-11-13"
  },
  "mn-eo-25-07": {
-  "decision": "promising",
-  "reason": "triage: Disaster relief payments to veterans",
+  "decision": "drafted",
+  "reason": "The order switched on state disaster relief grants of up to $500 for veterans hurt by Beltrami County's June 2025 derecho. That's direct money for housing, utilities and other essentials, and no existing entry covers it.",
+  "file": "src/content/entries/state/mn-beltrami-storm-veterans-disaster-relief-grants.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-eo-25-06": {
   "decision": "skip",
@@ -134980,10 +135042,11 @@
   "date": "2026-11-13"
  },
  "mn-2025-ch8": {
-  "decision": "promising",
-  "reason": "triage: commercial diving safety rules, narrow group",
+  "decision": "drafted",
+  "reason": "An enacted Minnesota workplace-safety law that requires certification, safety gear, a standby diver and CPR training for workers who scuba dive to clear lake weeds; it is still in effect, unamended, and no existing entry covers it.",
+  "file": "src/content/entries/state/mn-lake-weed-divers-certified-standby-diver.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-2025-ch10": {
   "decision": "skip",
@@ -135022,10 +135085,10 @@
   "date": "2026-11-13"
  },
  "mn-2025-ch9": {
-  "decision": "promising",
-  "reason": "triage: contract for deed protections tweak; may protect buyers",
+  "decision": "skip",
+  "reason": "The House's own summary calls Laws 2025, ch. 9 (HF 1792) a largely technical law that fixes contract-for-deed definitions, cross-references and notice wording; its main substantive change adds exemptions to who counts as an \"investor seller,\" so it gives buyers no clear new benefit.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-2025-ch5": {
   "decision": "skip",
@@ -135064,10 +135127,11 @@
   "date": "2026-11-13"
  },
  "mn-eo-25-02": {
-  "decision": "promising",
-  "reason": "triage: emergency shelter assistance in one county",
+  "decision": "drafted",
+  "reason": "The order had a direct, delivered effect: the Guard opened the Wadena armory as emergency shelter for nine residents a deadly fire left homeless in subzero weather.",
+  "file": "src/content/entries/state/mn-wadena-fire-armory-emergency-shelter.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-eo-25-01": {
   "decision": "skip",
@@ -135182,28 +135246,31 @@
   "date": "2026-11-13"
  },
  "mn-2025-ch34": {
-  "decision": "promising",
-  "reason": "triage: broadband and agriculture funding",
+  "decision": "skip",
+  "reason": "This 2025 agriculture and broadband budget fails the net-impact test: its food-aid pieces (a $700,000-a-year state program replacing the canceled federal Local Food Purchase Assistance program, plus more money for milk at food shelves) come with a partial defunding of Farm to Food Shelf that Second Harvest Heartland says is a net cut of almost 4 million pounds of produce a year; broadband funding falls $123 million; and its cottage-food change raises the cost for the smallest home sellers.",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-2025-ch35": {
-  "decision": "promising",
-  "reason": "triage: mixed public safety bill; foreclosure and victim provisions",
+  "decision": "drafted",
+  "reason": "Chapter 35 is a big judiciary and public safety omnibus that raised spending $107 million over base. One concrete provision qualifies on its own: a new court order, with no filing fee, that can freeze accounts to stop someone draining a vulnerable adult's money. It has been in effect since Jan. 1, 2026.",
+  "file": "src/content/entries/state/mn-vulnerable-adults-financial-exploitation-protection-order.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-2025-ch36": {
-  "decision": "promising",
-  "reason": "triage: parks, clean water funding",
+  "decision": "drafted",
+  "reason": "The enacted 2025 Legacy finance law funds clean drinking water work (including private well testing), state and regional parks and trails, habitat, and arts for FY2026–27, paid for by Minnesota's voter-approved dedicated sales tax rather than by cutting other services.",
+  "file": "src/content/entries/state/mn-777-million-clean-water-parks-trails-arts.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-2025-ch37": {
-  "decision": "promising",
-  "reason": "triage: public pension increases for state employees",
+  "decision": "drafted",
+  "reason": "Minnesota's enacted 2025 pension law gives teachers, state workers and police and fire retirees concrete, ongoing retirement gains, paid for with general-fund aid and employer contributions rather than service cuts; the site has no entry for it yet.",
+  "file": "src/content/entries/state/mn-teachers-retire-at-60-smaller-pension-cut.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-2025-ch38": {
   "decision": "skip",
@@ -135297,10 +135364,11 @@
   "date": "2026-11-13"
  },
  "mn-2025-ch16": {
-  "decision": "promising",
-  "reason": "triage: service dog housing rights",
+  "decision": "drafted",
+  "reason": "An enacted Minnesota law, still in effect, gives volunteers who raise accredited service dogs in training full housing access, so landlords and HOAs can no longer shut them out or charge extra for the dog.",
+  "file": "src/content/entries/state/mn-service-dog-trainers-housing-access.md",
   "impact": 2,
-  "date": "2026-11-13"
+  "date": "2026-12-01"
  },
  "mn-2025-ch18": {
   "decision": "skip",
