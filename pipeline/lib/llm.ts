@@ -66,11 +66,11 @@ async function runClaude<T>(call: LlmCall, timeoutMs: number): Promise<T> {
     call.model ?? MODELS.claude,
     '--effort',
     call.effort ?? EFFORT.claude,
-    // Keep runs hermetic: no MCP servers, no user hooks or CLAUDE.md, no saved session.
+    // Keep runs hermetic: no MCP servers, no user hooks or CLAUDE.md. Sessions are saved (like Codex's) so usage
+    // trackers that read ~/.claude/projects count these calls.
     '--strict-mcp-config',
     '--setting-sources',
     'project',
-    '--no-session-persistence',
     '--tools',
     tools,
     ...(tools ? ['--allowedTools', tools] : []),
