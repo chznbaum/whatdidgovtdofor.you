@@ -1,0 +1,94 @@
+---
+title: Parts of Commerce Road, Bells Road and Broad Rock Boulevard get repaved
+dek: Richmond accepted $1.39 million in state paving money in June 2025. It pays to mill and resurface four worn stretches of Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond and to bring their curb ramps up to ADA standards.
+level: local
+jurisdiction: richmond
+action:
+  type: ordinance
+  name: Ordinance No. 2025-141
+  identifier: Ord. No. 2025-141
+  date: 2025-06-23
+topics:
+  - infrastructure
+who_benefits: People who drive, ride the bus, walk or roll along Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond.
+impact:
+  - figure: $1.39 million
+    label: in VDOT paving money for milling, resurfacing and ADA curb ramp upgrades
+  - figure: "4"
+    label: stretches of Commerce, Bells and Broad Rock roads being repaved
+status:
+  state: phasing-in
+  as_of: 2025-07-29
+  note: City Council accepted the money and added it to the Complete Streets budget on June 23, 2025. A July 29, 2025 bid tabulation shows that the four-project contract reached procurement. No later city source we could find says whether the paving is finished, so the status remains phasing-in.
+  source: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
+credit:
+  - official: danny-avula
+    role: proposed
+    note: Patron of the ordinance, which his administration sent to City Council to accept the VDOT money
+  - official: richmond-city-council
+    role: voted-yes
+    note: Adopted it 8-0 on the consent agenda on June 23, 2025
+votes:
+  - chamber: Richmond City Council
+    date: 2025-06-23
+    yes: 8
+    no: 0
+    members:
+      - official: andrew-breton
+        vote: yes
+      - official: kenya-gibson
+        vote: yes
+      - official: sarah-abubaker
+        vote: yes
+      - official: stephanie-lynch
+        vote: yes
+      - official: ellen-robertson
+        vote: yes
+      - official: reva-trammell
+        vote: yes
+      - official: nicole-jones
+        vote: yes
+      - official: cynthia-newbille
+        vote: yes
+    source: https://webapi.legistar.com/v1/richmondva/eventitems/240471/votes
+sources:
+  - title: ORD. 2025-141, accept $1,385,900 from VDOT for the Complete Streets project
+    publisher: Richmond City Council (Legistar)
+    url: https://richmondva.legistar.com/gateway.aspx?M=L&ID=38681
+    date: 2025-06-23
+  - title: Ord. No. 2025-141 text and O&R transmittal (Primary Extension Paving Program)
+    publisher: City of Richmond (Legistar)
+    url: https://webapi.legistar.com/v1/richmondva/matters/38681/texts/35413
+    date: 2025-05-28
+  - title: Ord. No. 2025-141, as adopted
+    publisher: City of Richmond, Office of the City Attorney
+    url: https://legistar2.granicus.com/richmondva/attachments/b21460b0-10c8-4f72-b962-5be5aae6f1c9.pdf
+    date: 2025-06-25
+  - title: Roll call on ORD. 2025-141, June 23, 2025
+    publisher: Richmond City Council (Legistar)
+    url: https://webapi.legistar.com/v1/richmondva/eventitems/240471/votes
+    date: 2025-06-23
+  - title: City of Richmond bid results, SGR Paving Project UPC 125367–125370
+    publisher: Lakewave
+    url: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
+    date: 2025-07-29
+featured: false
+verification:
+  writer:
+    model: claude-opus-5-5
+    via: claude-code
+    date: 2026-12-01
+  verifier:
+    model: gpt-5.6-sol
+    via: codex-cli
+    date: 2026-12-01
+  verdict: corrected
+  notes: Confirmed the funding, project scope, ordinance date, 8-0 roll call, and Avula’s patronage. Corrected the Broad Rock street name and updated the status to the project’s later procurement milestone.
+source_key: richmond-ord-2025-141
+---
+
+The funded work covers milling and resurfacing four worn stretches of road in South Richmond and upgrading their curb ramps to meet ADA standards. Two stretches are on Commerce Road south of Walmsley Boulevard. The others are Bells Road from Lynhaven Avenue to Commerce Road, and Broad Rock Boulevard from Pompey Springs Road to Deloak Avenue. You don't have to apply for anything: the city does the work.
+
+The money comes from the Virginia Department of Transportation's Primary Extension paving program. The program repaves state and U.S. routes that run through cities, ranking them by how badly the pavement has worn. Richmond applied in December 2023, and the Commonwealth Transportation Board approved $1,526,088 for the four stretches in June 2024. After $140,188 in VDOT administrative costs, $1,385,900 goes to the city to cover construction, and the state reimburses all of it.
+
+Mayor Danny Avula's administration brought the ordinance to accept the money and add it to the Department of Public Works' Complete Streets budget. City Council adopted it 8-0 on its consent agenda on June 23, 2025.
