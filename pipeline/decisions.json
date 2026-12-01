@@ -12455,11 +12455,11 @@
   "date": "2026-11-11"
  },
  "va-2026-hb165": {
-  "decision": "error",
-  "reason": "invalid after repair: impact.0.label: Too big: expected string to have <=80 characters; impact.1.label: Too big: expected string to have <=80 characters",
+  "decision": "drafted",
+  "reason": "An enacted Virginia law (2026 Acts ch. 80, in effect since July 1, 2026) requires the state's most-taken contractor and trade license exams to be offered in every language that qualifies for translated ballots, which helps limited-English workers get licensed; no existing entry covers it.",
+  "file": "src/content/entries/state/va-contractor-license-exams-in-more-languages.md",
   "impact": 2,
-  "date": "2026-11-30",
-  "attempts": 1
+  "date": "2026-12-01"
  },
  "va-2026-hb170": {
   "decision": "skip",
@@ -15192,10 +15192,10 @@
   "date": "2026-11-13"
  },
  "ny-2025-s8795": {
-  "decision": "promising",
-  "reason": "triage: paid family leave extended to construction workers; check enactment",
+  "decision": "skip",
+  "reason": "S8795 (Ch. 72 of 2026) is a chapter amendment to the 2025 law from S.50/A.4727 (Ch. 651 of 2025), which the site already covers as ny-2025-a4727 \"Construction workers can qualify for paid family leave across union jobs\"; any changes it makes, such as the Jan. 1, 2027 effective date, belong in that entry's update, not in a new one.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8798": {
   "decision": "skip",
@@ -15222,10 +15222,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8803": {
-  "decision": "promising",
-  "reason": "triage: property tax exemption for 100% disabled veterans; check how paid for",
+  "decision": "skip",
+  "reason": "S8803 (Ch. 77 of 2026) made the full exemption for 100% disabled veterans mandatory, but Part EE of the 2026–27 budget (Ch. 59 of 2026, signed May 28, 2026) made it a local option again before it applied to any assessment roll, so this bill's change never reached anyone; the exemption still in place comes from S1183 (Ch. 672 of 2025) as amended by the budget, and belongs in an entry under that key.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8804": {
   "decision": "skip",
@@ -15252,10 +15252,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8821": {
-  "decision": "promising",
-  "reason": "triage: no weekend trash-out tickets for residents; small relief",
+  "decision": "drafted",
+  "reason": "This is a signed state law, in force now, that stops NYC Sanitation from ticketing residents in Saturday-pickup districts for putting trash out after 3 p.m. Friday, once their community board opts in. That spares them fines, and it lets Sabbath-observant households follow both city rules and their religious practice.",
+  "file": "src/content/entries/state/ny-nyc-friday-trash-set-out-no-tickets-after-3pm.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8823": {
   "decision": "skip",
@@ -15416,16 +15417,18 @@
   "date": "2026-11-30"
  },
  "ny-2025-a9476": {
-  "decision": "promising",
-  "reason": "triage: Veterans tuition benefit transferable to family",
+  "decision": "drafted",
+  "reason": "An enacted, signed law (Chapter 22 of 2026, which amended Chapter 688 of 2025) lets veterans who haven't used New York's Veterans Tuition Award give it to a spouse, child or dependent, starting July 1, 2027. That is a direct education-cost benefit, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-veterans-tuition-award-transfer-to-family.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a9477": {
-  "decision": "promising",
-  "reason": "triage: Dental hygiene care for foster youth",
+  "decision": "drafted",
+  "reason": "Chapter 23 of 2026 is an enacted law. It lets registered dental hygienists work without a dentist on site at foster care agency health clinics, which is a concrete gain in dental care for children in foster care.",
+  "file": "src/content/entries/state/ny-foster-care-clinics-hygienist-teeth-cleaning.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a9478": {
   "decision": "skip",
@@ -15440,10 +15443,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a9482": {
-  "decision": "promising",
-  "reason": "triage: Luggage for foster children",
+  "decision": "drafted",
+  "reason": "Signed into law: Chapter 26 of 2026 finalizes New York's requirement that foster children who need it get real luggage instead of trash bags, paid for with state reimbursement. It is in effect under Social Services Law §398-f, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-foster-care-luggage-not-trash-bags.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a9483": {
   "decision": "skip",
@@ -15507,10 +15511,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8752": {
-  "decision": "promising",
-  "reason": "triage: Apprenticeship requirement on renewable construction jobs",
+  "decision": "drafted",
+  "reason": "This is an enacted labor standard. Contractors building New York's large state-backed clean energy, thermal network, offshore wind supply chain and transmission projects must have registered apprenticeship agreements, which opens training paths for workers at no cost to them.",
+  "file": "src/content/entries/state/ny-clean-energy-contractors-apprenticeship-agreements.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8754": {
   "decision": "skip",
@@ -15543,10 +15548,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8760": {
-  "decision": "promising",
-  "reason": "triage: Discriminatory covenants must be modified before sale",
+  "decision": "skip",
+  "reason": "S8760 (Ch. 43 of 2026) only adjusts the 2025 law (S3178-A, Ch. 578), and that law has sellers and HOA, condo and co-op boards strike discriminatory deed covenants that its own sponsor memo calls already unenforceable, so it changes no one's rights, costs or services.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8761": {
   "decision": "skip",
@@ -15579,10 +15584,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8768": {
-  "decision": "promising",
-  "reason": "triage: Mortgage payment acceptance, unclear effect",
+  "decision": "drafted",
+  "reason": "Enacted New York law, now in effect, that makes mortgage lenders accept and apply payoff payments made under their own payoff letters instead of sending them back. That directly protects homeowners who are selling or refinancing.",
+  "file": "src/content/entries/state/ny-lenders-must-accept-mortgage-payoff-payments.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8769": {
   "decision": "skip",
@@ -15591,10 +15597,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8772": {
-  "decision": "promising",
-  "reason": "triage: HSA-eligible plan cost sharing; check details",
+  "decision": "skip",
+  "reason": "S8772 (Ch. 62 of 2026) is a technical chapter amendment that delays Chapter 625 of 2025 to Jan. 1, 2027 and lets HSA-qualified high-deductible plans apply state cost-sharing protections only after the plan's deductible is met, so plans stay HSA-eligible under federal law; it limits some protections rather than giving enrollees a clear new benefit, so it isn't a clear net win for working people.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8774": {
   "decision": "skip",
@@ -15712,10 +15718,11 @@
   "date": "2026-11-11"
  },
  "us-fr-2026-02437": {
-  "decision": "promising",
-  "reason": "triage: final rule cutting medical bills for civilians at military hospitals; small group",
+  "decision": "drafted",
+  "reason": "This final rule is in effect. It cuts or waives bills, based on household income, for civilians who aren't military beneficiaries and were treated at military hospitals, which is direct financial relief. No existing entry covers it.",
+  "file": "src/content/entries/federal/military-hospitals-cut-civilian-bills-by-income.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-76": {
   "decision": "skip",
@@ -15875,10 +15882,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0125": {
-  "decision": "promising",
-  "reason": "triage: enacted law protects minors from police DNA collection",
+  "decision": "drafted",
+  "reason": "Local Law 51 of 2026 became law when the Council overrode Mayor Adams's veto, and it protects a concrete right: NYPD needs written consent from a parent, guardian or lawyer before taking a minor's DNA. No existing entry covers it, and no lawsuit or repeal turned up.",
+  "file": "src/content/entries/local/nyc-police-need-consent-to-take-kids-dna.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0276": {
   "decision": "drafted",
@@ -15894,10 +15902,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0431": {
-  "decision": "promising",
-  "reason": "triage: enacted vendor licensing; writer checks whether it helps vendors",
+  "decision": "drafted",
+  "reason": "Local Law 54 of 2026, enacted when the Council overrode a veto, lets far more people work as licensed street vendors. The Health Department has been offering 2,200 food-vendor supervisory license applications a year since July 2026, a different benefit from the existing entries on general vendor licenses and on Local Law 18 of 2021.",
+  "file": "src/content/entries/local/nyc-street-food-vendor-permits-2200-a-year.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0479": {
   "decision": "skip",
@@ -16156,10 +16165,11 @@
   "date": "2026-11-11"
  },
  "us-law-119-70": {
-  "decision": "promising",
-  "reason": "triage: Disability pay no longer counts against veterans for CDBG aid",
+  "decision": "drafted",
+  "reason": "An enacted law that makes more disabled veterans eligible for CDBG-funded housing help by dropping VA disability pay from their counted income, at no meaningful cost to services.",
+  "file": "src/content/entries/federal/va-disability-pay-not-counted-for-cdbg-housing-help.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-71": {
   "decision": "skip",
@@ -16168,10 +16178,10 @@
   "date": "2026-11-11"
  },
  "us-law-119-72": {
-  "decision": "promising",
-  "reason": "triage: Veterans' vocational rehab plan redevelopment conditions; modest gain",
+  "decision": "skip",
+  "reason": "The FAST VETS Act (Pub. L. 119-72) mostly narrows veterans' options: VA used to be able to redevelop a disabled veteran's VR&E job-training plan whenever it found that appropriate, and now it can do so only when the goal is no longer feasible because the veteran's disability changed (House Report 119-266 says changes based on interest alone are ruled out), so it's a program-efficiency change rather than a clear gain for working people.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2026-01-mayor-mamdani-restarts-just-home-supportive-housing-initiative": {
   "decision": "promising",
@@ -16186,10 +16196,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0403": {
-  "decision": "promising",
-  "reason": "triage: Catch basin cleaning mandate; modest flood benefit, mostly reporting",
+  "decision": "drafted",
+  "reason": "Enacted local law (Local Law 17 of 2026), in effect since July 1, 2026, that requires NYC DEP to clear clogged storm drains within 8 business days, inspect them on a schedule, and report each year, a direct service standard that reduces street flooding.",
+  "file": "src/content/entries/local/nyc-clogged-catch-basins-cleared-within-8-business-days.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0472": {
   "decision": "skip",
@@ -16242,10 +16253,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1121": {
-  "decision": "promising",
-  "reason": "triage: Reduced-cost ferry for middle schoolers; narrow benefit",
+  "decision": "drafted",
+  "reason": "Local Law 26 of 2026 is an enacted NYC law. It made students in grades 6–8 eligible for discounted NYC Ferry fares to and from school, and the $1.50 student fare is in effect now.",
+  "file": "src/content/entries/local/nyc-middle-schoolers-discounted-ferry-fare.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1140": {
   "decision": "skip",
@@ -16254,16 +16266,17 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1149": {
-  "decision": "promising",
-  "reason": "triage: Language access at ferry terminals; minor",
+  "decision": "drafted",
+  "reason": "Enacted local law (Local Law 28 of 2026) requiring fares, schedules and free-fare notices at city ferry terminals in riders' languages, a concrete service change for limited-English riders that takes effect Jan. 1, 2027.",
+  "file": "src/content/entries/local/nyc-ferry-fares-and-schedules-posted-in-more-languages.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1169": {
-  "decision": "promising",
-  "reason": "triage: Needle disposal; modest public safety, unclear",
+  "decision": "skip",
+  "reason": "The enacted Int. 1169-A (Local Law 29 of 2026) only puts into law what syringe service programs already do: give disposal guidance and offer disposal containers, which the Health Department testified are core functions of every program. Its one new requirement is a twice-yearly Health Department report on syringe pickup, so its main effect is on government, with no new tangible benefit for people.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1229": {
   "decision": "skip",
@@ -16358,10 +16371,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2025-1453": {
-  "decision": "promising",
-  "reason": "triage: PFAS gear exchange program protects firefighters health; narrow",
+  "decision": "drafted",
+  "reason": "Local Law 45 of 2026 requires the FDNY to collect firefighters' PFAS-containing protective gear and, where practicable, swap it for PFAS-free gear, which is a concrete safety protection for city workers.",
+  "file": "src/content/entries/local/nyc-fdny-pfas-gear-swapped-for-pfas-free-gear.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1460": {
   "decision": "skip",
@@ -16412,10 +16426,10 @@
   "date": "2026-11-11"
  },
  "us-fr-2026-00871": {
-  "decision": "promising",
-  "reason": "triage: limits postal rate hikes to once a year; modest consumer effect",
+  "decision": "skip",
+  "reason": "The Postal Regulatory Commission's rule (Order 9426) controls how often USPS can raise Market Dominant prices, at most once per fiscal year. It does not change how much they can rise, so there is no clear cost cut for working people: the Forever stamp still went from 78 to 82 cents in July 2026, the main beneficiaries are commercial bulk mailers, and the effect on USPS finances (which USPS said would be harmed) isn't established.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2026-01-emergency-executive-order-1-2": {
   "decision": "skip",
@@ -16599,10 +16613,10 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-1002": {
-  "decision": "promising",
-  "reason": "triage: Enacted law stocking airway clearance devices in schools",
+  "decision": "skip",
+  "reason": "Local Law 4 of 2026 only requires schools to stock airway clearance devices 180 days after two conditions are met: FDA authorization, which arrived for one device in March 2026, and an American Heart Association or Red Cross protocol recommending the devices for school-age children, which neither has issued (the AHA's October 2025 choking guidelines call for back blows and abdominal thrusts); the mandate hasn't been triggered and may never be, so nothing has changed for anyone yet.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1058": {
   "decision": "skip",
@@ -16636,10 +16650,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2025-1384": {
-  "decision": "promising",
-  "reason": "triage: Required mental health training for construction workers; enacted safety measure",
+  "decision": "drafted",
+  "reason": "Local Law 10 of 2026 is in force. It adds training on mental health, suicide risk and substance misuse to the safety card most NYC construction workers need, and it lets workers renew an expired card for up to a year without starting over.",
+  "file": "src/content/entries/local/nyc-construction-safety-training-covers-suicide-and-addiction.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1392": {
   "decision": "skip",
@@ -16756,10 +16771,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a1970": {
-  "decision": "promising",
-  "reason": "triage: Faster tracking of survivors' evidence; narrow",
+  "decision": "drafted",
+  "reason": "This enacted law, as amended, makes hospitals log reported rape kits in New York's statewide tracking system and gives police a deadline to pick them up. That directly protects survivors' evidence and lets them follow its status, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-police-must-pick-up-reported-rape-kits-within-10-days.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a3986": {
   "decision": "skip",
@@ -16794,10 +16810,10 @@
   "date": "2026-11-13"
  },
  "ny-2025-a4938": {
-  "decision": "promising",
-  "reason": "triage: Paid safety training for tower workers",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2025-s8818 (\"Climbers on New York's state-owned towers must be trained first\"): S8818 (Ch. 95 of 2026) is the chapter amendment that repealed and replaced the Labor Law article A4938 (Ch. 652 of 2025) added, so both bills describe the same tower-technician training protection.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a4997": {
   "decision": "skip",
@@ -16879,10 +16895,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a804": {
-  "decision": "promising",
-  "reason": "triage: Consumer protections in litigation loans",
+  "decision": "drafted",
+  "reason": "This is an enacted law, in effect since June 17, 2026. It caps what pre-settlement funding companies can charge New Yorkers with pending lawsuits, gives borrowers a 10-business-day right to cancel, and bans prepayment penalties.",
+  "file": "src/content/entries/state/ny-lawsuit-cash-advance-fees-capped-at-25-percent.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a8289": {
   "decision": "skip",
@@ -16903,10 +16920,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s1183": {
-  "decision": "promising",
-  "reason": "triage: Narrow veteran tax break; check who covers lost revenue",
+  "decision": "drafted",
+  "reason": "This is an enacted, signed law that lets local governments fully exempt the homes of permanently and totally disabled veterans. Erie County and Auburn have already opted in, so it now has a real effect, and the relief is narrowly targeted rather than flowing to wealthy owners.",
+  "file": "src/content/entries/state/ny-totally-disabled-veterans-property-tax-exemption.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s1261": {
   "decision": "skip",
@@ -16921,10 +16939,10 @@
   "date": "2026-11-13"
  },
  "ny-2025-s1548": {
-  "decision": "promising",
-  "reason": "triage: Safety limits on menstrual product chemicals",
+  "decision": "skip",
+  "reason": "S1548 (Ch. 674 of 2025) is the original New York ban on intentionally added PFAS, lead and other toxics in menstrual products, and the existing entry ny-2025-a9503 (\"Period products sold in New York can't have added PFAS or lead\") already covers that same ban through its 2026 chapter amendment, so a new entry would duplicate it.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s1744": {
   "decision": "skip",
@@ -16969,10 +16987,11 @@
   "date": "2026-11-13"
  },
  "ny-2025-s3157": {
-  "decision": "promising",
-  "reason": "triage: Expands access to dental hygiene care",
+  "decision": "drafted",
+  "reason": "Signed law (Ch. 682 of 2025) that lets experienced hygienists give preventive dental care without a dentist on site in schools, nursing homes, health centers, prisons, shelters and similar settings starting June 19, 2027. It widens access to care, and it is a separate action from the foster-care chapter amendment already on the site (ny-2025-a9477).",
+  "file": "src/content/entries/state/ny-dental-hygienists-collaborative-practice-schools-nursing-homes.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s3259": {
   "decision": "skip",
@@ -16981,10 +17000,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s3781": {
-  "decision": "promising",
-  "reason": "triage: Luggage for foster youth; small but direct",
+  "decision": "skip",
+  "reason": "Duplicate: the existing entry ny-2025-a9482 (\"Foster kids in New York get real luggage, not trash bags\") already covers this program; A9482 is the chapter amendment that rewrote S3781/A5434 (Ch. 684 of 2025) before it took effect.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s3876": {
   "decision": "drafted",
@@ -16994,10 +17013,11 @@
   "date": "2026-11-13"
  },
  "ny-2025-s3967": {
-  "decision": "promising",
-  "reason": "triage: Immunity for trafficking victims reporting crimes",
+  "decision": "drafted",
+  "reason": "Chapter 686 of 2025 is now in effect as Penal Law § 230.45. It protects people in sex work, including trafficking survivors, from being charged with prostitution when they report a crime, get medical care for it, or help with the case: a direct protection of their rights and safety.",
+  "file": "src/content/entries/state/ny-sex-workers-who-report-crimes-cant-be-charged-with-prostitution.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-12-mayor-adams-releases-first-annual-report-on-impacts-of-newly-cre": {
   "decision": "skip",
@@ -17091,16 +17111,18 @@
   "date": "2026-11-11"
  },
  "us-law-119-63": {
-  "decision": "promising",
-  "reason": "triage: land allotment window extended for veterans",
+  "decision": "drafted",
+  "reason": "An enacted law that gives Alaska Native Vietnam-era veterans and their heirs five more years to claim up to 160 acres of federal land, a direct and tangible benefit with no offsetting cost to working people.",
+  "file": "src/content/entries/federal/alaska-native-vietnam-veterans-have-until-2030-to-claim-land.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-64": {
-  "decision": "promising",
-  "reason": "triage: disaster victims keep refund eligibility",
+  "decision": "drafted",
+  "reason": "An enacted law with a direct, tangible effect: taxpayers in federally declared disaster areas who use IRS deadline postponements can no longer lose refunds to the lookback rule or get payment demands before the postponed due date. It is separate from the existing 120-day postponement entry (us-law-119-29).",
+  "file": "src/content/entries/federal/disaster-tax-delays-cant-cost-you-your-refund.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-65": {
   "decision": "skip",
@@ -17200,10 +17222,10 @@
   "date": "2026-11-11"
  },
  "nyc-int-2025-1241": {
-  "decision": "promising",
-  "reason": "triage: work release law; writer should check details",
+  "decision": "skip",
+  "reason": "Local Law 200 of 2025 (Int. 1241-A) only requires the Department of Correction to report twice a year on the 6-A work release program and to respond in writing to Board of Correction recommendations; it doesn't change who is eligible or how the program runs, so its main effect is on government itself, with no direct, concrete benefit to people.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-mayor-2025-12-emergency-executive-order-899": {
   "decision": "skip",
@@ -17329,10 +17351,10 @@
   "date": "2026-11-13"
  },
  "ny-2025-a2725": {
-  "decision": "promising",
-  "reason": "triage: Naloxone in workplace first aid kits; safety",
+  "decision": "skip",
+  "reason": "This duplicates the existing entry ny-2025-a9453. A9453 (Ch. 17 of 2026) is the amendment to A2725-A (Ch. 621 of 2025), and the entry already covers the same requirement that workplaces keep naloxone in first aid kits, starting Dec. 12, 2026.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a2736": {
   "decision": "skip",
@@ -17378,10 +17400,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s123": {
-  "decision": "promising",
-  "reason": "triage: Bans infant walker sales; child safety",
+  "decision": "drafted",
+  "reason": "This is an enacted child-safety law in effect since March 12, 2026, and no existing entry covers it. The chapter amendment, Ch. 13 of 2026, repealed the original sales ban, so the entry claims only the ban on infant walkers in child care programs.",
+  "file": "src/content/entries/state/ny-child-care-programs-cant-use-baby-walkers.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s1356": {
   "decision": "skip",
@@ -17402,16 +17425,17 @@
   "date": "2026-11-11"
  },
  "ny-2025-s3393": {
-  "decision": "promising",
-  "reason": "triage: Pharmacy closure notice to customers; modest consumer help",
+  "decision": "drafted",
+  "reason": "Signed law (Ch. 633 of 2025) in effect since Feb. 10, 2026: New York retail pharmacies must give customers at least 30 days' notice before closing for good, along with nearby pharmacies and how to transfer prescriptions. That directly protects people's access to their medicine.",
+  "file": "src/content/entries/state/ny-closing-pharmacies-must-give-you-30-days-notice.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s6361": {
-  "decision": "promising",
-  "reason": "triage: Bans long-term exclusive listing-type agreements that trap homeowners",
+  "decision": "skip",
+  "reason": "This duplicates existing entry ny-2025-a9467 (\"New York home listing deals can't bind you for more than 2 years\"), which covers the same unfair residential real estate service agreement ban; A9467 (Ch. 21 of 2026) is the chapter amendment to S6361-B/A5886-C (Ch. 634 of 2025).",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s6693": {
   "decision": "skip",
@@ -17451,10 +17475,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0079": {
-  "decision": "promising",
-  "reason": "triage: Pedestrian lighting; may be study or installation, local safety",
+  "decision": "drafted",
+  "reason": "Local Law 178 of 2025 was enacted and requires DOT to add sidewalk lighting on at least 300 commercial corridors a year starting in 2027, which makes streets safer for people walking, shopping and working at night.",
+  "file": "src/content/entries/local/nyc-sidewalk-lighting-on-300-commercial-corridors-a-year.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-0740": {
   "decision": "skip",
@@ -17469,10 +17494,10 @@
   "date": "2026-11-13"
  },
  "nyc-int-2025-1193": {
-  "decision": "promising",
-  "reason": "triage: Contractor permit disclosure protects homeowners; modest",
+  "decision": "skip",
+  "reason": "Duplicate: Local Law 181 of 2025 (Int 1193) requires contractors to disclose which permits a job needs, and the existing entry nyc-rule-home-improvement-contractor-disclosures already covers that benefit through the DCWP rule written to implement this law.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2025-1250": {
   "decision": "skip",
@@ -17493,10 +17518,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s4358": {
-  "decision": "promising",
-  "reason": "triage: Veterans can pass tuition awards to family",
+  "decision": "skip",
+  "reason": "This duplicates existing entry ny-2025-a9476 (\"Starting in 2027, NY veterans can pass unused tuition aid to family\"); that bill is the chapter amendment (Ch. 22 of 2026) to S4358-A/A3240-A (Ch. 688 of 2025) and covers the same benefit.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s4505": {
   "decision": "skip",
@@ -17523,10 +17548,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-s4824": {
-  "decision": "promising",
-  "reason": "triage: Disability presumption for sanitation workers",
+  "decision": "drafted",
+  "reason": "This is an enacted law, Chapter 693 of 2025. When a NYC sanitation worker is disabled or killed by leptospirosis, the illness is now presumed to come from the job, which can open line-of-duty pensions worth far more than ordinary disability pay. It is in effect now.",
+  "file": "src/content/entries/state/ny-sanitation-workers-leptospirosis-presumed-job-related.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s4914": {
   "decision": "drafted",
@@ -17632,10 +17658,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-s8256": {
-  "decision": "promising",
-  "reason": "triage: No weekend trash-out tickets for NYC residents",
+  "decision": "skip",
+  "reason": "This repeats the existing entry ny-2025-s8821. S8256 became Chapter 705 of 2025, and S8821 (Chapter 82 of 2026) was the chapter amendment that rewrote it into the opt-in-by-community-board version before it took effect, so the existing entry already covers this law as it stands.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8338": {
   "decision": "drafted",
@@ -17645,10 +17671,10 @@
   "date": "2026-11-13"
  },
  "ny-2025-s8415": {
-  "decision": "promising",
-  "reason": "triage: Prison safety and accountability omnibus",
+  "decision": "skip",
+  "reason": "S8415/A8871, the prison reform omnibus signed Dec. 19, 2025, is already on the site as \"Hurt in a New York prison? You get at least 2 years after release to sue\", which is built on the governor's signing release for this same law; the bill's other parts are oversight and reporting rules aimed mainly at government.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8416": {
   "decision": "drafted",
@@ -17767,16 +17793,18 @@
   "date": "2026-11-11"
  },
  "us-law-119-55": {
-  "decision": "promising",
-  "reason": "triage: enacted: reservists get in-state tuition under GI Bill",
+  "decision": "drafted",
+  "reason": "This enacted law requires public colleges to charge in-state tuition to reservists who use the Montgomery GI Bill–Selected Reserve and live in the college's state, which lowers what these students pay. It is not a duplicate: the existing in-state tuition entry, us-law-116-315, covers other GI Bill programs.",
+  "file": "src/content/entries/federal/reservists-on-montgomery-gi-bill-get-in-state-tuition.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-56": {
-  "decision": "promising",
-  "reason": "triage: enacted: VA reimburses benefits lost to fiduciary misuse",
+  "decision": "drafted",
+  "reason": "An enacted law that has VA repay veterans whose VA-appointed fiduciary misused their benefits without first waiting on a VA negligence ruling, a direct money benefit for vulnerable veterans.",
+  "file": "src/content/entries/federal/fiduciary-misused-your-va-benefits-va-repays-you-first.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "us-law-119-57": {
   "decision": "skip",
@@ -17785,10 +17813,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a2687": {
-  "decision": "promising",
-  "reason": "triage: enacted dyslexia center in education dept; modest",
+  "decision": "skip",
+  "reason": "Chapter 615 of 2025 creates an office inside the State Education Department to define dyslexia, set standards and write a guidebook, but it doesn't require schools to screen students or give them any new service, and I found no sign the center has been staffed or has issued anything, so its main effect is on government itself.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s8391": {
   "decision": "skip",
@@ -17893,16 +17921,17 @@
   "date": "2026-11-11"
  },
  "ny-2025-a1820": {
-  "decision": "promising",
-  "reason": "triage: requires removing discriminatory covenants before sale; modest",
+  "decision": "skip",
+  "reason": "Chapter 578 of 2025, as narrowed by Chapter 43 of 2026, only makes sellers and condo, co-op and HOA boards strike discriminatory deed restrictions that state and federal law already make void and unenforceable, so no one's rights, costs or services actually change.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a291": {
-  "decision": "promising",
-  "reason": "triage: Space Force veterans' state benefits; narrow group, enacted",
+  "decision": "drafted",
+  "reason": "Chapter 611 of 2025, signed Dec. 5, 2025, gives Space Force members and veterans New York benefits other branches already had. These include the veterans' property tax break, civil service exam fee waivers, military-leave job protections and Memorial Day/Veterans Day leave for public workers.",
+  "file": "src/content/entries/state/ny-space-force-veterans-get-state-veteran-benefits.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a3307": {
   "decision": "skip",
@@ -17917,10 +17946,10 @@
   "date": "2026-11-11"
  },
  "ny-2025-a3698": {
-  "decision": "promising",
-  "reason": "triage: Optional local senior property tax exemption; cost shifting unclear, checks needed",
+  "decision": "skip",
+  "reason": "This duplicates an existing entry: \"Lower-income seniors can now get 65% off property tax where localities opt in\" (ny-gov-governor-hochul-authorizes-real-property-tax-exemptions-new-york-seniors). Both cover the same law, which lets localities give an extra senior property tax exemption of up to 65% of assessed value.",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a3939": {
   "decision": "skip",
@@ -17935,10 +17964,11 @@
   "date": "2026-11-11"
  },
  "ny-2025-a6264": {
-  "decision": "promising",
-  "reason": "triage: Extends veteran benefits to NOAA/PHS corps; small group",
+  "decision": "drafted",
+  "reason": "Chapter 612 of 2025 gives New York public workers who served in the NOAA or Public Health Service commissioned corps paid Memorial Day and Veterans Day leave. It also gives NOAA officers military leave and the right to get their jobs back. The law has been in effect since April 1, 2026.",
+  "file": "src/content/entries/state/ny-noaa-and-public-health-service-officers-get-veterans-leave.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-a6332": {
   "decision": "skip",
@@ -18063,16 +18093,18 @@
   "date": "2026-11-13"
  },
  "ny-2025-s6705": {
-  "decision": "promising",
-  "reason": "triage: College admission and aid for online diploma grads; niche",
+  "decision": "drafted",
+  "reason": "This signed law (Chapter 606 of 2025) lets New Yorkers with diplomas from accredited online high schools get state college aid, and requires SUNY and CUNY admission rules to make them eligible, without first passing an equivalency test. HESC is paying the aid starting in 2026–27.",
+  "file": "src/content/entries/state/ny-online-high-school-grads-get-college-aid-without-equivalency-test.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s688": {
-  "decision": "promising",
-  "reason": "triage: Tax exemption for surviving spouses of volunteer responders; narrow",
+  "decision": "drafted",
+  "reason": "This is an enacted local-option property tax break for families of volunteer firefighters and ambulance workers killed on duty. The Legislature passed it with no \"no\" votes, and like other local-option exemptions already on the site it doesn't cut services or mostly benefit owners.",
+  "file": "src/content/entries/state/ny-fallen-volunteer-firefighters-spouses-keep-property-tax-break.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "ny-2025-s6977": {
   "decision": "skip",
@@ -18551,10 +18583,11 @@
   "date": "2026-11-11"
  },
  "nyc-int-2024-0495": {
-  "decision": "promising",
-  "reason": "triage: self-storage fee and termination protections",
+  "decision": "drafted",
+  "reason": "Local Law 162 of 2025 is an enacted NYC law. For storage agreements signed on or after Aug. 25, 2026, self-storage facilities and storage warehouses must give 60 days' written notice before raising a fee, and self-storage facilities must explain any termination. That is a direct consumer protection, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-self-storage-60-days-notice-before-fee-hikes.md",
   "impact": 2,
-  "date": "2026-11-11"
+  "date": "2026-12-01"
  },
  "nyc-int-2024-1001": {
   "decision": "promising",
@@ -88541,10 +88574,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2026-002": {
-  "decision": "promising",
-  "reason": "triage: greenway funding agreement, modest local project",
+  "decision": "drafted",
+  "reason": "The ordinance accepts $1,489,975 in federal CMAQ money, reimbursed in full by VDOT, to build a 0.45-mile walking and biking path on Jennie Scher Road, a concrete piece of public infrastructure.",
+  "file": "src/content/entries/local/richmond-gillies-creek-greenway-jennie-scher-road-path.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2026-0032": {
   "decision": "skip",
@@ -88559,16 +88593,18 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2026-005": {
-  "decision": "promising",
-  "reason": "triage: funded pedestrian crossing beacon, one intersection",
+  "decision": "drafted",
+  "reason": "The ordinance took in $325,040 in state money for a push-button pedestrian beacon at a busy East End bus stop where at least seven pedestrians were hit from 2018 to 2022, a concrete safety improvement for transit riders.",
+  "file": "src/content/entries/local/richmond-24th-and-main-pedestrian-crossing-beacon.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2026-006": {
-  "decision": "promising",
-  "reason": "triage: bridge replacement funding on city road",
+  "decision": "drafted",
+  "reason": "Richmond adopted an ordinance taking $960,896 in state money to finish replacing a poor-rated bridge on East Richmond Road, which is concrete infrastructure that people in the city use, and no existing entry covers it.",
+  "file": "src/content/entries/local/richmond-east-richmond-road-gillies-creek-bridge-replacement.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2026-007": {
   "decision": "skip",
@@ -89265,10 +89301,10 @@
   "date": "2026-11-12"
  },
  "hampton-26-0005": {
-  "decision": "promising",
-  "reason": "triage: funded road curve safety project, modest",
+  "decision": "skip",
+  "reason": "The Legistar record and API confirm the council approved $326,412 in state highway-safety money for a \"Curve Delineation Project\" 7-0 on Jan. 14, 2026, but no source I could open says which curves, how many, or what work. Hampton.gov returns 403, and the agreement package, agenda and minutes are compressed PDFs I couldn't read, so the core claim about the impact can't be verified (worth a retry with PDF text extraction of https://legistar.granicus.com/Hampton/attachments/eb3202d3-6491-4c1f-98d7-6a982b7d27db.pdf).",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "hampton-26-0006": {
   "decision": "skip",
@@ -89421,10 +89457,11 @@
   "date": "2026-11-12"
  },
  "richmond-ord-2025-245": {
-  "decision": "promising",
-  "reason": "triage: state funds for bike lanes, narrow",
+  "decision": "drafted",
+  "reason": "Richmond adopted the ordinance, which accepts and spends $728,695 in VDOT highway safety money. The money closes a funding gap in a citywide program that converts four-lane streets to bike lanes and adds pedestrian safety fixes. That is a concrete safety and infrastructure action, and no existing entry covers it.",
+  "file": "src/content/entries/local/richmond-hsip-bike-lane-street-conversions.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "richmond-ord-2025-246": {
   "decision": "skip",
@@ -117649,10 +117686,11 @@
   "date": "2026-11-12"
  },
  "goochland-council-iqm2-1606-6553": {
-  "decision": "promising",
-  "reason": "triage: Small crosswalk funding; pedestrian safety",
+  "decision": "drafted",
+  "reason": "The board's $54,000 budget amendment paid for a finished crosswalk and sidewalk on Sandy Hook Road (Rt. 522), so people can walk safely from the sports complex lot to the Goochland Courthouse farmers market; the county reported it complete in April 2026.",
+  "file": "src/content/entries/local/goochland-sandy-hook-road-farmers-market-crosswalk.md",
   "impact": 2,
-  "date": "2026-11-12"
+  "date": "2026-12-01"
  },
  "goochland-council-iqm2-1606-6555": {
   "decision": "skip",
@@ -145716,10 +145754,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c326": {
-  "decision": "promising",
-  "reason": "triage: Asset protection for veterans and military spouses",
+  "decision": "drafted",
+  "reason": "Enacted law (P.L.2025, c.326) that shields veterans', service members' and military spouses' homes, retirement and disability benefits, and one car from most creditors; it is in effect and costs public services nothing.",
+  "file": "src/content/entries/state/nj-veterans-homes-shielded-from-creditors.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c327": {
   "decision": "skip",
@@ -145728,16 +145767,18 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c328": {
-  "decision": "promising",
-  "reason": "triage: Reduced sentencing for abuse victims",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.328 is an enacted New Jersey law. It lets judges give lighter sentences to people whose abuse contributed to their crime, and it gives survivors already behind bars a way to seek resentencing. That is a concrete rights change for real people, and no existing entry covers it.",
+  "file": "src/content/entries/state/nj-abuse-survivors-shorter-sentences-and-resentencing.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c329": {
-  "decision": "promising",
-  "reason": "triage: Expungement for abuse victims' convictions",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.329, signed Jan. 20, 2026 and in effect since Nov. 1, 2026, lets abuse survivors ask a court to expunge convictions their abuse contributed to. That directly protects their rights and helps clear a barrier to work and housing.",
+  "file": "src/content/entries/state/nj-abuse-survivors-can-clear-convictions-tied-to-abuse.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c330": {
   "decision": "skip",
@@ -145801,10 +145842,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c341": {
-  "decision": "promising",
-  "reason": "triage: Water suppliers must notify schools of violations",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.341 is an enacted New Jersey law, in effect now, that makes public water systems immediately alert the towns and schools they serve when the water breaks a drinking water standard; that is a direct safety benefit for students, staff and residents.",
+  "file": "src/content/entries/state/nj-water-systems-must-alert-schools-of-violations.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c342": {
   "decision": "skip",
@@ -145819,10 +145861,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c344": {
-  "decision": "promising",
-  "reason": "triage: Silver Alerts broadcast like Amber Alerts",
+  "decision": "drafted",
+  "reason": "This is an enacted New Jersey law, P.L.2025, c.344, in effect since Aug. 1, 2026. It requires Silver Alerts for missing people with dementia or another cognitive impairment to go to the public through a mass notification system that reaches phones and other devices, a direct safety gain that no existing entry covers.",
+  "file": "src/content/entries/state/nj-silver-alerts-reach-phones-for-missing-people-with-dementia.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c345": {
   "decision": "skip",
@@ -145855,10 +145898,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c350": {
-  "decision": "promising",
-  "reason": "triage: Vague rape kit changes",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.350 puts rape-kit rules into New Jersey state law. Police must send a kit to a lab within 10 days when the survivor consents, and kits from survivors who haven't reported or consented must be kept for 20 years, so it directly protects sexual assault survivors.",
+  "file": "src/content/entries/state/nj-rape-kits-to-lab-within-10-days-kept-20-years.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c351": {
   "decision": "skip",
@@ -145867,10 +145911,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c352": {
-  "decision": "promising",
-  "reason": "triage: Social media fraud report hotline for NJ users",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.352 is an enacted New Jersey consumer protection law, in effect since Aug. 1, 2026. It requires large social media platforms to give New Jersey users a 24-hour way to report hacked or fraudulent account activity and to put them in touch with a live agent by phone within five days, and no existing entry covers it.",
+  "file": "src/content/entries/state/nj-hacked-social-media-account-live-agent-help.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c353": {
   "decision": "drafted",
@@ -145886,10 +145931,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c355": {
-  "decision": "promising",
-  "reason": "triage: Child labor protections for minor vloggers, narrow",
+  "decision": "drafted",
+  "reason": "An enacted New Jersey law, in effect since Aug. 1, 2026, that treats children featured in family vlogs as working minors and requires part of the earnings to be held in trust for them until 18, a concrete protection of children's pay with no offsetting cost to working people.",
+  "file": "src/content/entries/state/nj-kids-in-family-vlogs-get-earnings-in-trust.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c356": {
   "decision": "drafted",
@@ -145905,22 +145951,24 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c358": {
-  "decision": "promising",
-  "reason": "triage: Auto-enroll government employees in retirement plans",
+  "decision": "skip",
+  "reason": "P.L.2025, c.358 only authorizes the State Deferred Compensation Board and local employers to adopt automatic enrollment (and requires bargaining for union workers), and I found no evidence that any employer or the Board has adopted it, so it has no confirmed direct effect on workers yet.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c359": {
-  "decision": "promising",
-  "reason": "triage: Inspection workers kept on after contract change",
+  "decision": "drafted",
+  "reason": "An enacted, signed law that protects the jobs, pay and benefits of union workers at New Jersey's privately run car inspection stations when the state renews or rebids the contract.",
+  "file": "src/content/entries/state/nj-inspection-station-workers-first-job-offers-when-contract-changes.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c360": {
-  "decision": "promising",
-  "reason": "triage: Flexible use of after-school care hours for family support; narrow group",
+  "decision": "drafted",
+  "reason": "This enacted law, P.L.2025, c.360, signed Jan. 20, 2026, lets New Jersey families of children with developmental disabilities use their unused state-funded after-school care hours before school and on school closure days, which directly helps working caregivers.",
+  "file": "src/content/entries/state/nj-disability-after-school-hours-before-school-and-closures.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c361": {
   "decision": "skip",
@@ -145954,10 +146002,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c366": {
-  "decision": "promising",
-  "reason": "triage: Eating disorder services added to student support program",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.366 is an enacted law, signed Jan. 20, 2026. It requires each of New Jersey's 15 NJ4S regional hubs to assess the need for eating disorder services and adopt policies giving K-12 students awareness, prevention, and referral to counseling and treatment, which is a concrete new service for students.",
+  "file": "src/content/entries/state/nj-student-support-hubs-add-eating-disorder-help.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c367": {
   "decision": "skip",
@@ -145979,10 +146028,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c370": {
-  "decision": "promising",
-  "reason": "triage: Health benefits for disabled public pension members; niche group",
+  "decision": "drafted",
+  "reason": "An enacted, signed law that gives disabled public workers on disability insurance state health coverage, free for those already disabled before 2027, and refunds premiums they paid since 2024. That is a direct health and cost benefit to working people.",
+  "file": "src/content/entries/state/nj-disabled-public-workers-on-disability-insurance-get-health-coverage.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c371": {
   "decision": "skip",
@@ -145997,10 +146047,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c373": {
-  "decision": "promising",
-  "reason": "triage: PFAS firefighting equipment ban protects firefighters; narrow",
+  "decision": "drafted",
+  "reason": "This is an enacted New Jersey law that protects firefighters from forever chemicals in their own gear. Sellers must give written notice of added PFAS starting in 2027, and sales of gear with added PFAS end in 2028, or in 2030 for some equipment. No existing entry covers it.",
+  "file": "src/content/entries/state/nj-firefighter-gear-pfas-ban.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c374": {
   "decision": "skip",
@@ -146057,10 +146108,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c383": {
-  "decision": "promising",
-  "reason": "triage: Voluntary nonopioid directives give patients a right to refuse opioids",
+  "decision": "drafted",
+  "reason": "This signed law gives New Jersey patients a new right: they can file a directive that providers must keep in their records, telling them not to prescribe or give opioids. It takes effect Feb. 1, 2027, and no existing entry covers it.",
+  "file": "src/content/entries/state/nj-patients-can-file-a-directive-refusing-opioids.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c384": {
   "decision": "skip",
@@ -146125,10 +146177,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c394": {
-  "decision": "promising",
-  "reason": "triage: $615,000 to NJ 2-1-1 helpline; small service funding",
+  "decision": "drafted",
+  "reason": "A signed law put $615,000 of new state General Fund money into running NJ 2-1-1, the statewide 24-hour line people call or text to find help, including the state's homeless and energy-assistance hotlines; it was not paid for by cutting other services.",
+  "file": "src/content/entries/state/nj-211-helpline-615000-operating-aid.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c395": {
   "decision": "skip",
@@ -146222,10 +146275,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c289": {
-  "decision": "promising",
-  "reason": "triage: State websites must be accessible to disabled residents; modest gain",
+  "decision": "drafted",
+  "reason": "This enacted, signed law makes WCAG 2.1 AA the accessibility standard for every New Jersey state agency website and requires those sites to work on phones and tablets, which protects disabled residents' access to state services.",
+  "file": "src/content/entries/state/nj-state-agency-websites-accessible-and-mobile.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c290": {
   "decision": "skip",
@@ -146234,10 +146288,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c291": {
-  "decision": "promising",
-  "reason": "triage: Funded DV electronic monitoring pilot in one county; safety gain",
+  "decision": "drafted",
+  "reason": "An enacted and funded New Jersey law sets up a four-year, $2.5 million Ocean County pilot that lets courts order GPS monitoring with victim alerts for people convicted of violating domestic violence restraining orders, if the survivor consents. That directly improves survivors' safety.",
+  "file": "src/content/entries/state/nj-ocean-county-domestic-violence-gps-monitoring-pilot.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c292": {
   "decision": "skip",
@@ -146265,10 +146320,10 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c296": {
-  "decision": "promising",
-  "reason": "triage: Funded psilocybin therapy pilot, small group",
+  "decision": "skip",
+  "reason": "P.L.2025, c.296 funds a two-year research pilot: $2 million each to three hospitals the Health Department hasn't been shown to have picked yet, and the law sets no patient eligibility, no patient count and no cost to patients, so I can't say who it helps or how without making it up.",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c297": {
   "decision": "drafted",
@@ -146284,10 +146339,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c299": {
-  "decision": "promising",
-  "reason": "triage: EMTs may give glucagon; real safety gain",
+  "decision": "drafted",
+  "reason": "An enacted New Jersey law (P.L.2025, c.299) lets basic-level EMTs be authorized to give emergency glucagon and check blood sugar, so people with severe low blood sugar can be treated without waiting for paramedics. That is a direct health and safety benefit, and no existing entry covers it.",
+  "file": "src/content/entries/state/nj-emts-can-give-glucagon-for-low-blood-sugar.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c300": {
   "decision": "drafted",
@@ -146321,10 +146377,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c305": {
-  "decision": "promising",
-  "reason": "triage: Protects incarcerated women, narrow group; details unclear",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.305 is an enacted law. It requires doula care, a special victims unit for sexual abuse, annual officer training and reentry help in New Jersey state prisons, which directly affects the safety and rights of the people held there.",
+  "file": "src/content/entries/state/nj-incarcerated-women-doulas-sexual-abuse-unit.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c306": {
   "decision": "skip",
@@ -146456,16 +146513,18 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c280": {
-  "decision": "promising",
-  "reason": "triage: enforcement over providers; protects disabled residents",
+  "decision": "drafted",
+  "reason": "This is an enacted law, in effect since July 1, 2026, that for the first time lets New Jersey fine providers who serve people with developmental disabilities for abuse, neglect, unlicensed operation and skipped background checks, and it costs working people nothing.",
+  "file": "src/content/entries/state/nj-disability-providers-fined-for-abuse-and-neglect.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c281": {
-  "decision": "promising",
-  "reason": "triage: extends child abuse definition to 18-21 in settings",
+  "decision": "drafted",
+  "reason": "This enacted law extends New Jersey's child abuse and neglect protections to people ages 18 to 20 who are harmed by staff in state-regulated care settings, and it hands full investigative responsibility to DCF. That is a concrete safety protection, and no existing entry covers it.",
+  "file": "src/content/entries/state/nj-child-abuse-law-covers-young-adults-in-care-up-to-21.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c282": {
   "decision": "skip",
@@ -146512,10 +146571,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c272": {
-  "decision": "promising",
-  "reason": "triage: job protections for first responders with PTSD",
+  "decision": "drafted",
+  "reason": "This is an enacted, signed NJ law. It gives paid public first responders job protection, a right to reinstatement, and a way to enforce both when they take leave for job-related PTSD. That is a direct workplace-rights benefit, and no existing entry covers it.",
+  "file": "src/content/entries/state/nj-first-responders-ptsd-leave-job-protection.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c273": {
   "decision": "skip",
@@ -146549,16 +146609,18 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c204": {
-  "decision": "promising",
-  "reason": "triage: voter registration at MVC, effective 2028",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.204 is a signed law that registers eligible citizens to vote automatically when they get a REAL ID at the MVC, starting in 2028; no existing entry covers it.",
+  "file": "src/content/entries/state/nj-real-id-automatically-registers-you-to-vote-from-2028.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c205": {
-  "decision": "promising",
-  "reason": "triage: epilepsy training for school staff; safety",
+  "decision": "drafted",
+  "reason": "An enacted, signed New Jersey law that makes every public school staff member take state-approved seizure first-aid training at least once every five years, which directly protects students with epilepsy.",
+  "file": "src/content/entries/state/nj-school-staff-seizure-training-every-five-years.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c206": {
   "decision": "skip",
@@ -146603,10 +146665,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c213": {
-  "decision": "promising",
-  "reason": "triage: colleges must inform students of food aid",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.213 is an enacted law with a direct effect on students. Every New Jersey public college must now send students SNAP information with a link to the application, plus details on campus and nearby food help, with the admission offer and by email each semester; this is a different law from the existing county-college navigator entry (c.312).",
+  "file": "src/content/entries/state/nj-public-college-students-get-snap-and-food-help-info.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c214": {
   "decision": "skip",
@@ -146645,10 +146708,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c220": {
-  "decision": "promising",
-  "reason": "triage: $1.5M for Camden health coalition",
+  "decision": "drafted",
+  "reason": "An enacted, signed supplemental appropriation that put back state funding for Camden's Housing First program for chronically homeless people and for a program linking ER patients to mental health care; neither program had state support in the FY2026 budget.",
+  "file": "src/content/entries/state/nj-camden-housing-first-and-er-mental-health-1-5-million.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c221": {
   "decision": "skip",
@@ -146663,10 +146727,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c223": {
-  "decision": "promising",
-  "reason": "triage: medical cannabis access for sickle cell patients",
+  "decision": "drafted",
+  "reason": "An enacted law that adds sickle cell anemia to New Jersey's qualifying conditions for medical cannabis, giving patients a direct new route to treatment; the state's program page confirms it is in effect.",
+  "file": "src/content/entries/state/nj-sickle-cell-anemia-qualifies-for-medical-cannabis.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c224": {
   "decision": "skip",
@@ -146717,10 +146782,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c232": {
-  "decision": "promising",
-  "reason": "triage: duplicates NY/VA-style ingredient labeling? not NJ; small consumer info",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.232 is an enacted New Jersey law that requires manufacturers to list ingredients on menstrual product packages and online by July 2027, which gives consumers concrete product information, and no existing entry covers it.",
+  "file": "src/content/entries/state/nj-menstrual-products-must-list-ingredients.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c233": {
   "decision": "skip",
@@ -146753,10 +146819,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c238": {
-  "decision": "promising",
-  "reason": "triage: crisis follow-up for at-risk minors; narrow but real",
+  "decision": "drafted",
+  "reason": "This is an enacted New Jersey law that is in effect and protects a direct service. Crisis lines, including 988, can now follow up by call, text or chat with 16- and 17-year-olds at high risk of suicide, and they don't need a parent's permission to do it.",
+  "file": "src/content/entries/state/nj-988-counselors-can-check-back-on-teens-at-suicide-risk.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c239": {
   "decision": "skip",
@@ -146771,10 +146838,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c241": {
-  "decision": "promising",
-  "reason": "triage: limits parking app fees; small consumer gain",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.241 is an enacted New Jersey law. Under it, the online parking payment services that local governments and parking authorities contract with can't charge parking fees when parking is free or prohibited, which directly saves drivers money.",
+  "file": "src/content/entries/state/nj-parking-apps-cant-charge-when-parking-is-free.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c242": {
   "decision": "skip",
@@ -146789,10 +146857,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c244": {
-  "decision": "promising",
-  "reason": "triage: cannabis worker labor protections, check details",
+  "decision": "drafted",
+  "reason": "Enacted law (P.L.2025, c.244, signed Jan. 12, 2026, effective May 12, 2026) gives New Jersey cannabis workers outside federal labor law enforceable rights to organize and bargain, and the state's dispute division is now carrying it out.",
+  "file": "src/content/entries/state/nj-cannabis-workers-outside-federal-labor-law-get-union-rights.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c245": {
   "decision": "skip",
@@ -146813,10 +146882,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c248": {
-  "decision": "promising",
-  "reason": "triage: move-over rule protects drivers; modest safety",
+  "decision": "drafted",
+  "reason": "This signed, in-effect law protects anyone stopped on a New Jersey road with flashing lights on, including utility and work crews, beyond the specific vehicle types the old move-over law listed. Drivers must move over or slow down, and those who don't can be fined.",
+  "file": "src/content/entries/state/nj-move-over-for-any-stopped-vehicle-with-flashing-lights.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c249": {
   "decision": "skip",
@@ -146868,10 +146938,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c257": {
-  "decision": "promising",
-  "reason": "triage: codifies existing program for deaf children",
+  "decision": "drafted",
+  "reason": "The law writes into state statute, with General Fund money, a free program that pairs deaf, hard of hearing and deafblind children age 5 and under with Deaf adults who teach them ASL for up to 25 hours a week; until now the program had no basis in law and could be changed or cut.",
+  "file": "src/content/entries/state/nj-deaf-kids-up-to-5-get-free-asl-instruction.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c258": {
   "decision": "skip",
@@ -146997,10 +147068,11 @@
   "date": "2026-11-14"
  },
  "nj-pl2025-c192": {
-  "decision": "promising",
-  "reason": "triage: pregnant firefighter job policy, narrow group but real protection",
+  "decision": "drafted",
+  "reason": "P.L.2025, c.192 is an enacted New Jersey law. It requires paid and part-paid fire departments to adopt a written policy on pregnancy disclosure, light-duty assignments, leave and continued benefits, which directly affects firefighters' working conditions.",
+  "file": "src/content/entries/state/nj-pregnant-firefighters-policy-light-duty-leave.md",
   "impact": 2,
-  "date": "2026-11-14"
+  "date": "2026-12-01"
  },
  "nj-pl2025-c193": {
   "decision": "drafted",
@@ -207837,20 +207909,22 @@
   "date": "2026-12-01"
  },
  "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-518": {
-  "decision": "promising",
-  "reason": "triage: Case management and mental health services for storm survivors",
+  "decision": "drafted",
+  "reason": "The council put up to $1.25 million in federal disaster recovery money into case management, outreach and clinical mental health care for St. Petersburg residents recovering from Hurricanes Idalia and Helene, a direct service with no offsetting cost to workers.",
+  "file": "src/content/entries/local/st-petersburg-storm-recovery-mental-health-case-management.md",
   "impact": 2,
   "date": "2026-12-01"
  },
  "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-519": {
-  "decision": "promising",
-  "reason": "triage: Funding for townhomes; need to check affordability",
+  "decision": "skip",
+  "reason": "The record confirms only that the council approved up to $400,000 in Housing Capital Improvement Program funds for Phase 2 of 16th Square Townhomes, \"subject to certain conditions\"; I couldn't confirm how many homes it builds, whether they're income-restricted or what the conditions are, because the council packet PDFs wouldn't decode and no news or city page covers Phase 2.",
   "impact": 2,
   "date": "2026-12-01"
  },
  "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-520": {
-  "decision": "promising",
-  "reason": "triage: TIF for housing development; affordability must be checked",
+  "decision": "drafted",
+  "reason": "St. Petersburg committed up to $2.2 million in South St. Petersburg CRA funds to a 71-unit building in which 45 apartments are kept for lower-income households for at least 30 years. That is a funded, concrete housing benefit, and no existing entry covers it.",
+  "file": "src/content/entries/local/st-petersburg-ease-on-5th-income-capped-apartments.md",
   "impact": 2,
   "date": "2026-12-01"
  },
