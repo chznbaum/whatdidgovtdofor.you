@@ -1,5 +1,5 @@
 {
- "synced": "2026-11-30",
+ "synced": "2026-12-01",
  "congress": 119,
  "members": [
   {
@@ -1944,7 +1944,7 @@
    "chamber": "senate",
    "state": "LA",
    "district": null,
-   "url": "https://www.kennedy.senate.gov/public"
+   "url": "https://www.kennedy.senate.gov"
   },
   {
    "bioguide": "H001076",
@@ -2310,10 +2310,10 @@
    "bioguide": "H001082",
    "name": "Kevin Hern",
    "party": "R",
-   "chamber": "house",
+   "chamber": "senate",
    "state": "OK",
-   "district": 1,
-   "url": "https://hern.house.gov"
+   "district": null,
+   "url": "https://www.hern.senate.gov"
   },
   {
    "bioguide": "M001206",
@@ -4131,7 +4131,7 @@
    "chamber": "senate",
    "state": "MD",
    "district": null,
-   "url": "https://www.alsobrooks.senate.gov"
+   "url": "https://alsobrooks.senate.gov"
   },
   {
    "bioguide": "S001232",
@@ -4158,7 +4158,7 @@
    "chamber": "senate",
    "state": "PA",
    "district": null,
-   "url": "https://www.mccormick.senate.gov"
+   "url": "https://mccormick.senate.gov"
   },
   {
    "bioguide": "B001323",
@@ -4791,15 +4791,6 @@
    "url": "https://menefee.house.gov"
   },
   {
-   "bioguide": "A000383",
-   "name": "Alan Armstrong",
-   "party": "R",
-   "chamber": "senate",
-   "state": "OK",
-   "district": null,
-   "url": "https://www.armstrong.senate.gov"
-  },
-  {
    "bioguide": "F000485",
    "name": "Clay Fuller",
    "party": "R",
@@ -4852,6 +4843,15 @@
    "state": "CA",
    "district": 14,
    "url": "https://wahab.house.gov/"
+  },
+  {
+   "bioguide": "T000493",
+   "name": "Kevin Hern",
+   "party": "R",
+   "chamber": "house",
+   "state": "OK",
+   "district": 1,
+   "url": null
   }
  ]
 }

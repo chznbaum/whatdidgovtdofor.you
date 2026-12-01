@@ -207613,5 +207613,281 @@
   "reason": "triage: Public hearing notice only; no enacted action",
   "impact": 1,
   "date": "2026-11-30"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540": {
+  "decision": "skip",
+  "reason": "split into 31 approved actions",
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-ordinance-660-h": {
+  "decision": "skip",
+  "reason": "triage: Utility easement hearing set; procedural",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-ordinance-661-h": {
+  "decision": "skip",
+  "reason": "triage: Council oath procedure; affects government itself",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-referred-31st-street-complete-streets-study-to-hlut-committe": {
+  "decision": "skip",
+  "reason": "triage: Committee referral of a study; no enacted action",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-removed-street-mural-and-historic-preservation-items-from-co": {
+  "decision": "skip",
+  "reason": "triage: Agenda housekeeping; procedural",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "saint-paul-res-26-1753": {
+  "decision": "skip",
+  "reason": "triage: Single lawsuit settlement payout; not a win for workers",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "nyc-rule-non-primary-residence-surcharge-filing-extension-and-process-expansion-permanent-rule": {
+  "decision": "skip",
+  "reason": "triage: Procedural appeal process for property owners' surcharge",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "nyc-rule-rule-relating-to-containment-netting": {
+  "decision": "skip",
+  "reason": "triage: Construction alternative to sidewalk sheds; technical, unclear worker benefit",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "camden-county-news-city-hall-temporarily-closed-due-to-utility-issue": {
+  "decision": "skip",
+  "reason": "triage: Closure notice",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "camden-county-news-city-hall-to-remain-closed-for-the-remainder-of-the-day": {
+  "decision": "skip",
+  "reason": "triage: Closure notice",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "essex-county-news-18456": {
+  "decision": "skip",
+  "reason": "triage: Contractor solicitation notice",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "ga-eo-2026-11-30-01": {
+  "decision": "skip",
+  "reason": "triage: Emergency extension, no clear direct benefit",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "metro-atlanta-news-which-atlanta-industries-are-pulling-their-weight": {
+  "decision": "skip",
+  "reason": "triage: Blog post about data, not an action",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "nyc-mayor-2026-11-mayor-mamdani-breaks-ground-on-major-new-recreation-center-brin": {
+  "decision": "drafted",
+  "reason": "The city and state are paying $90 million for a 40,000-square-foot public recreation center in Tremont, an area with little access to one; construction began Nov. 30, 2026.",
+  "file": "src/content/entries/local/nyc-tremont-walter-gladwin-rec-center.md",
+  "impact": 3,
+  "date": "2026-12-01"
+ },
+ "savannah-news-3431": {
+  "decision": "skip",
+  "reason": "triage: Construction notice/visitor message",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "savannah-news-3432": {
+  "decision": "skip",
+  "reason": "triage: Water main break response, routine",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-louis-county-news-434161e": {
+  "decision": "skip",
+  "reason": "triage: Public meeting announcement",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "va-gov-1130269": {
+  "decision": "skip",
+  "reason": "triage: Proposed legislation agenda, small business focus",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "virginia-beach-news-vbpd-makes-arrest-for-malicious-wounding-on-laskin-road": {
+  "decision": "skip",
+  "reason": "triage: Police arrest notice",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-500": {
+  "decision": "skip",
+  "reason": "triage: Routine contract renewal",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-501": {
+  "decision": "skip",
+  "reason": "triage: Software support renewal, government internal",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-502": {
+  "decision": "skip",
+  "reason": "triage: Engineering design contract",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-503": {
+  "decision": "skip",
+  "reason": "triage: Tank maintenance contract, routine",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-504": {
+  "decision": "skip",
+  "reason": "triage: Coliseum roof contract",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-505": {
+  "decision": "skip",
+  "reason": "triage: Police supplies purchase",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-506": {
+  "decision": "skip",
+  "reason": "triage: Consulting agreements, government internal",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-507": {
+  "decision": "skip",
+  "reason": "triage: Software renewal",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-508": {
+  "decision": "skip",
+  "reason": "triage: K-9 compound preconstruction",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-509": {
+  "decision": "skip",
+  "reason": "triage: Fleet towing contract",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-510": {
+  "decision": "skip",
+  "reason": "triage: Stormwater assessment, maintenance contract",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-511": {
+  "decision": "skip",
+  "reason": "triage: Database update task order",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-512": {
+  "decision": "skip",
+  "reason": "triage: Alley paving paid by special assessment on owners",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-513": {
+  "decision": "skip",
+  "reason": "triage: Police overtime grant, small",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-514": {
+  "decision": "skip",
+  "reason": "triage: Contract amendment, unclear public benefit",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-515": {
+  "decision": "skip",
+  "reason": "triage: Neighborhood plan, no concrete action",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-516": {
+  "decision": "skip",
+  "reason": "triage: Settlement amendment, unclear",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-517": {
+  "decision": "skip",
+  "reason": "triage: Funds coordination fix between governments",
+  "impact": 2,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-518": {
+  "decision": "promising",
+  "reason": "triage: Case management and mental health services for storm survivors",
+  "impact": 2,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-519": {
+  "decision": "promising",
+  "reason": "triage: Funding for townhomes; need to check affordability",
+  "impact": 2,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-2026-520": {
+  "decision": "promising",
+  "reason": "triage: TIF for housing development; affordability must be checked",
+  "impact": 2,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-cra-resolution-2026-08": {
+  "decision": "skip",
+  "reason": "triage: Recommendation duplicating the council TIF action",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-ordinance-653-h": {
+  "decision": "skip",
+  "reason": "triage: Budget adjustments, procedural",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-ordinance-656-h": {
+  "decision": "skip",
+  "reason": "triage: Only set for hearing, not enacted",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-ordinance-657-h": {
+  "decision": "skip",
+  "reason": "triage: Only set for hearing; contractor registry",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-ordinance-658-h": {
+  "decision": "skip",
+  "reason": "triage: Only set for hearing",
+  "impact": 1,
+  "date": "2026-12-01"
+ },
+ "st-petersburg-council-2026-11-19-numbered-action-taken-agenda-pdf-t-202611301834540-ordinance-659-h": {
+  "decision": "skip",
+  "reason": "triage: Only set for hearing",
+  "impact": 1,
+  "date": "2026-12-01"
  }
 }

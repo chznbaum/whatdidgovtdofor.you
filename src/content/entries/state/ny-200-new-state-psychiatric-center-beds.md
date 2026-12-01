@@ -70,9 +70,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
+    date: 2026-12-01
   verdict: pass
-  notes: Confirmed the funding, bed counts and locations, opening dates, beneficiaries, budget enactment, credits, and current phase against official New York records. The latest direct state update still identifies the final 75 Creedmoor beds as under development, with no later rollback or cancellation found.
+  notes: Confirmed the funding, bed counts, locations, beneficiaries, enactment date, and credits against official New York records. The final 75 Creedmoor beds remained under development in the latest direct state update, with no later rollback or cancellation found.
 source_key: ny-gov-governor-hochul-announces-key-mental-health-investments-all-new-yorkers-part-fy-2025-budget
 ---
 

@@ -30,7 +30,12 @@ credit:
   - official: broward-county-board-of-county-commissioners
     role: voted-yes
 votes:
-  - chamber: Broward County Board of County Commissioners
+  - chamber: Broward County Board of County Commissioners (Local Agency Program Agreement)
+    date: 2026-05-26
+    yes: 9
+    no: 0
+    source: https://broward.legistar.com/gateway.aspx?M=L&ID=17582
+  - chamber: Broward County Board of County Commissioners (Joint Participation Agreement)
     date: 2026-05-26
     yes: 9
     no: 0
@@ -60,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
+    date: 2026-12-01
   verdict: corrected
-  notes: Confirmed the agreements, project scope, funding amounts, 9–0 votes, and Mark Bogen’s role. Corrected the design attribution and limited the status to the latest documented procurement milestone.
+  notes: Confirmed the project scope, funding, credit, current procurement status, and both 9–0 approvals. Split the two separately recorded votes into two vote entries.
 source_key: broward-county-26-038
 ---
 

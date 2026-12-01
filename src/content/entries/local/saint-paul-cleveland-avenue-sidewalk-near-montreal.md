@@ -51,9 +51,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: corrected
-  notes: Confirmed the appropriation, sponsor, unanimous council approval, mayoral signature, and TIF funding. Replaced unsupported construction-completion language and older quoted details with claims traceable to official city records.
+    date: 2026-12-01
+  verdict: pass
+  notes: Confirmed the $600,000 TIF appropriation, project location, 7–0 council approval, sponsor, mayoral signature, and cited transportation context. No newer city record located confirmed completion or cancellation.
 source_key: saint-paul-res-ph-26-108
 ---
 

@@ -28,6 +28,12 @@ credit:
   - official: zohran-mamdani
     role: proposed
     note: Put the $50 million in his administration's proposed fiscal 2027 capital plan and announced it for the 10 parks
+  - official: linda-lee
+    role: sponsored
+    note: Sponsored Res. 0542-2026 as chair of the City Council Committee on Finance
+  - official: nyc-city-council
+    role: voted-yes
+    note: Adopted the fiscal 2027 capital budget on June 30, 2026
   - official: tricia-shimamura
     role: implemented
     note: NYC Parks Commissioner; her department runs the Community Parks Initiative and began the community design process
@@ -71,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
+    date: 2026-12-01
   verdict: corrected
-  notes: Confirmed the funding, 10-site list, beneficiary estimate, credits, budget adoption, and continuing design activity. Tightened two source-dependent claims and corrected the action’s official name.
+  notes: Confirmed the $50 million allocation, 10 sites, beneficiary estimate, adopted budget, project listings, and ongoing design process. Added the missing sponsor and adopting Council to the credits.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 
@@ -81,4 +87,4 @@ New York City is spending $50 million to fully rebuild 10 neighborhood parks and
 
 You don't need to apply for anything. Before each design is drawn, NYC Parks holds community meetings where neighbors say how they use the park and what they want, such as new play equipment, seating, courts and more green space. Full rebuilds are expected to take three to four years.
 
-Mayor Zohran Mamdani and Parks Commissioner Tricia Shimamura announced the money in March 2026 as part of the mayor's proposed fiscal 2027 capital spending. The City Council adopted the capital budget on June 30, and the September commitment plan continued to list the reconstruction projects. The work runs through the Community Parks Initiative, which has finished 70 park rebuilds over the past decade. With these 10, the program has 57 active projects. Advocates noted that the mayor's overall parks budget still fell short of his campaign pledge to give parks 1% of city spending.
+Mayor Zohran Mamdani and Parks Commissioner Tricia Shimamura announced the money in March 2026 as part of the mayor's proposed fiscal 2027 capital spending. Council Finance Chair Linda Lee sponsored Resolution 542, which the City Council adopted on June 30. The September commitment plan continued to list the reconstruction projects. The work runs through the Community Parks Initiative, which has finished 70 park rebuilds over the past decade. With these 10, the program has 57 active projects. Advocates noted that the mayor's overall parks budget still fell short of his campaign pledge to give parks 1% of city spending.
