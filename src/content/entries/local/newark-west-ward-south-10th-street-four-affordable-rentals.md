@@ -6,7 +6,7 @@ jurisdiction: newark
 action:
   type: program
   name: Resolution authorizing private sale and redevelopment of 325-327 South 10th Street to JWC Development Group LLC
-  identifier: Resolution 26-0849
+  identifier: File 26-0849 (7R2-p)
   date: 2026-09-09
 topics:
   - housing
@@ -18,7 +18,7 @@ impact:
   - figure: 18 months
     label: base building deadline after transfer, before up to two six-month extensions
   - figure: $69,750
-    label: price the developer pays the city for the lot, above its $28,800 assessment
+    label: authorized lot sale price, above its $28,800 assessment
 status:
   state: phasing-in
   as_of: 2026-09-09
@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: pass
-  notes: Confirmed the project terms, sponsors, 9-0 vote, deadlines, sale terms, and current status against Newark’s legislation record and final minutes. No later official record found confirms execution or transfer.
+    date: 2026-12-01
+  verdict: corrected
+  notes: Confirmed the project terms, sponsors, unanimous vote, deadlines, funding split, and current status. Corrected the official identifier and clarified that $69,750 is an authorized—not confirmed completed—sale price.
 source_key: newark-26-0849
 ---
 

@@ -20,9 +20,9 @@ impact:
     label: apartments set aside for formerly homeless households
 status:
   state: phasing-in
-  as_of: 2026-04-28
-  note: HPD reported the project under construction on April 28, 2026, after work began in July 2025, with completion projected in December 2027. No later official progress report was found.
-  source: https://www.nyc.gov/assets/hpd/downloads/pdfs/services/brownsville-plan-april-2026-presentation.pdf
+  as_of: 2026-09-25
+  note: HPD reported construction above foundation level on April 28, 2026. A Department of Buildings record updated September 25, 2026 showed dual personnel hoists fully permitted for the new-building construction. Completion remains projected for December 2027.
+  source: https://data.cityofnewyork.us/resource/w9ak-ipjd.json?job_filing_number=B01368479-I1
 credit:
   - official: darlene-mealy
     role: championed
@@ -112,6 +112,10 @@ sources:
     publisher: NYC Department of Housing Preservation and Development
     url: https://www.nyc.gov/assets/hpd/downloads/pdfs/services/brownsville-plan-april-2026-presentation.pdf
     date: 2026-04-28
+  - title: "DOB NOW: Build job filing B01368479-I1"
+    publisher: NYC Department of Buildings
+    url: https://data.cityofnewyork.us/resource/w9ak-ipjd.json?job_filing_number=B01368479-I1
+    date: 2026-09-25
 verification:
   writer:
     model: claude-opus-5-5
@@ -120,9 +124,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: pass
-  notes: Confirmed the homes, income limits, formerly homeless set-aside, financing, application route, land-use credits, and construction timeline against the cited primary sources. Later 2026 construction records showed continued work and no cancellation or funding loss.
+    date: 2026-12-01
+  verdict: corrected
+  notes: Confirmed the housing, financing, eligibility, application route, and credits against primary records. Updated the status using a later NYC Buildings permit record.
 source_key: nyc-mayor-2025-09-most-pro-housing-administration-in-city-history-mayor-adams-gi
 ---
 

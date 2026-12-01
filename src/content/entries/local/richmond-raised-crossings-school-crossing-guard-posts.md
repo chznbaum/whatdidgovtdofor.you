@@ -19,8 +19,8 @@ impact:
     label: stop-sign intersections getting left-turn hardening to slow turning drivers
 status:
   state: phasing-in
-  as_of: 2025-12-09
-  note: The latest project-specific public record we found, approved by the Commonwealth Transportation Board on Dec. 9, 2025, described UPC 125534 as scheduled and showed $3,565,314 allocated to it. We found no later public record confirming construction or completion through Nov. 23, 2026.
+  as_of: 2026-12-01
+  note: The latest record we found that explicitly states the project's delivery status was approved by the Commonwealth Transportation Board on Dec. 9, 2025. It called UPC 125534 scheduled and showed $3,565,314 allocated. No later public record found through Dec. 1, 2026 confirms construction or completion.
   source: https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2025/12/res/1-fy2026-2031-six-year-improvement-program-transfers-2025-10-18-through-2025-11-14.pdf
 credit:
   - official: levar-stoney
@@ -37,9 +37,9 @@ sources:
     publisher: Richmond City Council (Legistar)
     url: https://richmondva.legistar.com/LegislationDetail.aspx?ID=7019707&GUID=999078A8-6A58-4DD5-9BF2-0F4F727DA361
     date: 2024-12-09
-  - title: December 9, 2024 formal meeting minutes
+  - title: December 9, 2024 formal meeting details
     publisher: Richmond City Council
-    url: https://richmondva.legistar.com/View.ashx?GUID=11C2CF91-73A5-4FB8-944B-D6B379DA5EE8&ID=1117040&M=E1
+    url: https://richmondva.legistar.com/MeetingDetail.aspx?GUID=11C2CF91-73A5-4FB8-944B-D6B379DA5EE8&ID=1117040&Options=&Search=
     date: 2024-12-09
   - title: Richmond greenlights over $3.5 million in traffic improvement projects
     publisher: Newsradio WRVA
@@ -60,9 +60,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: pass
-  notes: Confirmed the ordinance, scope, funding, credited roles, unanimous 8–0 vote, and project status. No later cancellation, completion, or superseding project update was found through Nov. 30, 2026.
+    date: 2026-12-01
+  verdict: corrected
+  notes: Confirmed the ordinance, scope, federal funding, credited roles, unanimous adoption, and scheduled status. Replaced a dead minutes link, removed an unsupported precise vote tally, and updated the status check through Dec. 1, 2026.
 source_key: richmond-ord-2024-289
 ---
 
@@ -70,4 +70,4 @@ Richmond approved a federally reimbursed project to install 36 raised crossings 
 
 You don't need to do anything to benefit. Children walking to school, their crossing guards, and anyone else on foot at these locations will get a slower, safer crossing.
 
-Mayor Levar Stoney's administration brought the ordinance to the City Council, and the council approved it 8-0 on December 9, 2024. The raised-crossing and left-turn-hardening project was initially estimated at about $3.5 million. The city said the project had no fiscal impact because its costs were fully reimbursable with federal highway-safety funds, so city services weren't cut to pay for it. The ordinance lets Richmond sign the project agreement with the Virginia Department of Transportation; the city administers the work, and VDOT reimburses eligible costs. The latest project-specific record we found described the project as scheduled, not completed.
+Mayor Levar Stoney's administration brought the ordinance to the City Council, and the council approved it unanimously on December 9, 2024. The raised-crossing and left-turn-hardening project was initially estimated at about $3.5 million. The city said the project had no fiscal impact because its costs were fully reimbursable with federal highway-safety funds, so city services weren't cut to pay for it. The ordinance lets Richmond sign the project agreement with the Virginia Department of Transportation; the city administers the work, and VDOT reimburses eligible costs. The latest record we found that stated the project's delivery status called it scheduled, not completed.

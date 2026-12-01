@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
+    date: 2026-12-01
   verdict: pass
-  notes: Confirmed the funding transfer, project scope, service area, impact figures, committee attribution and 13-0 roll call. Searches through Nov. 30 found no later completion, cancellation or funding reversal.
+  notes: Confirmed the funding transfer, project scope and figures, committee attribution, 13–0 roll call, beneficiaries, and current status against the [council record](https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4108&Inline=True), [GEFA plan](https://gefa.georgia.gov/document/document/2025-supplemental-and-base-cwsrf-iup/download), and later reporting. Searches through Dec. 1 found no completion, cancellation, or funding reversal.
 source_key: atlanta-council-4108-26-o-1413
 ---
 

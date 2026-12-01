@@ -20,8 +20,8 @@ impact:
     label: shelter households with CityFHEPS vouchers still looking for housing at launch
 status:
   state: in-effect
-  as_of: 2026-08-18
-  note: The City Record published three additional HRA affordable-housing-services contract awards on August 18, 2026. A June 2026 DSS study noted that seven of 22 sites active in December 2025 had closed early in 2026 and another was due to exit, while two sites were expected to open by year-end. No later repeal or cancellation was found through November 28, 2026.
+  as_of: 2026-12-01
+  note: The City Record published three additional HRA affordable-housing-services contract awards on August 18, 2026. A June 2026 DSS study noted that seven of 22 sites active in December 2025 had closed early in 2026 and another was due to exit, while two sites were expected to open by year-end. No later repeal or cancellation was found through December 1, 2026.
   source: https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-08-18-26.pdf
 credit:
   - official: molly-wasow-park
@@ -58,9 +58,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: pass
-  notes: Confirmed the expansion, beneficiary and unit counts, 92% retention figure, referral process, credited roles, and contract awards in the cited NYC sources. Current [NYC planning materials](https://www.nyc.gov/assets/equity/html/nyc-racial-equity-plan-2026/index.html) support the in-effect status, with no later repeal or cancellation found through November 30, 2026.
+    date: 2026-12-01
+  verdict: corrected
+  notes: Confirmed the program mechanics, all three impact figures, credited roles, contract awards, and continued operation. Updated the status check through December 1, 2026.
 source_key: nyc-mayor-2024-02-mayor-adams-launches-program-create-1-500-permanent-affordable-homes-new-yorkers-shelter
 ---
 

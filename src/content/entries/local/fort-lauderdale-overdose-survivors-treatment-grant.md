@@ -20,9 +20,6 @@ status:
   as_of: 2026-08-18
   note: The most recent confirmation is Fire Rescue's report to the City Commission on Aug. 18, 2026, where staff said the program was running.
 credit:
-  - official: pam-beasley-pittman
-    role: championed
-    note: Spoke for the grant, urged the city to seek more funding, asked for a public review of the program, and moved its approval
   - official: dean-trantalis
     role: led
     note: Presided over the commission that approved it on June 2, 2026
@@ -74,14 +71,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: pass
-  notes: Confirmed the $344,988 grant, its treatment and overdose-follow-up purpose, the 5-0 roll call, credits, and continued operation. The cited records support the entry as written.
+    date: 2026-12-01
+  verdict: corrected
+  notes: Confirmed the $344,988 grant, June 2 approval, 5-0 vote and continued operation in August. Narrowed claims about what this specific grant funds and removed an unsupported individual credit.
 source_key: fort-lauderdale-26-0084
 ---
 
 Fort Lauderdale is using $344,988 from the Florida Department of Health to help people who survive an overdose get into treatment. The money goes to Fort Lauderdale Fire Rescue's Mobile Integrated Health team. The team started in 2021 to help people who call 911 often and need more than an ambulance, such as housing, food, medicine or care at home.
 
-At an August 2026 briefing, Fire Rescue staff said the state grant pays for treatment within 72 hours of an overdose. The team reaches out to people after an overdose and meets them at the scene or the hospital to connect them with an opioid treatment program. Because getting into a program can take up to a week, the team can give buprenorphine (Suboxone) to ease withdrawal and lower the risk of relapse until then. You don't apply: fire crews refer patients to the team.
+At an August 2026 briefing, Fire Rescue staff said the Harm Reduction grant supports outreach after an overdose and connections to an opioid treatment program. The team reaches people at the scene or hospital and follows up after an overdose. You don't apply: fire crews refer patients to the team.
 
-Fire Rescue brought the grant to the City Commission, which approved it 5-0 on June 2, 2026, with Mayor Dean Trantalis presiding. Commissioner Pam Beasley-Pittman spoke for the grant, pointing to how many people it reaches, and urged the city to go after more funding. She also asked for a public review of the program, and the commission held it on Aug. 18, 2026.
+The grant acceptance went to the City Commission, which approved it 5-0 on June 2, 2026, with Mayor Dean Trantalis presiding. Fire Rescue returned on Aug. 18 to brief the commission on how the broader overdose program was working.

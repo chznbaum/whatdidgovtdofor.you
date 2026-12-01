@@ -64,9 +64,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
+    date: 2026-12-01
   verdict: pass
-  notes: Confirmed the amounts, eligibility rules, carryover funding, ordinance name and date, credit, and complete 7–0 roll call against [Poquoson’s official minutes](https://www.poquoson-va.gov/AgendaCenter/ViewFile/Minutes/_08102026-461). No later official record establishes payment or a rollback, so the cautious phasing-in status remains supportable.
+  notes: Confirmed the amounts, eligibility rules, funding, ordinance date and name, credit, and complete 7–0 roll call against Poquoson’s official minutes. Later records through Nov. 9 show no cancellation or confirmed payment, so the cautious phasing-in status remains supportable.
 source_key: poquoson-council-461-approved-fy2027-additional-appropriations-for-one-time-emplo
 ---
 

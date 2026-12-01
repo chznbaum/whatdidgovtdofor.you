@@ -73,9 +73,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: corrected
-  notes: Confirmed the May 28 funding, sponsor, vote, site history, and beneficiaries. Updated the field count and status after finding Miami’s June 11 follow-up authorization covered one pitch, not two.
+    date: 2026-12-01
+  verdict: pass
+  notes: Confirmed the funding, one-pitch follow-up authorization, 5–0 vote, sponsorship, beneficiaries, and current status against the cited official records and later searches. No later record showed the permanent pitch completed or the project cancelled.
 source_key: miami-council-3574-r-26-0235
 ---
 

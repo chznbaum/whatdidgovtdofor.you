@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: corrected
-  notes: Confirmed the $750,000 award and unanimous city approval. Narrowed the project to the Sunset neighborhood, completed the state credit, and corrected the documented construction timeline.
+    date: 2026-12-01
+  verdict: pass
+  notes: Confirmed the $750,000 award, project scope, sponsors, budget enactment, unanimous city approval, and current phasing-in status through December 1, 2026.
 source_key: fort-lauderdale-26-0456
 ---
 

@@ -21,9 +21,9 @@ impact:
     label: length of the city's tax abatement for the building
 status:
   state: phasing-in
-  as_of: 2026-07-16
-  note: The council approved the tax abatement on June 17, 2026, and the Central Planning Board approved the site plan on June 29. A July 16 report still described the building as a proposal; no later source located through Nov. 30 confirmed that construction or leasing had begun.
-  source: https://jerseydigs.com/new-eden-baptist-church-redevelopment-newark/
+  as_of: 2026-11-21
+  note: The council approved the tax abatement on June 17, 2026, and the Central Planning Board approved the site plan on June 29. A Nov. 21 development tracker still classified the project as approved, rather than permitted, under construction or completed; no later source located through Dec. 1 confirmed that construction or leasing had begun.
+  source: https://acrex.co/nj-multifamily-development-pipeline-map?county=Essex&town=Newark
 credit:
   - official: patrick-council
     role: sponsored
@@ -83,6 +83,10 @@ sources:
     publisher: Jersey Digs
     url: https://jerseydigs.com/new-eden-baptist-church-redevelopment-newark/
     date: 2026-07-16
+  - title: New Jersey Development Map - Newark projects
+    publisher: AcreX
+    url: https://acrex.co/nj-multifamily-development-pipeline-map?county=Essex&town=Newark
+    date: 2026-11-21
 featured: false
 verification:
   writer:
@@ -92,9 +96,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
+    date: 2026-12-01
   verdict: corrected
-  notes: Confirmed the project, affordability limits, PILOT terms, sponsors, vote and planning status. Added Mayor Ras Baraka’s documented role in proposing the financial agreement and refreshed the status search through Nov. 30.
+  notes: Confirmed the project terms, sponsors, vote, tax mechanics, and affordability limits. Updated the status with newer evidence available as of Nov. 21, 2026.
 source_key: newark-26-0782
 ---
 
