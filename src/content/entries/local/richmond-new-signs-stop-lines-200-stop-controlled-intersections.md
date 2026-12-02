@@ -11,7 +11,7 @@ action:
 topics:
   - safety
   - infrastructure
-who_benefits: People driving, biking and walking through up to 200 stop-controlled intersections in Richmond. The intersections are on the city's High Injury Street Network, in pedestrian safety corridors, or in underserved communities.
+who_benefits: People driving, biking and walking through up to 200 stop-controlled intersections in Richmond that are on the city's High Injury Street Network, in pedestrian safety action plan corridors, or in underserved communities.
 impact:
   - figure: Up to 200
     label: stop-controlled intersections set to get new signs and pavement markings
@@ -51,9 +51,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
-  verdict: pass
-  notes: Confirmed the ordinance, grant terms, project scope, credit, and adoption date against Richmond and Legistar records. Later city budget and implementation records show the project remains funded and underway, with no identified cancellation or rollback.
+    date: 2026-12-02
+  verdict: corrected
+  notes: Confirmed the ordinance, patron, grant terms, project scope, adoption date, and continuing rollout against Richmond and Legistar records. Tightened the beneficiaries field to match the source and the guide’s one-sentence requirement.
 source_key: richmond-ord-2024-290
 ---
 

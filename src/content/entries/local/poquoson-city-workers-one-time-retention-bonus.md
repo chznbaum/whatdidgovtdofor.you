@@ -19,7 +19,7 @@ impact:
     label: carryover funds the council set aside to pay the bonuses
 status:
   state: phasing-in
-  as_of: 2026-08-10
+  as_of: 2026-12-02
   note: Approved by the Poquoson City Council on Aug. 10, 2026. Eligibility required employees to remain employed through Sept. 8, but we could not confirm when the bonuses were paid.
   source: https://www.poquoson-va.gov/AgendaCenter/ViewFile/Minutes/_08102026-461
 credit:
@@ -64,9 +64,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
-  verdict: pass
-  notes: Confirmed the amounts, eligibility rules, funding, ordinance date and name, credit, and complete 7–0 roll call against Poquoson’s official minutes. Later records through Nov. 9 show no cancellation or confirmed payment, so the cautious phasing-in status remains supportable.
+    date: 2026-12-02
+  verdict: corrected
+  notes: Confirmed the amounts, eligibility rules, funding, ordinance name, credit, and complete 7–0 roll call against Poquoson’s official minutes. Updated the status check date; no later public record confirmed payment or showed cancellation.
 source_key: poquoson-council-461-approved-fy2027-additional-appropriations-for-one-time-emplo
 ---
 

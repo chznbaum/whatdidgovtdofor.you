@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
+    date: 2026-12-02
   verdict: pass
-  notes: Confirmed the grant amount, 9–0 vote, planned services and locations, 2027 launch target, licensing requirement, attribution, and party. No later launch, cancellation, funding cut, repeal, or court action was found as of December 1, 2026.
+  notes: Confirmed the grant amount, 9–0 vote, action details, planned services and locations, attribution, party, licensing requirement and 2027 launch target. No later launch, cancellation, funding cut or legal block was found as of December 2, 2026.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

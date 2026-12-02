@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
-  verdict: corrected
-  notes: Confirmed the $50 million allocation, 10 sites, beneficiary estimate, adopted budget, project listings, and ongoing design process. Added the missing sponsor and adopting Council to the credits.
+    date: 2026-12-02
+  verdict: pass
+  notes: Confirmed the $50 million in new capital investment, 10 sites, beneficiary estimate, adopted budget, credits, and active design work. NYC Parks’ later $60 million figure describes total site investment and does not contradict the entry’s narrower $50 million in new FY2027 funding.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 

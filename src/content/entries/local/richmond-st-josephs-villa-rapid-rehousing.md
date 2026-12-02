@@ -8,7 +8,7 @@ action:
   name: Ordinance No. 2025-164
   identifier: ORD. 2025-164
   date: 2025-07-28
-  effective: 2025-07-28
+  effective: 2026-06-30
 topics:
   - housing
 who_benefits: An estimated 10 Richmond households experiencing homelessness, according to the city's proposed action-plan amendment.
@@ -19,8 +19,8 @@ impact:
     label: given back by another shelter provider and put to work in this program
 status:
   state: delivered
-  as_of: 2026-09-08
-  note: The city's September 2026 report shows $183,930 in rapid-rehousing expenses—the $100,000 YWCA award plus this $83,930 award—for the program year that ended June 30, 2026.
+  as_of: 2026-12-02
+  note: The city's September 2026 report lists the $83,930 St. Joseph's Villa award and a $100,000 YWCA award, and reports $183,930 in total rapid-rehousing expenses for the program year that ended June 30, 2026.
 credit:
   - official: danny-avula
     role: proposed
@@ -92,15 +92,15 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
+    date: 2026-12-02
   verdict: corrected
-  notes: Confirmed the ordinance, funding arithmetic, unanimous vote, and rapid-rehousing rules. Added the city’s household estimate and council president, and updated the completed award’s status from the 2026 performance report.
+  notes: Confirmed the ordinance, funding arithmetic, household estimate, sponsor, council leadership, and unanimous nine-member vote. Clarified the federal eligibility rule and the evidence and timing supporting delivered status.
 source_key: richmond-ord-2025-164
 ---
 
 Richmond set aside $83,930 in federal money for a new rapid rehousing project run by St. Joseph's Villa. Under the federal Emergency Solutions Grants rules, rapid rehousing helps people who are homeless move into permanent housing as fast as possible and stay there. It can pay short- or medium-term rent and cover services that help with moving and keeping a home.
 
-The help goes to people who meet the federal definition of homeless, for example people living in a shelter or on the street. St. Joseph's Villa runs the project. The city's proposed action-plan amendment estimated that it would assist 10 households; the later performance report gave only a combined actual count for all Richmond rapid-rehousing providers.
+The help goes to people in the federal categories eligible for rapid rehousing, including people living in a shelter or on the street. St. Joseph's Villa runs the project. The city's proposed action-plan amendment estimated that it would assist 10 households; the later performance report gave only a combined actual count for all Richmond rapid-rehousing providers.
 
 Most of the money was already Richmond's. Another shelter provider, HomeAgain, returned $50,666 of its 2024–25 grant after a change in how it operates. The city added $31,145 from its unspent reserve and $2,119 that came in when HUD's award turned out larger than expected. The city's housing department asked agencies to apply, got three applications, and picked St. Joseph's Villa because it scored highest.
 

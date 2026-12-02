@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
+    date: 2026-12-02
   verdict: pass
-  notes: Confirmed the ordinance, executed $100 million grant, project budget and figures, funding history, credited roles, and 2035 deadline. A Dec. 1, 2026 search found no newer public contract award or project rollback; Nov. 30 reporting confirms the Canoe Run grant remains in place.
+  notes: Confirmed the ordinance, 9–0 council adoption, executed $100 million grant, project figures, funding history, credited roles, and 2035 deadline. Current reporting confirms the Canoe Run grant remains in place, with no public evidence of a rollback or later contract award.
 source_key: richmond-ord-2025-223
 ---
 

@@ -208096,5 +208096,265 @@
   "reason": "triage: Only set for hearing",
   "impact": 1,
   "date": "2026-12-01"
+ },
+ "saint-paul-res-ph-26-309": {
+  "decision": "skip",
+  "reason": "triage: Reimbursement between governments; internal budget amendment",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-ph-26-310": {
+  "decision": "skip",
+  "reason": "triage: Gift stipend to attend a convention; no effect on residents",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-ph-26-316": {
+  "decision": "skip",
+  "reason": "triage: Police overtime grant; routine, no clear direct benefit",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "us-fr-2026-24421": {
+  "decision": "drafted",
+  "reason": "The DEA's final rule creates a permanent way for clinicians to prescribe controlled medicines by telehealth to patients they have never seen in person. Without it, the Ryan Haight Act's in-person requirement would return once the temporary flexibilities end, so patients keep access to care they would otherwise lose.",
+  "file": "src/content/entries/federal/telehealth-controlled-medicine-prescribing-permanent-path.md",
+  "impact": 3,
+  "date": "2026-12-02"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-30": {
+  "decision": "skip",
+  "reason": "triage: Advisory notice, not enacted action",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "camden-county-news-camden-county-roadwork-projects-59": {
+  "decision": "skip",
+  "reason": "triage: Routine roadwork notice",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "essex-county-news-18459": {
+  "decision": "skip",
+  "reason": "triage: Procurement notice",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "ga-eo-2026-12-01-01": {
+  "decision": "skip",
+  "reason": "triage: Building demolition, government-internal",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "hampton-news-6098": {
+  "decision": "skip",
+  "reason": "triage: Library reopening after closure",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "newport-news-news-2601": {
+  "decision": "skip",
+  "reason": "triage: Payment reminder",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "newport-news-news-2602": {
+  "decision": "skip",
+  "reason": "triage: Grant application training sessions",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "newport-news-news-2604": {
+  "decision": "skip",
+  "reason": "triage: Service closure notice",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "norfolk-news-10656": {
+  "decision": "skip",
+  "reason": "triage: Fundraiser event",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "norfolk-news-10658": {
+  "decision": "skip",
+  "reason": "triage: No detail; program announcement unclear",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "nyc-mayor-2026-12-around-the-world-in-6-300-miles-mayor-mamdani-unveils-five-year": {
+  "decision": "skip",
+  "reason": "triage: Plan, not enacted action",
+  "impact": 2,
+  "date": "2026-12-02"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-reopens-east-river-esplanade-restoring-60-blocks": {
+  "decision": "drafted",
+  "reason": "The repaired six-block section of a public waterfront path has reopened after being closed since March 2022, a concrete infrastructure benefit that the existing entries don't cover.",
+  "file": "src/content/entries/local/nyc-east-river-esplanade-72nd-78th-reopens.md",
+  "impact": 3,
+  "date": "2026-12-02"
+ },
+ "ramsey-2026-384": {
+  "decision": "skip",
+  "reason": "triage: Bond procedural step",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "ramsey-2026-385": {
+  "decision": "skip",
+  "reason": "triage: Bond sale procedural",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "ramsey-2026-408": {
+  "decision": "skip",
+  "reason": "triage: Investment policy, government internal",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "ramsey-2026-456": {
+  "decision": "skip",
+  "reason": "triage: Procurement authority, administrative",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "ramsey-2026-467": {
+  "decision": "skip",
+  "reason": "triage: Fund transfer, government internal",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "ramsey-2026-476": {
+  "decision": "skip",
+  "reason": "triage: Public hearing only",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "ramsey-2026-482": {
+  "decision": "promising",
+  "reason": "triage: Home-delivered meals agreement for seniors; renewal-type contract",
+  "impact": 2,
+  "date": "2026-12-02"
+ },
+ "st-louis-county-news-434ada8": {
+  "decision": "skip",
+  "reason": "triage: Committee meeting",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "st-louis-county-news-434b5a0": {
+  "decision": "skip",
+  "reason": "triage: Criminal conviction press release",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "st-louis-county-news-434bd9f": {
+  "decision": "skip",
+  "reason": "triage: Organizational meeting",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "st-louis-county-news-434bdb0": {
+  "decision": "skip",
+  "reason": "triage: Public hearing notice",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "union-county-news-126410": {
+  "decision": "skip",
+  "reason": "triage: One-time event distribution",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "union-county-news-126412": {
+  "decision": "skip",
+  "reason": "triage: Event announcement",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "va-gov-1130308": {
+  "decision": "skip",
+  "reason": "The release opens an application round: up to $200 million from the Community Flood Preparedness Fund is available until March 1, 2027, but no grants or loans have been awarded, so no community or resident has a concrete benefit yet; the awards, once announced, would be the entry.",
+  "impact": 3,
+  "date": "2026-12-02"
+ },
+ "va-gov-1130311": {
+  "decision": "skip",
+  "reason": "triage: Plan release, no enacted action",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "va-gov-1130316": {
+  "decision": "skip",
+  "reason": "triage: Forum event",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1761": {
+  "decision": "skip",
+  "reason": "triage: Individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1812": {
+  "decision": "skip",
+  "reason": "triage: Individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1845": {
+  "decision": "skip",
+  "reason": "triage: Staff conference donation",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1853": {
+  "decision": "skip",
+  "reason": "triage: Individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1857": {
+  "decision": "skip",
+  "reason": "triage: Budget transfer between departments",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1876": {
+  "decision": "skip",
+  "reason": "triage: Staff travel expenses",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1880": {
+  "decision": "skip",
+  "reason": "triage: Application for grant only",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1895": {
+  "decision": "skip",
+  "reason": "triage: Internal HR wellness funds",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-26-1908": {
+  "decision": "skip",
+  "reason": "triage: Staff travel gift",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-ph-26-301": {
+  "decision": "skip",
+  "reason": "triage: Police dog donation",
+  "impact": 1,
+  "date": "2026-12-02"
+ },
+ "saint-paul-res-ph-26-304": {
+  "decision": "promising",
+  "reason": "triage: Added CDBG funds for Hazel Park play area renovation",
+  "impact": 2,
+  "date": "2026-12-02"
  }
 }
