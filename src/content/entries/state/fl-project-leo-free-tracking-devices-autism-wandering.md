@@ -75,9 +75,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
+    date: 2026-12-02
   verdict: pass
-  notes: Confirmed the law, funding, eligibility, sponsors, signature date, official roll calls, and rollout reporting. The statute remains in force, with no later repeal, funding cut, court block, or substantive rollout update found through Dec. 1, 2026.
+  notes: Confirmed the chapter law, funding and eligibility rules, sponsors, signature and effective dates, official roll-call totals, rollout reporting, and current statute through Dec. 2, 2026. No repeal, expiration, court block, funding cut, or later substantive rollout report was found.
 source_key: fl-2026-172
 ---
 

@@ -19,9 +19,9 @@ impact:
     label: minimum width of the paved walking and biking path
 status:
   state: phasing-in
-  as_of: 2026-05-01
-  note: As of May 2026 the section was fully funded and its design was complete, but no construction start date had been set.
-  source: https://www.12onyourside.com/2026/05/02/transportation-leaders-highlight-ongoing-projects-connect-bike-enthusiasts-across-central-virginia/
+  as_of: 2026-12-02
+  note: The city's current Fall Line Trail tracker lists the Kanawha Plaza section as fully funded and in design.
+  source: https://storymaps.arcgis.com/stories/73aa20158f8849e8b63c8d0642a86dad
 credit:
   - official: danny-avula
     role: sponsored
@@ -42,10 +42,9 @@ sources:
     publisher: City of Richmond
     url: https://rva.gov/press-releases-and-announcements/news/mayor-avula-celebrates-progress-core-services-affordable
     date: 2025-09-23
-  - title: Transportation leaders highlight projects to connect bike enthusiasts across Central Virginia
-    publisher: WWBT 12 On Your Side
-    url: https://www.12onyourside.com/2026/05/02/transportation-leaders-highlight-ongoing-projects-connect-bike-enthusiasts-across-central-virginia/
-    date: 2026-05-01
+  - title: Fall Line Trail in the City of Richmond
+    publisher: City of Richmond
+    url: https://storymaps.arcgis.com/stories/73aa20158f8849e8b63c8d0642a86dad
 featured: false
 verification:
   writer:
@@ -55,14 +54,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
+    date: 2026-12-02
   verdict: corrected
-  notes: Confirmed the ordinance, amount, scope, adoption date, patronage, and project status. Corrected the status classification and tightened two claims to match the official records.
+  notes: "Confirmed the ordinance amount, scope, adoption, patron, unanimous passage, and lack of a city match. Corrected the project status: Richmond’s current tracker lists the section as fully funded and in design, not design complete."
 source_key: richmond-ord-2025-202
 ---
 
 Richmond is using $4,388,200 from the state to carry the Fall Line Trail through Kanawha Plaza downtown. The money pays for a paved walking and biking path at least 10 feet wide. It will run south from South 7th and East Canal streets, through the plaza, to South 9th and East Byrd streets. The project also adds curb and gutter, accessible curb ramps, safer pedestrian crossings, and changes to traffic signals, and the plaza will serve as a trailhead. The Fall Line is a paved trail of about 43 miles planned from Ashland to Petersburg.
 
-Once the path is built, anyone can use it, with nothing to apply for. As of May 2026, this section was fully funded and its design was finished, but the city hadn't set a date to start construction.
+Once the path is built, anyone can use it, with nothing to apply for. As of December 2026, the city's tracker listed this section as fully funded and in design.
 
 Mayor Danny Avula patroned the ordinance, and City Council passed it unanimously on Sept. 22, 2025. That same day, the council approved the city's funding agreement with the Virginia Department of Transportation. City staff put the project's total cost at about $4.5 million and said the $4,388,200 in design and construction costs would be reimbursed by the state, with no city match required.

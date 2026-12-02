@@ -51,9 +51,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
+    date: 2026-12-02
   verdict: pass
-  notes: Confirmed the $600,000 TIF appropriation, project location, 7–0 council approval, sponsor, mayoral signature, and cited transportation context. No newer city record located confirmed completion or cancellation.
+  notes: Confirmed the $600,000 TIF funding, Cleveland Avenue location, unanimous council approval, sponsor, mayoral signature, and transportation context. No newer city record confirmed completion or cancellation.
 source_key: saint-paul-res-ph-26-108
 ---
 

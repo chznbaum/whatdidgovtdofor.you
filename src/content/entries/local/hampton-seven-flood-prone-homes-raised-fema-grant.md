@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
+    date: 2026-12-02
   verdict: pass
-  notes: Confirmed the funding arithmetic, seven-versus-eight discrepancy, council action, credit, homeowner costs, and Biden-era funding origin. Current searches found no project-specific completion, cancellation, or rollback, so the cautious dated status remains appropriate.
+  notes: Confirmed the grant scope conflict, funding arithmetic, council action, credit, homeowner costs, and Biden-era funding source. Searches through Dec. 2, 2026 found no project-specific completion, cancellation, rollback, or extension, so the cautious dated status remains appropriate.
 source_key: hampton-24-0158
 ---
 

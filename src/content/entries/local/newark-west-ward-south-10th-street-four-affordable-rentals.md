@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-01
-  verdict: corrected
-  notes: Confirmed the project terms, sponsors, unanimous vote, deadlines, funding split, and current status. Corrected the official identifier and clarified that $69,750 is an authorized—not confirmed completed—sale price.
+    date: 2026-12-02
+  verdict: pass
+  notes: Confirmed the project terms, sponsors, unanimous vote, deadlines, sale authorization, fund split, and contractor requirement against Newark’s legislation and final meeting record. No later official action changing the project’s status was located as of Dec. 2, 2026.
 source_key: newark-26-0849
 ---
 
