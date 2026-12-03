@@ -54,9 +54,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the June 12 contract award, $469,380 amount, project scope, unanimous approval, credits, funding description, and September construction activity. No later record showed the full project completed.
+  notes: Confirmed the contract award, amount, scope, funding, location, unanimous approval, credits, and September construction activity. No later record showed that the full project was completed.
 source_key: chatham-county-council-1908-agenda-item-11-17-i
 ---
 

@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the $750,000 award, Sunset neighborhood scope, no-match requirement, three-week estimate, sponsors, budget enactment, unanimous city approval, and no later completion notice.
+  notes: Confirmed the $750,000 appropriation and grant, Sunset scope, sponsors, budget enactment, 5-0 city approval, and current status through Dec. 3, 2026.
 source_key: fort-lauderdale-26-0456
 ---
 

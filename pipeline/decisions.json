@@ -208356,5 +208356,1285 @@
   "reason": "triage: Added CDBG funds for Hazel Park play area renovation",
   "impact": 2,
   "date": "2026-12-02"
+ },
+ "virginia-beach-council-51912937": {
+  "decision": "skip",
+  "reason": "split into 1 approved actions",
+  "date": "2026-12-03"
+ },
+ "henrico-news-182978": {
+  "decision": "skip",
+  "reason": "split into 5 approved actions",
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b": {
+  "decision": "skip",
+  "reason": "split into 16 approved actions",
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329": {
+  "decision": "skip",
+  "reason": "split into 21 approved actions",
+  "date": "2026-12-03"
+ },
+ "nyc-rule-department-of-city-planning-street-number-rulemaking": {
+  "decision": "skip",
+  "reason": "triage: Administrative street-number procedure",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-0995": {
+  "decision": "skip",
+  "reason": "triage: Museum grant; no clear direct benefit shown",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-0997": {
+  "decision": "skip",
+  "reason": "triage: Hotel beach alcohol license",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1019": {
+  "decision": "skip",
+  "reason": "triage: Accepts and submits a report",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1021": {
+  "decision": "skip",
+  "reason": "triage: Event sponsorship",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1038": {
+  "decision": "skip",
+  "reason": "triage: Police boat motors",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1039": {
+  "decision": "skip",
+  "reason": "triage: Police patrol vessel",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1046": {
+  "decision": "skip",
+  "reason": "triage: Donated diving stands",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1058": {
+  "decision": "skip",
+  "reason": "triage: Hotel beach alcohol license",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1060": {
+  "decision": "skip",
+  "reason": "triage: Hotel license renewals",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1061": {
+  "decision": "skip",
+  "reason": "triage: Event agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1071": {
+  "decision": "promising",
+  "reason": "triage: City funds 2-1-1 help line; writer confirms use",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1072": {
+  "decision": "skip",
+  "reason": "triage: Amends grant to historic house museum",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1077": {
+  "decision": "skip",
+  "reason": "triage: Police traffic enforcement funding",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1078": {
+  "decision": "skip",
+  "reason": "triage: Private event and road closure",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1083": {
+  "decision": "skip",
+  "reason": "triage: Technical correction to commercial rate",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1086": {
+  "decision": "skip",
+  "reason": "triage: Omnibus budget amendment, no specific benefit shown",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1087": {
+  "decision": "skip",
+  "reason": "triage: Police traffic enforcement funding",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1090": {
+  "decision": "skip",
+  "reason": "triage: Dock design and permitting only",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1091": {
+  "decision": "promising",
+  "reason": "triage: $850,000 grant to build Hardy Park soccer field",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1092": {
+  "decision": "skip",
+  "reason": "triage: Tourist attraction promenade",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1093": {
+  "decision": "skip",
+  "reason": "triage: Promenade design only",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1094": {
+  "decision": "skip",
+  "reason": "triage: Park design and permitting only",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1095": {
+  "decision": "skip",
+  "reason": "triage: Routine HVAC contract increase",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1106": {
+  "decision": "promising",
+  "reason": "triage: Modest city grant to Boys & Girls Clubs",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1112": {
+  "decision": "skip",
+  "reason": "triage: Marine law enforcement funds",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1125": {
+  "decision": "skip",
+  "reason": "triage: Corrects a right-of-way vacation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1139": {
+  "decision": "skip",
+  "reason": "triage: Utility easement change",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1161": {
+  "decision": "skip",
+  "reason": "triage: Meeting minutes",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1187": {
+  "decision": "skip",
+  "reason": "triage: Meeting reschedule",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "fort-lauderdale-26-1228": {
+  "decision": "skip",
+  "reason": "triage: Ceremonial torch relay agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "hampton-news-6099": {
+  "decision": "skip",
+  "reason": "triage: Company expansion announcement",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "hampton-news-6100": {
+  "decision": "skip",
+  "reason": "triage: Company location announcement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "hampton-news-6101": {
+  "decision": "skip",
+  "reason": "triage: Company headquarters announcement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "hampton-news-6102": {
+  "decision": "skip",
+  "reason": "triage: Stadium plan only",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "henrico-news-182949": {
+  "decision": "skip",
+  "reason": "triage: Agency accreditation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1114": {
+  "decision": "skip",
+  "reason": "triage: Small private lot sale, no affordability shown",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1115": {
+  "decision": "promising",
+  "reason": "triage: City lot sale for affordable homeownership house",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "newark-26-1179": {
+  "decision": "skip",
+  "reason": "triage: Market-rate home",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1217": {
+  "decision": "skip",
+  "reason": "triage: Routine bin purchasing contract",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1349": {
+  "decision": "skip",
+  "reason": "triage: Developer's planned development amendment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1350": {
+  "decision": "promising",
+  "reason": "triage: Awards $1.5M sidewalk construction contract",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1351": {
+  "decision": "drafted",
+  "reason": "The board awarded a $78.1 million construction contract that rebuilds 3.19 miles of Reams Road with a 14-foot multiuse trail, a sidewalk, signals and drainage. That's infrastructure built for people who live, walk and bike in Horizon West.",
+  "file": "src/content/entries/local/orange-county-fl-reams-road-trail-sidewalk-widening.md",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1352": {
+  "decision": "skip",
+  "reason": "triage: Developer's planned development amendment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1353": {
+  "decision": "skip",
+  "reason": "triage: Advisory board membership change",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1355": {
+  "decision": "skip",
+  "reason": "triage: Routine zoning recommendations",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1359": {
+  "decision": "skip",
+  "reason": "triage: Routine sodding and mulching contract",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1362": {
+  "decision": "skip",
+  "reason": "triage: Private applicant's rezoning",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1364": {
+  "decision": "skip",
+  "reason": "triage: Convention center design-phase services",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1368": {
+  "decision": "skip",
+  "reason": "triage: Private applicant's rezoning",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1371": {
+  "decision": "skip",
+  "reason": "triage: Temporary data center pause while studying rules; no direct effect yet",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1373": {
+  "decision": "skip",
+  "reason": "triage: Landfill cell engineering amendment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1374": {
+  "decision": "skip",
+  "reason": "triage: Private utility easement vacation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1375": {
+  "decision": "skip",
+  "reason": "triage: Economic development grant to business support group",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1376": {
+  "decision": "skip",
+  "reason": "triage: Startup support grant, mainly benefits businesses",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1377": {
+  "decision": "skip",
+  "reason": "triage: Corrections staff training contract amendment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1385": {
+  "decision": "promising",
+  "reason": "triage: Awards $959K drainage construction contract",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1389": {
+  "decision": "skip",
+  "reason": "triage: Extends business incentive program sunset",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1390": {
+  "decision": "skip",
+  "reason": "triage: Review committee membership change",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1391": {
+  "decision": "promising",
+  "reason": "triage: Awards $6.6M septic retrofit; writer checks homeowner costs",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1392": {
+  "decision": "skip",
+  "reason": "triage: HUD award, but item doesn't say what it funds",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1393": {
+  "decision": "skip",
+  "reason": "triage: Economic development grant to business support group",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1395": {
+  "decision": "skip",
+  "reason": "triage: Convention center elevator and escalator replacement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1397": {
+  "decision": "skip",
+  "reason": "triage: Internal procurement regulation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1398": {
+  "decision": "skip",
+  "reason": "triage: Settlement paperwork; no funded service shown",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1399": {
+  "decision": "skip",
+  "reason": "triage: Intergovernmental planning agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1400": {
+  "decision": "skip",
+  "reason": "triage: Tourism tax plan priorities and grants",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1401": {
+  "decision": "skip",
+  "reason": "triage: Routine private transport license",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1402": {
+  "decision": "skip",
+  "reason": "triage: Routine private transport license",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1403": {
+  "decision": "skip",
+  "reason": "triage: Routine private transport license",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1404": {
+  "decision": "skip",
+  "reason": "triage: Routine private transport license",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1405": {
+  "decision": "skip",
+  "reason": "triage: Routine license renewal",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1406": {
+  "decision": "skip",
+  "reason": "triage: Routine ambulance certificate renewal",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1407": {
+  "decision": "skip",
+  "reason": "triage: Routine air ambulance certificate renewal",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1408": {
+  "decision": "skip",
+  "reason": "triage: Routine ambulance certificate renewal",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1409": {
+  "decision": "skip",
+  "reason": "triage: Industry group economic development grant",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1410": {
+  "decision": "drafted",
+  "reason": "Orange County approved a $4.2 million contract to build a 0.668-mile, 12- to 14-foot-wide walking and biking trail in Horizon West. It's tangible infrastructure and doesn't duplicate the existing Reams Road or Shingle Creek trail entries.",
+  "file": "src/content/entries/local/orange-county-fl-horizon-west-trail-tiny-road-stoneybrook.md",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1411": {
+  "decision": "skip",
+  "reason": "triage: Economic development grant to business support group",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1412": {
+  "decision": "skip",
+  "reason": "triage: Business growth grant, mainly benefits companies",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1416": {
+  "decision": "skip",
+  "reason": "triage: Utility interest subordination with FDOT",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1412": {
+  "decision": "drafted",
+  "reason": "Newark took a $2.3 million state grant to keep running WIC for a year. WIC gives food help, nutrition counseling and health referrals to low-income pregnant women, new mothers and children under 5, and the grant needs no city money, so it is a direct, tangible benefit that no existing entry covers.",
+  "file": "src/content/entries/local/newark-wic-grant-2026-27.md",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "newark-26-1448": {
+  "decision": "skip",
+  "reason": "triage: Routine engineering support contract",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1476": {
+  "decision": "skip",
+  "reason": "triage: Environmental deed notice, procedural",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1506": {
+  "decision": "skip",
+  "reason": "triage: No-cost extension of an old grant",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "newark-26-1517": {
+  "decision": "skip",
+  "reason": "triage: Police firearms purchase",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1522": {
+  "decision": "skip",
+  "reason": "triage: Vehicle lubricant purchase",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1544": {
+  "decision": "skip",
+  "reason": "triage: Tax abatement estoppel certificate",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1559": {
+  "decision": "skip",
+  "reason": "triage: Outside legal counsel contract",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1564": {
+  "decision": "skip",
+  "reason": "triage: Building door maintenance contract",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1599": {
+  "decision": "skip",
+  "reason": "triage: Redevelopment bond sale for a private project",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1604": {
+  "decision": "skip",
+  "reason": "triage: Legal defense contract amendment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1605": {
+  "decision": "skip",
+  "reason": "triage: Law firm litigation settlement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1606": {
+  "decision": "skip",
+  "reason": "triage: Amended private land sale; no clear benefit shown",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1676": {
+  "decision": "skip",
+  "reason": "triage: Condolence resolution",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1680": {
+  "decision": "skip",
+  "reason": "triage: Indemnity agreement for a one-day event",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "newark-26-1691": {
+  "decision": "skip",
+  "reason": "triage: Benefits agreement terms not shown",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-nycha-hdc-and-pact-partners-essence-development": {
+  "decision": "skip",
+  "reason": "triage: Public housing PACT/RAD redevelopment, out of scope",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-s-renew-crew-repairs-and-refreshes-playgrounds-acr": {
+  "decision": "drafted",
+  "reason": "NYC launched and staffed a permanent Parks repair program that has already made concrete fixes at five public playgrounds, one in each borough. Both city releases and amNY confirm this.",
+  "file": "src/content/entries/local/nyc-renew-crew-playground-repairs.md",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "nyc-mayor-2026-12-mona-chalabi-named-first-ever-nyc-public-artist-in-residence-at": {
+  "decision": "skip",
+  "reason": "triage: Appointment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "nyc-mayor-2026-12-no-more-buses-at-a-walking-pace-mayor-mamdani-delivers-faster-s": {
+  "decision": "skip",
+  "reason": "triage: Duplicates existing 116th Street bus lane entry",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "richmond-news-ocao-memo-archive": {
+  "decision": "skip",
+  "reason": "triage: Memo archive page",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "savannah-news-3433": {
+  "decision": "skip",
+  "reason": "triage: Employee food drive",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "savannah-news-3434": {
+  "decision": "promising",
+  "reason": "triage: Park field improvement starting; writer confirms scope and funding",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "savannah-news-3435": {
+  "decision": "skip",
+  "reason": "triage: Ceremony invitation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "st-louis-county-news-433ed90": {
+  "decision": "skip",
+  "reason": "triage: Deadline reminder",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "st-louis-county-news-434d145": {
+  "decision": "skip",
+  "reason": "triage: Meeting cancellation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "st-louis-county-news-434e3cf": {
+  "decision": "skip",
+  "reason": "triage: Scam warning",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "henrico-news-182978-approved-rezoning-and-provisional-use-permit-requests": {
+  "decision": "skip",
+  "reason": "triage: Unspecified routine zoning approvals",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "henrico-news-182978-authorized-two-condemnation-proceedings-on-north-airport-dri": {
+  "decision": "skip",
+  "reason": "triage: Land acquisition procedure",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "henrico-news-182978-awarded-25-2m-part-2-contract-for-new-social-services-buildi": {
+  "decision": "promising",
+  "reason": "triage: Funded new building where residents get social services",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "henrico-news-182978-awarded-9-4m-water-treatment-facility-hvac-contract": {
+  "decision": "skip",
+  "reason": "triage: Internal facility HVAC work",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "henrico-news-182978-awarded-annual-water-and-sewer-engineering-services-contract": {
+  "decision": "skip",
+  "reason": "triage: Routine annual engineering contracts",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1272": {
+  "decision": "skip",
+  "reason": "triage: Individual after-the-fact permit",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1288": {
+  "decision": "promising",
+  "reason": "triage: $200,000 HOME-ARP agreement, likely homeless help",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1298": {
+  "decision": "skip",
+  "reason": "triage: Individual zoning variance",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1300": {
+  "decision": "skip",
+  "reason": "triage: Individual zoning variance",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1309": {
+  "decision": "drafted",
+  "reason": "A $6.78 million contract to restore drinking-water storage tanks, replace pump drives and upgrade disinfection at Orange County's Eastern Regional Water Supply Facility is concrete drinking-water infrastructure, the same kind of work the site already covers with DeKalb's tank repairs.",
+  "file": "src/content/entries/local/orange-county-fl-eastern-water-plant-tank-pump-repairs.md",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1328": {
+  "decision": "skip",
+  "reason": "triage: Private subdivision plan amendment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1347": {
+  "decision": "skip",
+  "reason": "triage: Narrow lake boating zones",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1348": {
+  "decision": "skip",
+  "reason": "triage: Private subdivision land use plan",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50568": {
+  "decision": "skip",
+  "reason": "triage: Private hotel permit",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50569": {
+  "decision": "skip",
+  "reason": "triage: Small library donation, routine appropriation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50570": {
+  "decision": "skip",
+  "reason": "triage: Tiny private-funded pilot, unclear effect",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50571": {
+  "decision": "skip",
+  "reason": "triage: Internal job code changes",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50572": {
+  "decision": "promising",
+  "reason": "triage: Funded overdose-prevention vending machines",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50573": {
+  "decision": "drafted",
+  "reason": "Norfolk's council put $633,746 more in HUD money into the budget for its Shelter Plus Care program, which pays rent and provides support for homeless Norfolk residents with disabilities. That is an enacted appropriation with a direct housing benefit.",
+  "file": "src/content/entries/local/norfolk-shelter-plus-care-hud-funds-fy2027.md",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50574": {
+  "decision": "skip",
+  "reason": "triage: Property deed release to private owner",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50575": {
+  "decision": "skip",
+  "reason": "triage: Study agreement, nothing built yet",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-resolution-no-1991": {
+  "decision": "skip",
+  "reason": "triage: Internal task force, procedural",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1417": {
+  "decision": "skip",
+  "reason": "triage: Routine easement release",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1418": {
+  "decision": "skip",
+  "reason": "triage: Land transfer between agencies",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1419": {
+  "decision": "skip",
+  "reason": "triage: Surplus property sale",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1420": {
+  "decision": "skip",
+  "reason": "triage: Developer conservation easement filing",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1421": {
+  "decision": "skip",
+  "reason": "triage: Single right-of-way parcel purchase",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1423": {
+  "decision": "skip",
+  "reason": "triage: Interlocal square maintenance agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1424": {
+  "decision": "skip",
+  "reason": "triage: Archive storage agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1425": {
+  "decision": "promising",
+  "reason": "triage: Funded forestry grant at Blanchard Park; writer checks scope",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1427": {
+  "decision": "promising",
+  "reason": "triage: State-funded community supervision program for youth; writer checks services",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1429": {
+  "decision": "skip",
+  "reason": "triage: Check register",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1431": {
+  "decision": "skip",
+  "reason": "triage: Art loan agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1432": {
+  "decision": "skip",
+  "reason": "triage: Art loan agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1433": {
+  "decision": "skip",
+  "reason": "triage: Right-of-way map recording",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1434": {
+  "decision": "skip",
+  "reason": "triage: Developer proportionate share payment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1435": {
+  "decision": "skip",
+  "reason": "triage: Advisory council housekeeping",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1436": {
+  "decision": "skip",
+  "reason": "triage: Small nonprofit grant, service not shown",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1437": {
+  "decision": "skip",
+  "reason": "triage: Demolition liens",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1438": {
+  "decision": "skip",
+  "reason": "triage: HOA beautification grants",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1439": {
+  "decision": "skip",
+  "reason": "triage: Lot cleaning liens",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1440": {
+  "decision": "promising",
+  "reason": "triage: Funded nonprofit home repairs, small",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1441": {
+  "decision": "skip",
+  "reason": "triage: Small scattered nonprofit safety grants",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1442": {
+  "decision": "skip",
+  "reason": "triage: Small HOA grants",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1444": {
+  "decision": "promising",
+  "reason": "triage: Funded veteran entrepreneur program; writer checks services",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1445": {
+  "decision": "skip",
+  "reason": "triage: Grant purpose not shown",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1446": {
+  "decision": "skip",
+  "reason": "triage: Company facility permit renewal",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1447": {
+  "decision": "skip",
+  "reason": "triage: Business development grant",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1448": {
+  "decision": "skip",
+  "reason": "triage: Business support grant, mainly aids businesses",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1449": {
+  "decision": "skip",
+  "reason": "triage: Business support grant",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1450": {
+  "decision": "skip",
+  "reason": "triage: Advisory council housekeeping",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1453": {
+  "decision": "skip",
+  "reason": "triage: Administrative permit authority",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1454": {
+  "decision": "skip",
+  "reason": "triage: Advisory board housekeeping",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1456": {
+  "decision": "skip",
+  "reason": "triage: Small forfeiture fund donations",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1458": {
+  "decision": "skip",
+  "reason": "triage: Budget amendments",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1459": {
+  "decision": "skip",
+  "reason": "triage: Budget transfers",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1460": {
+  "decision": "skip",
+  "reason": "triage: Capital plan amendment, procedural",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1463": {
+  "decision": "skip",
+  "reason": "triage: Redevelopment agency sunset extension",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1464": {
+  "decision": "skip",
+  "reason": "triage: Redevelopment agency sunset extension",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1466": {
+  "decision": "skip",
+  "reason": "triage: Company wastewater monitoring agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1467": {
+  "decision": "skip",
+  "reason": "triage: Car wash wastewater monitoring agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1468": {
+  "decision": "skip",
+  "reason": "triage: Utility relocation agreement for road work",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1469": {
+  "decision": "skip",
+  "reason": "triage: Utility work agreement between governments for a road project",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1471": {
+  "decision": "skip",
+  "reason": "triage: Utility work agreement between governments",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1472": {
+  "decision": "skip",
+  "reason": "triage: Small commercial water conservation funding",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1473": {
+  "decision": "skip",
+  "reason": "triage: Infrastructure transfer between utilities",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1474": {
+  "decision": "skip",
+  "reason": "triage: Amendment to intergovernmental water supply agreement",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1475": {
+  "decision": "skip",
+  "reason": "triage: Developer wastewater charge agreement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1476": {
+  "decision": "skip",
+  "reason": "triage: Business certification agreement, administrative",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1477": {
+  "decision": "skip",
+  "reason": "triage: Developer letter of credit",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1478": {
+  "decision": "skip",
+  "reason": "triage: Policy for a potential acquisition",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1480": {
+  "decision": "skip",
+  "reason": "triage: Board name and membership changes",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "orange-county-fl-26-1486": {
+  "decision": "skip",
+  "reason": "triage: Only a potential park donation",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "virginia-beach-council-51912937-j-1": {
+  "decision": "skip",
+  "reason": "triage: Procedural emergency declaration confirmation",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-122": {
+  "decision": "skip",
+  "reason": "triage: Administrative plan modification",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-133": {
+  "decision": "skip",
+  "reason": "The Nov. 18, 2026 minutes only authorize a 2026–2029 labor agreement with ATU Local 1005. The terms that would make it an entry (raises, longevity pay, benefits) appear only in compressed Met Council PDFs I couldn't read, and no news or press release confirms them, so I can't verify the core claim.",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-140": {
+  "decision": "promising",
+  "reason": "triage: Renews university transit passes for students and staff",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-181": {
+  "decision": "promising",
+  "reason": "triage: $4.6M federal operating money for two express bus routes",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-185": {
+  "decision": "skip",
+  "reason": "triage: Corridor plan adjustment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-190": {
+  "decision": "skip",
+  "reason": "triage: Intergovernmental funding agreement, effect unclear",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-191": {
+  "decision": "promising",
+  "reason": "triage: $22M funded sewer interceptor rehabilitation",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-193": {
+  "decision": "skip",
+  "reason": "triage: Consultant contract amendment",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-194": {
+  "decision": "skip",
+  "reason": "triage: Long-range plan amendment",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-200": {
+  "decision": "skip",
+  "reason": "triage: Bond defeasance",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-202-sw": {
+  "decision": "skip",
+  "reason": "triage: Comprehensive plan review",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-204": {
+  "decision": "skip",
+  "reason": "triage: Fee increase on industrial dischargers",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-207": {
+  "decision": "skip",
+  "reason": "triage: Framework endorsement",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-213": {
+  "decision": "skip",
+  "reason": "triage: Fare changes with no stated benefit",
+  "impact": 2,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-215-sw": {
+  "decision": "skip",
+  "reason": "This vote carries out a conversion that federal law already requires: the Continuing Appropriations and Extensions Act, 2027 and HUD Notice PIH 2026-25 convert all leased Emergency Housing Voucher households to Tenant Protection Vouchers by Dec. 31, 2026, so the families keep their help because of Congress, not this local step (the second part is only an operating amendment to a joint-powers agreement), and I also couldn't open the minutes PDF or the business item to confirm local details like the number of households.",
+  "impact": 3,
+  "date": "2026-12-03"
+ },
+ "twin-cities-council-3963af51-7d53-40bd-a7d6-d03db9d27b3b-2026-216": {
+  "decision": "skip",
+  "reason": "triage: Advertising contract",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-excused-councilman-smigiel-from-the-council-meeting": {
+  "decision": "skip",
+  "reason": "triage: Procedural",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50557": {
+  "decision": "skip",
+  "reason": "triage: Property sale to individuals",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50558": {
+  "decision": "skip",
+  "reason": "triage: Property sale to individuals",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50559": {
+  "decision": "skip",
+  "reason": "triage: Property sale to individuals",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50560": {
+  "decision": "skip",
+  "reason": "triage: Property sales to individuals",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50561": {
+  "decision": "skip",
+  "reason": "triage: Admissions tax cut, payment source not shown, mainly businesses",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50562": {
+  "decision": "skip",
+  "reason": "triage: Tax refund to one business",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50563": {
+  "decision": "skip",
+  "reason": "triage: Vacation rental permit",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50564": {
+  "decision": "skip",
+  "reason": "triage: Drive-through permit",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50565": {
+  "decision": "skip",
+  "reason": "triage: Rental permit",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50566": {
+  "decision": "skip",
+  "reason": "triage: Vacation rental permit",
+  "impact": 1,
+  "date": "2026-12-03"
+ },
+ "norfolk-council-1329-ordinance-no-50567": {
+  "decision": "skip",
+  "reason": "triage: Banquet hall permit",
+  "impact": 1,
+  "date": "2026-12-03"
  }
 }

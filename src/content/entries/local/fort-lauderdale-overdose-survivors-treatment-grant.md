@@ -71,9 +71,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the $344,988 grant, June 2 approval and 5–0 vote against Fort Lauderdale’s official records. The August briefing supports the program description and continued operation; no later rollback or cancellation was found.
+  notes: Confirmed the $344,988 grant, June 2 approval and unanimous five-member vote against Fort Lauderdale’s official records. The Aug. 18 briefing supports the program description and continued operation; no later cancellation or rollback was found.
 source_key: fort-lauderdale-26-0084
 ---
 

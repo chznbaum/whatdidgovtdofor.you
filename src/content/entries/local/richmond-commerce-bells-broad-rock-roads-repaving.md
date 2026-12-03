@@ -25,6 +25,12 @@ credit:
   - official: levar-stoney
     role: proposed
     note: Patron of the ordinance authorizing project administration agreements for all four paving projects
+  - official: shep-miller
+    role: issued
+    note: Chaired the Commonwealth Transportation Board when it approved the FY2025–2030 program containing the four projects
+  - official: commonwealth-transportation-board
+    role: voted-yes
+    note: Unanimously approved the FY2025–2030 allocations containing the four projects on June 18, 2024
   - official: danny-avula
     role: proposed
     note: Patron of the ordinance, which his administration sent to City Council to accept the VDOT money
@@ -71,6 +77,10 @@ sources:
     publisher: Richmond City Council (Legistar)
     url: https://richmondva.legistar.com/LegislationDetail.aspx?GUID=59EC0568-7A9B-4B94-8BDD-B2696A48467F&ID=7048021
     date: 2025-01-13
+  - title: Commonwealth Transportation Board action meeting minutes, June 18, 2024
+    publisher: Commonwealth Transportation Board
+    url: https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2024/june/Minutes_CTB_Action_Meeting_June_2024.pdf
+    date: 2024-06-18
   - title: Roll call on ORD. 2025-141, June 23, 2025
     publisher: Richmond City Council (Legistar)
     url: https://webapi.legistar.com/v1/richmondva/eventitems/240471/votes
@@ -88,14 +98,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: corrected
-  notes: Confirmed the funding, scope, ordinance date, vote, and latest documented procurement status. Added the prior mayor whose administration initiated the same four projects.
+  notes: Confirmed the ordinance, funding, scope, city vote, and latest documented procurement status. Added the state transportation board chair and board responsible for approving the project funding.
 source_key: richmond-ord-2025-141
 ---
 
 The funded work covers milling and resurfacing four worn stretches of road in South Richmond and upgrading their curb ramps to meet ADA standards. Two stretches are on Commerce Road south of Walmsley Boulevard. The others are Bells Road from Lynhaven Avenue to Commerce Road, and Broad Rock Boulevard from Pompey Springs Road to Deloak Avenue. You don't have to apply for anything: the city does the work.
 
-The money comes from the Virginia Department of Transportation's Primary Extension paving program. The program repaves state and U.S. routes that run through cities, ranking them by how badly the pavement has worn. Richmond applied in December 2023 under Mayor Levar Stoney, and the Commonwealth Transportation Board approved $1,526,088 for the four stretches in June 2024. After $140,188 in VDOT administrative costs, $1,385,900 goes to the city to cover construction, and the state reimburses all of it.
+The money comes from the Virginia Department of Transportation's Primary Extension paving program. The program repaves state and U.S. routes that run through cities, ranking them by how badly the pavement has worn. Richmond applied in December 2023 under Mayor Levar Stoney. In June 2024, the Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, approved $1,526,088 for the four stretches. After $140,188 in VDOT administrative costs, $1,385,900 goes to the city to cover construction, and the state reimburses all of it.
 
 Stoney was the patron of the ordinance authorizing agreements for the four paving projects. After Mayor Danny Avula took office, his administration brought the ordinance to accept the money and add it to the Department of Public Works' Complete Streets budget. City Council adopted it 8-0 on its consent agenda on June 23, 2025.

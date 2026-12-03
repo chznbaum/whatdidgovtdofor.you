@@ -17,7 +17,7 @@ impact:
     label: tax-increment money added for sidewalk on Cleveland Avenue near Montreal
 status:
   state: phasing-in
-  as_of: 2026-05-26
+  as_of: 2026-12-03
   note: The council funded planned construction on May 20, 2026, and the mayor signed the resolution on May 26. The cited record does not provide a completion date, and no newer city source located in this check confirmed completion.
   source: https://stpaul.legistar.com/LegislationDetail.aspx?GUID=26DB7BA6-2A59-4505-A726-AE9AEC54B38A&ID=8027138&Options=&Search=
 credit:
@@ -51,9 +51,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
-  verdict: pass
-  notes: Confirmed the $600,000 TIF funding, Cleveland Avenue location, unanimous council approval, sponsor, mayoral signature, and transportation context. No newer city record confirmed completion or cancellation.
+    date: 2026-12-03
+  verdict: corrected
+  notes: Confirmed the resolution text, $600,000 TIF funding, location, sponsor, 7–0 vote, mayoral signature, and sidewalk-gap context. Updated the status check through Dec. 3, 2026; no completion or cancellation source was found.
 source_key: saint-paul-res-ph-26-108
 ---
 

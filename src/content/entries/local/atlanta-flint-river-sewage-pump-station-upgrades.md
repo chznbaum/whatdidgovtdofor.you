@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the appropriation, project scope and figures, Dustin Hillis’s committee role, and the 13–0 vote against the council records and [GEFA plan](https://gefa.georgia.gov/document/document/2025-supplemental-and-base-cwsrf-iup/download). Searches through Dec. 2 found no completion, cancellation, or funding reversal.
+  notes: Confirmed the appropriation, scope, figures, committee credit, and 13–0 roll call against the [council minutes](https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4108&Inline=True), [GEFA plan](https://gefa.georgia.gov/document/document/2025-supplemental-and-base-cwsrf-iup/download), and contemporaneous coverage. Searches through Dec. 3 found no completion, cancellation, or funding reversal.
 source_key: atlanta-council-4108-26-o-1413
 ---
 
