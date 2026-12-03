@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the project scope, funding, cost, Mark Bogen’s role, and both separately recorded 9–0 votes against Broward County’s official record. The September 14 bid deadline remains the newest published status evidence found; no later award, cancellation, or funding loss was found through December 2.
+  notes: Confirmed the project scope, funding math, detailed improvements, both 9–0 votes, Mark Bogen’s role and party, and the September bid milestone. No later award, cancellation, funding loss, or other status change was found through December 3, 2026.
 source_key: broward-county-26-038
 ---
 

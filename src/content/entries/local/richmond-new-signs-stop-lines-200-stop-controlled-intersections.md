@@ -24,7 +24,7 @@ status:
   source: https://rva.gov/press-releases-and-announcements/news/city-richmond-continues-commitment-vision-zero
 credit:
   - official: levar-stoney
-    role: sponsored
+    role: proposed
     note: Mayor; patron of the ordinance
   - official: richmond-city-council
     role: voted-yes
@@ -51,9 +51,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: corrected
-  notes: Confirmed the ordinance, patron, grant terms, project scope, adoption date, and continuing rollout against Richmond and Legistar records. Tightened the beneficiaries field to match the source and the guide’s one-sentence requirement.
+  notes: Confirmed the ordinance, project scope, federal funding terms, adoption, beneficiaries, and continuing rollout. Corrected the mayor’s credit role to match the guide’s rule for executive-led actions.
 source_key: richmond-ord-2024-290
 ---
 

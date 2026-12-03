@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the project terms, sponsors, unanimous vote, deadlines, sale authorization, fund split, and contractor requirement against Newark’s legislation and final meeting record. No later official action changing the project’s status was located as of Dec. 2, 2026.
+  notes: Confirmed the project terms, sponsors, 9–0 vote, deadlines, sale terms, fund split, and contractor requirement. A current property record still lists the City of Newark as owner, and no later official action changing the project’s status was found as of Dec. 3, 2026.
 source_key: newark-26-0849
 ---
 

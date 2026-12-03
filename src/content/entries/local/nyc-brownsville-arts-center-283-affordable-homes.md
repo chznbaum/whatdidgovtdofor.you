@@ -124,9 +124,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the housing count, income limits, funding, land-use approvals, credits, application route, and construction status against primary records. No corrections are needed.
+  notes: Confirmed the housing count, affordability tiers, funding, credits, Council approvals, application route, and current construction status against the cited primary records. No corrections are needed.
 source_key: nyc-mayor-2025-09-most-pro-housing-administration-in-city-history-mayor-adams-gi
 ---
 

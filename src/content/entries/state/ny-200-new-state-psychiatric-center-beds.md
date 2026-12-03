@@ -70,9 +70,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
+    date: 2026-12-03
   verdict: pass
-  notes: Confirmed the funding, bed counts, locations, beneficiaries, enactment date, and credits against official New York records. Later 2026 procurement records still showed the Creedmoor expansion under development, with no rollback or cancellation found.
+  notes: Confirmed the funding, bed counts and breakdown, locations, beneficiaries, enactment date, credits, and current rollout against official New York records. Late-2026 procurement records confirm that Creedmoor construction remains underway, with no repeal, cancellation, or funding cut found.
 source_key: ny-gov-governor-hochul-announces-key-mental-health-investments-all-new-yorkers-part-fy-2025-budget
 ---
 

@@ -22,9 +22,9 @@ impact:
     label: sewage and stormwater the underground tank will hold during storms
 status:
   state: phasing-in
-  as_of: 2026-08-05
-  note: The executed grant agreement allows eligible project costs through June 30, 2030. As of Aug. 5, 2026, bidding had closed but the design-build contract had not been awarded; the procurement listing showed construction starting in February 2027. The city's latest completion estimate was December 2029. No newer public status was found.
-  source: https://projects.constructconnect.com/details/7425693-rfp-d-b-canoe-run-park-storage-tank-project&find_loc=virginia-23225
+  as_of: 2026-11-30
+  note: A Nov. 30, 2026 report confirmed that the $100 million grant remained in place and could reimburse only Canoe Run Park Storage Tank costs. The latest project-specific procurement status found, dated Aug. 5, said bidding had closed but the design-build contract had not been awarded; the listing projected construction beginning in February 2027. The grant schedule estimates completion in December 2029 and allows project work through June 30, 2030.
+  source: https://www.undergroundinfrastructure.com/news/2026/november/richmond-seeks-350-million-in-additional-state-grants-for-cso-disinfection-project
 credit:
   - official: glenn-youngkin
     role: proposed
@@ -64,14 +64,14 @@ sources:
     publisher: WTVR CBS 6
     url: https://www.wtvr.com/news/local-news/richmond-james-river-sewage-project-july-9-2025
     date: 2025-07-09
-  - title: State could fund Richmond sewer project at half the requested $100 million
-    publisher: WVTF / Radio IQ
-    url: https://www.wvtf.org/news/2026-03-09/state-could-fund-richmond-sewer-project-at-half-the-requested-100-million
-    date: 2026-03-09
   - title: RFP for Canoe Run Park Storage Tank project
     publisher: ConstructConnect
     url: https://projects.constructconnect.com/details/7425693-rfp-d-b-canoe-run-park-storage-tank-project&find_loc=virginia-23225
     date: 2026-08-05
+  - title: Richmond seeks $350 million in additional state grants for CSO disinfection project
+    publisher: Underground Infrastructure
+    url: https://www.undergroundinfrastructure.com/news/2026/november/richmond-seeks-350-million-in-additional-state-grants-for-cso-disinfection-project
+    date: 2026-11-30
 featured: false
 verification:
   writer:
@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
-  verdict: pass
-  notes: Confirmed the ordinance, 9–0 council adoption, executed $100 million grant, project figures, funding history, credited roles, and 2035 deadline. Current reporting confirms the Canoe Run grant remains in place, with no public evidence of a rollback or later contract award.
+    date: 2026-12-03
+  verdict: corrected
+  notes: Confirmed the ordinance, grant agreement, project figures, funding history, credited roles, council vote, and statutory deadline. Updated the status with November 2026 reporting and removed a source about a separate funding request.
 source_key: richmond-ord-2025-223
 ---
 

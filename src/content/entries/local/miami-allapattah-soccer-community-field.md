@@ -1,10 +1,10 @@
 ---
 title: An Allapattah soccer pitch is planned for a long-neglected site
-dek: Miami approved up to $500,000 in May 2026, then authorized a design-and-construction contract in June for one pitch at 850 and 920 NW 23rd Street. The properties had sat mostly unused for decades.
+dek: Miami approved up to $500,000 in May 2026, then authorized the city manager in June to negotiate and execute a design-and-construction contract for one pitch at 850 and 920 NW 23rd Street. The properties had sat mostly unused for decades.
 level: local
 jurisdiction: miami
 action:
-  type: budget
+  type: grant
   name: Allocation of Miami for Everyone District 1 funds to Miami Bethany Community Services, Inc.
   identifier: R-26-0235
   date: 2026-05-28
@@ -73,14 +73,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-02
-  verdict: pass
-  notes: Confirmed the funding, one-pitch follow-up authorization, beneficiaries, sponsorship, 5–0 vote, and latest documented status against the cited records and later searches. No later evidence showed the permanent pitch completed, cancelled, or defunded.
+    date: 2026-12-03
+  verdict: corrected
+  notes: Confirmed the funding, one-pitch follow-up, sponsorship, unanimous vote, beneficiaries, and latest documented status. Corrected the action classification and wording that overstated what the 2024 and June resolutions directly authorized.
 source_key: miami-council-3574-r-26-0235
 ---
 
-The city-owned properties at 850 and 920 NW 23rd Street in Allapattah are the planned site of a soccer pitch. Miami’s May 28 funding resolution described two small-sided fields, but the commission’s June 11 design-and-construction authorization covered one pitch. Miami-Dade County transferred the land to the city in 1980 on condition that it be used for sports or recreation. Instead, it sat mostly unused for decades and drew dumping and encampments. Miami authorized up to $500,000 for the project.
+The city-owned properties at 850 and 920 NW 23rd Street in Allapattah are the planned site of a soccer pitch. Miami’s May 28 funding resolution described two small-sided fields, but the commission’s June 11 resolution authorized the city manager to negotiate and execute a contract for one pitch. Miami-Dade County transferred the land to the city in 1980 on condition that it be used for sports or recreation. Instead, it sat mostly unused for decades and drew dumping and encampments. Miami authorized up to $500,000 for the project.
 
-The city authorized the money for Miami Bethany Community Services, an Allapattah nonprofit that has run food, youth sports and housing help for low-income families for more than 30 years. In 2024 the commission approved a revocable license for the group to use the site, and volunteers later hauled away truckloads of trash. The plans include free youth sports programs for ages 7 to 21. The latest available record authorizes construction but does not confirm that the permanent pitch opened.
+The city authorized the money for Miami Bethany Community Services, an Allapattah nonprofit that has run food, youth sports and housing help for low-income families for more than 30 years. In 2024 the commission authorized the city manager to negotiate and execute a revocable license for the group to use the site, and volunteers later hauled away truckloads of trash. The plans include free youth sports programs for ages 7 to 21. The latest available record authorizes negotiation and execution of the construction contract but does not confirm that the permanent pitch opened.
 
 District 1 Commissioner Miguel Angel Gabela sponsored the May funding resolution and directed the money from his district’s share of the Miami for Everyone program. The City Commission approved it 5-0 on May 28, 2026, and Mayor Eileen Higgins signed it. Under the June construction authorization, the nonprofit must use licensed Florida contractors and cover costs above the city’s $500,000 share.
