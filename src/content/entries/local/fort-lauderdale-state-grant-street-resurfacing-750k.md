@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
+    date: 2026-12-04
   verdict: pass
-  notes: Confirmed the $750,000 appropriation and grant, Sunset scope, sponsors, budget enactment, 5-0 city approval, and current status through Dec. 3, 2026.
+  notes: Confirmed the $750,000 appropriation and grant, Sunset scope, sponsor roles, June 30 budget signing, 5-0 city approval, three-week estimate, and absence of a later completion record as of Dec. 4, 2026.
 source_key: fort-lauderdale-26-0456
 ---
 

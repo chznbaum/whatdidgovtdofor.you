@@ -1,11 +1,11 @@
 ---
 title: Up to 200 Richmond stop-sign intersections get new signs and stop lines
-dek: In December 2024, Richmond signed on to a federally funded VDOT safety project. It puts new regulatory and warning signs, stop lines and corner clearance markings at up to 200 stop-controlled intersections, and the city pays no match.
+dek: In December 2024, Richmond approved a VDOT safety agreement for new regulatory and warning signs, stop lines and corner clearance markings at up to 200 stop-controlled intersections. Federal and state safety funds cover the project, with no required city match.
 level: local
 jurisdiction: richmond
 action:
   type: ordinance
-  name: Ordinance No. 2024-290 (VDOT Standard Project Administration Agreement for stop-controlled intersection signs and markings)
+  name: Ordinance No. 2024-290
   identifier: ORD. 2024-290
   date: 2024-12-09
 topics:
@@ -16,7 +16,7 @@ impact:
   - figure: Up to 200
     label: stop-controlled intersections set to get new signs and pavement markings
   - figure: $0
-    label: city match required; the safety grant is 100% federal money
+    label: city match required; federal and state safety funds cover the project
 status:
   state: phasing-in
   as_of: 2026-08-11
@@ -26,6 +26,15 @@ credit:
   - official: levar-stoney
     role: proposed
     note: Mayor; patron of the ordinance
+  - official: bobby-vincent-jr
+    role: proposed
+    note: Public Works director; led the department that secured the grant and pursued the agreement
+  - official: louise-lockett-gordon
+    role: championed
+    note: Chaired the commission that supported the city's application for this project
+  - official: richmond-safe-and-healthy-streets-commission
+    role: championed
+    note: Supported the city's Highway Safety Improvement Program application
   - official: richmond-city-council
     role: voted-yes
     note: Adopted the ordinance on Dec. 9, 2024
@@ -38,6 +47,17 @@ sources:
     publisher: City of Richmond Department of Public Works
     url: https://rva.gov/press-releases-and-announcements-public-works/news/city-awarded-8859934-virginia-highway-safety
     date: 2023-02-22
+  - title: FY 2025–2030 Six-Year Improvement Program, UPC 123018
+    publisher: Virginia Department of Transportation
+    url: https://syip.virginiadot.org/reports/305/FY25-FINAL.pdf#page=500
+    date: 2024-06-18
+  - title: Richmond Safe and Healthy Streets Commission annual report 2024
+    publisher: Richmond Safe and Healthy Streets Commission
+    url: https://www.rva.gov/sites/default/files/2025-02/Safe%20and%20Healthy%20Streets%20Commission.pdf
+  - title: High visibility crosswalks installed at various intersections in the Fan
+    publisher: City of Richmond Department of Public Works
+    url: https://www.rva.gov/sites/default/files/2019-09/press20190604.pdf
+    date: 2019-06-04
   - title: City of Richmond continues commitment to Vision Zero
     publisher: City of Richmond
     url: https://rva.gov/press-releases-and-announcements/news/city-richmond-continues-commitment-vision-zero
@@ -51,14 +71,16 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
+    date: 2026-12-04
   verdict: corrected
-  notes: Confirmed the ordinance, project scope, federal funding terms, adoption, beneficiaries, and continuing rollout. Corrected the mayor’s credit role to match the guide’s rule for executive-led actions.
+  notes: Confirmed the ordinance, scope, adoption, zero city match, and continuing rollout. Corrected the funding description and added the agency and commission leaders whom the sources identify with developing and securing the project.
 source_key: richmond-ord-2024-290
 ---
 
 Richmond is putting new signs and paint at up to 200 intersections that are controlled by stop signs. Each one is set to get new regulatory and warning signs, freshly marked stop lines, and corner clearance marks. Corner clearance marks keep parked cars back from the corner so drivers and people crossing can see each other. You don't need to do anything to benefit. The work happens on city streets, and the city chose locations on its High Injury Street Network, in pedestrian safety corridors, or in underserved neighborhoods.
 
-The money comes from Virginia's Highway Safety Improvement Program, a federal grant the city's Department of Public Works won in early 2023. The grant is 100% federal, so Richmond pays no matching funds. The award was set for the fiscal year starting July 1, 2024. Before the money could flow, the city had to sign an agreement with the Virginia Department of Transportation, which runs the program.
+The money comes through Virginia's Highway Safety Improvement Program. VDOT's final six-year program allocated both federal and state safety funds to the stop-controlled-intersection project, with no required local match from Richmond. Funding began in fiscal year 2025, which started July 1, 2024. To use the money, the city had to approve an agreement with VDOT, which oversees the program.
 
-Mayor Levar Stoney was the patron of the ordinance that approved the agreement. The City Council's land use and transportation committee recommended it, and the full council adopted it on Dec. 9, 2024. In August 2026, the city's new Department of Transportation said the first phase of its intersection safety work would start that fall. Its project map then listed 186 stop-controlled intersections.
+Mayor Levar Stoney was the patron of the ordinance that approved the agreement. Public Works Director Bobby Vincent Jr. led the department when it secured the grant. The city also thanked the Safe and Healthy Streets Commission, chaired by Louise Lockett Gordon, for helping seek funding. The City Council's land use and transportation committee recommended the ordinance, and the full council adopted it on Dec. 9, 2024.
+
+In August 2026, the city's new Department of Transportation said the first phase of its intersection safety work was scheduled to start that fall. Its project map then listed 186 stop-controlled intersections.

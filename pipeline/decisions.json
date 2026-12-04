@@ -209636,5 +209636,1368 @@
   "reason": "triage: Banquet hall permit",
   "impact": 1,
   "date": "2026-12-03"
+ },
+ "suffolk-council-3857": {
+  "decision": "skip",
+  "reason": "split into 5 approved actions",
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01": {
+  "decision": "skip",
+  "reason": "split into 48 approved actions",
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620": {
+  "decision": "skip",
+  "reason": "split into 61 approved actions",
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1464": {
+  "decision": "skip",
+  "reason": "triage: Routine meter reading contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1471": {
+  "decision": "skip",
+  "reason": "triage: Routine parts purchase",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1476": {
+  "decision": "skip",
+  "reason": "triage: Grant application, not yet awarded",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1477": {
+  "decision": "skip",
+  "reason": "triage: Financial report and budget housekeeping",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1482": {
+  "decision": "skip",
+  "reason": "triage: Speed zone list update, no stated change",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1493": {
+  "decision": "skip",
+  "reason": "triage: Fee-funded court payment vendor renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1494": {
+  "decision": "skip",
+  "reason": "triage: Ammunition purchase",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1495": {
+  "decision": "skip",
+  "reason": "triage: Probation vendor paid by probationer fees",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1496": {
+  "decision": "skip",
+  "reason": "triage: Intergovernmental agreement amendment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1499": {
+  "decision": "skip",
+  "reason": "triage: Lab supplies purchase",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1500": {
+  "decision": "skip",
+  "reason": "triage: Valve vendor renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1501": {
+  "decision": "skip",
+  "reason": "triage: Routine landfill disposal contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1505": {
+  "decision": "skip",
+  "reason": "triage: Government computer purchases",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1506": {
+  "decision": "skip",
+  "reason": "triage: Internal software maintenance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1507": {
+  "decision": "skip",
+  "reason": "triage: Government server purchases",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1508": {
+  "decision": "skip",
+  "reason": "triage: Equipment vendor renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1509": {
+  "decision": "skip",
+  "reason": "triage: Routine traffic counting",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1510": {
+  "decision": "skip",
+  "reason": "triage: Internal leadership training",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1511": {
+  "decision": "skip",
+  "reason": "triage: Internal hiring exams",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1512": {
+  "decision": "skip",
+  "reason": "triage: Equipment vendor renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1513": {
+  "decision": "skip",
+  "reason": "triage: Ambulance billing vendor",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1514": {
+  "decision": "skip",
+  "reason": "triage: Routine plumbing contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1543": {
+  "decision": "skip",
+  "reason": "triage: Three-month interpreter contract renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1544": {
+  "decision": "skip",
+  "reason": "triage: Planning and demonstration study",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1550": {
+  "decision": "skip",
+  "reason": "triage: Audit services",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1551": {
+  "decision": "skip",
+  "reason": "triage: Utility encroachment agreement",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1555": {
+  "decision": "skip",
+  "reason": "triage: Armored courier contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1556": {
+  "decision": "skip",
+  "reason": "triage: Routine pressure washing",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1560": {
+  "decision": "skip",
+  "reason": "triage: Meeting schedule changes",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1565": {
+  "decision": "skip",
+  "reason": "I confirmed the $13.35 million award from the minutes record, but none of the county's bid documents or the master plan would open, so I can't verify what phase II of Vines Park actually builds.",
+  "impact": 3,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1566": {
+  "decision": "skip",
+  "reason": "triage: Minor change order",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1567": {
+  "decision": "skip",
+  "reason": "triage: Routine electrical maintenance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1568": {
+  "decision": "skip",
+  "reason": "triage: Routine facilities maintenance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1569": {
+  "decision": "skip",
+  "reason": "triage: Change order on existing park construction",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1571": {
+  "decision": "drafted",
+  "reason": "On Dec. 1, 2026, Gwinnett's commissioners voted 5-0 to award a contract of up to $8.53 million, paid from SPLOST sales tax, to rebuild Fire Station 14 in Buford, which the county says is at the end of its useful life.",
+  "file": "src/content/entries/local/gwinnett-county-buford-fire-station-14-rebuild.md",
+  "impact": 3,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1578": {
+  "decision": "skip",
+  "reason": "triage: Routine on-call electrical extension",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1600": {
+  "decision": "skip",
+  "reason": "triage: Tax software maintenance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "orange-county-fl-26-1387": {
+  "decision": "skip",
+  "reason": "triage: Redevelopment tax increment plan change",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "orange-county-fl-26-1388": {
+  "decision": "skip",
+  "reason": "triage: Trust fund tax increment mechanics",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "orange-county-fl-26-1413": {
+  "decision": "skip",
+  "reason": "triage: Redevelopment area boundary and fund calculations",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1615": {
+  "decision": "promising",
+  "reason": "triage: Approved union contract for fire supervisors; writer checks raises",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1745": {
+  "decision": "skip",
+  "reason": "triage: Utility budget, no specific gain shown",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1859": {
+  "decision": "skip",
+  "reason": "triage: Charter procedure review",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1866": {
+  "decision": "skip",
+  "reason": "triage: Property boarding cost assessments",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1920": {
+  "decision": "skip",
+  "reason": "triage: Only authorizes a grant application",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1931": {
+  "decision": "skip",
+  "reason": "triage: Liquor license ownership change",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1932": {
+  "decision": "skip",
+  "reason": "triage: Liquor license ownership change",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1936": {
+  "decision": "skip",
+  "reason": "triage: Vacant building fee assessments",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1942": {
+  "decision": "skip",
+  "reason": "triage: Tax levy, no direct gain shown",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1947": {
+  "decision": "skip",
+  "reason": "triage: Waives project labor agreement",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1954": {
+  "decision": "skip",
+  "reason": "triage: Grant application for business outreach",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1957": {
+  "decision": "skip",
+  "reason": "triage: Liquor license approval",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1959": {
+  "decision": "skip",
+  "reason": "triage: Single employee transfer agreement",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1960": {
+  "decision": "skip",
+  "reason": "triage: Omnibus budget, no specific action named",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1961": {
+  "decision": "skip",
+  "reason": "triage: Convention authority budget",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1963": {
+  "decision": "skip",
+  "reason": "triage: Routine library agency budget",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-26-1970": {
+  "decision": "skip",
+  "reason": "triage: HRA budget and levy",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-ph-26-278": {
+  "decision": "skip",
+  "reason": "triage: Sets water charges",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-ph-26-279": {
+  "decision": "skip",
+  "reason": "triage: Water fee code consolidation",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-ph-26-296": {
+  "decision": "skip",
+  "reason": "triage: Sets sewer rates",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-ph-26-297": {
+  "decision": "skip",
+  "reason": "triage: Sets solid waste fees",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-ph-26-298": {
+  "decision": "skip",
+  "reason": "triage: Recycling fees and grant application",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-ph-26-321": {
+  "decision": "skip",
+  "reason": "triage: Business subsidy for restaurant expansion",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-res-ph-26-332": {
+  "decision": "skip",
+  "reason": "triage: Five-year plan, preliminary bond approval",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "suffolk-council-3857-appropriated-capital-projects-fund-balance-money-to-acquire-": {
+  "decision": "skip",
+  "reason": "triage: Unspecified property acquisition",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "suffolk-council-3857-canceled-the-january-6-2027-city-council-meeting": {
+  "decision": "skip",
+  "reason": "triage: Procedural",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "suffolk-council-3857-rzn2026-003": {
+  "decision": "skip",
+  "reason": "triage: Logistics center rezoning conditions",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "suffolk-council-3857-scheduled-the-oath-of-office-ceremony-and-reorganizational-m": {
+  "decision": "skip",
+  "reason": "triage: Procedural",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "suffolk-council-3857-transferred-funds-from-the-school-administration-office-proj": {
+  "decision": "skip",
+  "reason": "This is a routine consent-agenda move of capital money from one school project (the School Administration Office) to another (the already-planned Elephant's Fork Elementary replacement), and I couldn't verify the amount, what it pays for, or whether it changes the project, because the agenda PDF wouldn't parse and local coverage blocked fetching.",
+  "impact": 3,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1317": {
+  "decision": "skip",
+  "reason": "triage: Jail systems maintenance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1374": {
+  "decision": "skip",
+  "reason": "triage: Routine odor and corrosion contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1417": {
+  "decision": "skip",
+  "reason": "triage: Small emergency supplies grant",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1429": {
+  "decision": "skip",
+  "reason": "triage: Police landscaping",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1440": {
+  "decision": "skip",
+  "reason": "triage: Fire software subscription",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1454": {
+  "decision": "skip",
+  "reason": "triage: Vehicle telematics",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1457": {
+  "decision": "skip",
+  "reason": "triage: Routine water plant parts purchase",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1458": {
+  "decision": "promising",
+  "reason": "triage: Renews PTSD program; writer checks who is covered",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1460": {
+  "decision": "skip",
+  "reason": "triage: IT maintenance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1462": {
+  "decision": "skip",
+  "reason": "triage: Intergovernmental radio agreement",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "gwinnett-county-council-2026-12-01-2026-1463": {
+  "decision": "skip",
+  "reason": "triage: Software licensing",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "us-fr-2026-24609": {
+  "decision": "drafted",
+  "reason": "EPA's final rule sets enforceable federal human health limits for 68 toxic pollutants in Florida's surface waters, replacing criteria that rest on a 1992 fish-eating assumption. The limits will be enforced through discharge permits and impaired-water listings, and the cost falls on dischargers.",
+  "file": "src/content/entries/federal/epa-florida-toxic-pollutant-limits-fish.md",
+  "impact": 3,
+  "date": "2026-12-04"
+ },
+ "henrico-news-183067": {
+  "decision": "skip",
+  "reason": "triage: Event announcement",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "minneapolis-lims-2026-01291-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Staff research directive only",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "norfolk-news-10668": {
+  "decision": "skip",
+  "reason": "triage: Award nomination",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "nyc-mayor-2026-12-el-alcalde-mamdani-presenta-open-for-production-para-convertir": {
+  "decision": "skip",
+  "reason": "triage: Film industry plan, Spanish duplicate",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-delivers-seven-miles-of-porous-pavement-to-protect": {
+  "decision": "drafted",
+  "reason": "The city finished a $50 million stormwater project: seven miles of porous pavement in Brooklyn parking lanes that cut flooding and sewage overflows in Borough Park and Sunset Park.",
+  "file": "src/content/entries/local/nyc-borough-park-sunset-park-porous-pavement.md",
+  "impact": 3,
+  "date": "2026-12-04"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-puts-city-owned-landmarks-to-work-unlocking-reven": {
+  "decision": "skip",
+  "reason": "triage: Revenue initiative; no clear enacted benefit",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-unveils-open-for-production-to-make-nyc-the-film": {
+  "decision": "skip",
+  "reason": "triage: Film industry plan",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-unveils-plan-to-make-basement-apartments-safer-and": {
+  "decision": "skip",
+  "reason": "triage: Plan, not enacted",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "savannah-news-3436": {
+  "decision": "skip",
+  "reason": "triage: Status update",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "savannah-news-3437": {
+  "decision": "skip",
+  "reason": "triage: Event and training announcement",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "suffolk-news-public-utilities": {
+  "decision": "skip",
+  "reason": "triage: Informational presentation",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0819": {
+  "decision": "skip",
+  "reason": "triage: Previously held; no approval shown",
+  "impact": 3,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0822": {
+  "decision": "skip",
+  "reason": "triage: Pension board membership",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0823": {
+  "decision": "skip",
+  "reason": "triage: Plan committee membership",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0849": {
+  "decision": "skip",
+  "reason": "triage: Internal IT maintenance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0850": {
+  "decision": "drafted",
+  "reason": "Fulton County renewed, for 2027, its paid network of mental health and addiction care. The network includes counseling in 67 schools, a 275-unit supportive housing program and care at the county jail, so people get services directly and there's no duplicate entry.",
+  "file": "src/content/entries/local/fulton-county-behavioral-health-network-2027.md",
+  "impact": 3,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0851": {
+  "decision": "skip",
+  "reason": "triage: Routine animal services renewal",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0852": {
+  "decision": "skip",
+  "reason": "triage: Pretrial monitoring contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0854": {
+  "decision": "skip",
+  "reason": "triage: Bill printing contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0855": {
+  "decision": "skip",
+  "reason": "triage: Purchasing procedure",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0856": {
+  "decision": "skip",
+  "reason": "triage: Janitorial contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0857": {
+  "decision": "skip",
+  "reason": "triage: Gas for county buildings",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0858": {
+  "decision": "skip",
+  "reason": "triage: Fleet tires",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0859": {
+  "decision": "skip",
+  "reason": "triage: Facility maintenance contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0860": {
+  "decision": "skip",
+  "reason": "triage: Facility maintenance contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0861": {
+  "decision": "skip",
+  "reason": "triage: IT services support",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0862": {
+  "decision": "skip",
+  "reason": "triage: IT services spending increase",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0863": {
+  "decision": "skip",
+  "reason": "triage: Routine water meter purchase",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0864": {
+  "decision": "skip",
+  "reason": "triage: Routine on-call cleanup contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0865": {
+  "decision": "skip",
+  "reason": "triage: Temporary staffing increase",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0866": {
+  "decision": "promising",
+  "reason": "triage: Approved addiction medication treatment through Grady",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0868": {
+  "decision": "skip",
+  "reason": "triage: Officer recruitment services",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0869": {
+  "decision": "skip",
+  "reason": "triage: Routine firefighter equipment purchase",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0870": {
+  "decision": "skip",
+  "reason": "triage: Small three-month spending increase for legal help",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0871": {
+  "decision": "skip",
+  "reason": "triage: Food vendors for court programs",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "fulton-county-26-0872": {
+  "decision": "skip",
+  "reason": "triage: Donation acceptance; no approval shown",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "norfolk-news-10659": {
+  "decision": "skip",
+  "reason": "triage: Holiday event",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "norfolk-news-10660": {
+  "decision": "skip",
+  "reason": "triage: Holiday events",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "saint-paul-ord-26-58": {
+  "decision": "skip",
+  "reason": "triage: Zoning code technical cleanup",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0856-e": {
+  "decision": "skip",
+  "reason": "triage: Moves hospital care money to contingency account",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0857-e": {
+  "decision": "skip",
+  "reason": "triage: Infrastructure planning accelerator grant, government-facing",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0859-e": {
+  "decision": "skip",
+  "reason": "triage: Right-of-way closure for private requesters",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0860-e": {
+  "decision": "skip",
+  "reason": "triage: Drainage easement abandonment for developer",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0861-e": {
+  "decision": "skip",
+  "reason": "triage: Redevelopment trust fund accounting cleanup",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0862-e": {
+  "decision": "skip",
+  "reason": "triage: Accounting cleanup plus wayfinding signs",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0863-e": {
+  "decision": "promising",
+  "reason": "triage: Funded land purchase for a replacement park; writer checks what it replaces",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0864-e": {
+  "decision": "skip",
+  "reason": "triage: Drainage easement abandonment for developer",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0866-e": {
+  "decision": "promising",
+  "reason": "triage: Funded land purchase for Ribault flood resilience and parks project",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0868-e": {
+  "decision": "skip",
+  "reason": "triage: Litigation settlement with one person",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0871-a": {
+  "decision": "skip",
+  "reason": "triage: Commission appointment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0872-a": {
+  "decision": "skip",
+  "reason": "triage: Commission reappointment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0873-a": {
+  "decision": "skip",
+  "reason": "triage: Commission reappointment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0875-a": {
+  "decision": "skip",
+  "reason": "triage: Commission reappointment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0876-a": {
+  "decision": "promising",
+  "reason": "triage: Approved bonds to build income-capped housing (Leon Landing)",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0877-a": {
+  "decision": "promising",
+  "reason": "triage: Approved bonds to build income-capped housing (Tori Meadows)",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0878-a": {
+  "decision": "promising",
+  "reason": "triage: Bonds to buy and rehab income-capped apartments; writer checks not public housing conversion",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0885-e": {
+  "decision": "skip",
+  "reason": "triage: Expedited permitting process and new fees",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0886-e": {
+  "decision": "skip",
+  "reason": "triage: Only preliminary engineering for a quiet zone",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0901-e": {
+  "decision": "skip",
+  "reason": "triage: Settlement opt-in; no funded service yet",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0912-e": {
+  "decision": "skip",
+  "reason": "triage: Contribution to a special district's operations",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0924-a": {
+  "decision": "skip",
+  "reason": "triage: Commemorative resolution",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0925-a": {
+  "decision": "skip",
+  "reason": "triage: Commemorative resolution",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0930-a": {
+  "decision": "skip",
+  "reason": "triage: Commemorative resolution",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "orange-county-fl-26-1414": {
+  "decision": "skip",
+  "reason": "triage: Board procedure for new districts",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "orange-county-fl-26-1415": {
+  "decision": "skip",
+  "reason": "triage: Redevelopment boundary change, no concrete benefit",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "orange-county-fl-26-1451": {
+  "decision": "skip",
+  "reason": "triage: Committee membership rules",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "orange-county-fl-26-1493": {
+  "decision": "skip",
+  "reason": "triage: Unsolicited proposal, early procedural step",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-approved-adoption-of-police-dog-k-9-ghost-by-officer-amir-hu": {
+  "decision": "skip",
+  "reason": "triage: Police dog adoption",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-approved-boat-slip-and-ticket-shed-leases-with-atlantic-city": {
+  "decision": "skip",
+  "reason": "triage: Commercial lease",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-55": {
+  "decision": "skip",
+  "reason": "triage: Single parking space",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-57": {
+  "decision": "skip",
+  "reason": "triage: Business licensing rules",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-58": {
+  "decision": "skip",
+  "reason": "triage: Development fees and escrow",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-59": {
+  "decision": "skip",
+  "reason": "triage: Commemorative marker",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-60": {
+  "decision": "skip",
+  "reason": "triage: Minor loading zone",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-62": {
+  "decision": "skip",
+  "reason": "triage: Plan only introduced and referred",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-63": {
+  "decision": "skip",
+  "reason": "triage: Tax abatement for property owner",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-64": {
+  "decision": "skip",
+  "reason": "triage: Developer tax exemption",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-65": {
+  "decision": "skip",
+  "reason": "triage: City job titles",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-ordinance-66": {
+  "decision": "skip",
+  "reason": "triage: Stop-sign list update, no specifics",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-686": {
+  "decision": "skip",
+  "reason": "triage: Internal payment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-687": {
+  "decision": "skip",
+  "reason": "triage: Internal payment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-688": {
+  "decision": "skip",
+  "reason": "triage: Advocacy resolution only",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-689": {
+  "decision": "skip",
+  "reason": "triage: Routine as-needed bus contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-690": {
+  "decision": "skip",
+  "reason": "triage: Routine animal control contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-691": {
+  "decision": "skip",
+  "reason": "triage: Routine renewal of dispatch contract",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-696": {
+  "decision": "skip",
+  "reason": "triage: Individual mortgage discharge",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-699": {
+  "decision": "promising",
+  "reason": "triage: Funded intersection safety construction oversight",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-701": {
+  "decision": "skip",
+  "reason": "triage: Legal settlement, no public effect shown",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-702": {
+  "decision": "skip",
+  "reason": "triage: Only a request for proposals",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-703": {
+  "decision": "skip",
+  "reason": "triage: Law firm agreement",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-705": {
+  "decision": "skip",
+  "reason": "triage: Arcade license renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-706": {
+  "decision": "skip",
+  "reason": "triage: Arcade license renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-707": {
+  "decision": "skip",
+  "reason": "triage: Arcade license renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-708": {
+  "decision": "skip",
+  "reason": "triage: Arcade license renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-709": {
+  "decision": "skip",
+  "reason": "triage: Arcade license renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-710": {
+  "decision": "skip",
+  "reason": "triage: Arcade license renewal",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-711": {
+  "decision": "skip",
+  "reason": "triage: Individual mortgage discharge",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-712": {
+  "decision": "skip",
+  "reason": "triage: Business license renewals",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-713": {
+  "decision": "skip",
+  "reason": "triage: Routine repair contract amendment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-715": {
+  "decision": "skip",
+  "reason": "triage: Insurance broker contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-716": {
+  "decision": "skip",
+  "reason": "triage: Liability claims transfer",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-717": {
+  "decision": "skip",
+  "reason": "triage: Engineering services contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-718": {
+  "decision": "promising",
+  "reason": "triage: State aid for street paving; confirm award",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-719": {
+  "decision": "promising",
+  "reason": "triage: State road aid budgeted for Fairmount Avenue paving",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-720": {
+  "decision": "skip",
+  "reason": "triage: Auditor contract",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-721": {
+  "decision": "skip",
+  "reason": "triage: Routine retiree sick-time payout",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-722": {
+  "decision": "skip",
+  "reason": "triage: Single mortgage discharge",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-723": {
+  "decision": "skip",
+  "reason": "triage: Demolition donation, no clear direct benefit shown",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-724": {
+  "decision": "skip",
+  "reason": "triage: Funds accepted, no use stated",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-725": {
+  "decision": "skip",
+  "reason": "triage: Procedural, no use stated",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-726": {
+  "decision": "skip",
+  "reason": "triage: Contract amendment for bulkhead",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-727": {
+  "decision": "skip",
+  "reason": "triage: Financial advisory services",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-728": {
+  "decision": "skip",
+  "reason": "triage: Budget transfer",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-729": {
+  "decision": "skip",
+  "reason": "triage: Internal government inventory",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-730": {
+  "decision": "skip",
+  "reason": "triage: Single taxpayer adjustment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-731": {
+  "decision": "skip",
+  "reason": "triage: Routine claim payments",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-732": {
+  "decision": "skip",
+  "reason": "triage: Bond procedure",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-734": {
+  "decision": "skip",
+  "reason": "triage: Single donated defibrillator",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-735": {
+  "decision": "skip",
+  "reason": "triage: Vendor payment ratification",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-736": {
+  "decision": "skip",
+  "reason": "triage: Encroachment license",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-738": {
+  "decision": "promising",
+  "reason": "triage: Approved CDBG money for public service programs; writer identifies programs",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-739": {
+  "decision": "skip",
+  "reason": "triage: Correction to contract amendments",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-740": {
+  "decision": "skip",
+  "reason": "triage: Only a request for proposals",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-741": {
+  "decision": "skip",
+  "reason": "triage: Grant application only",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-742": {
+  "decision": "skip",
+  "reason": "triage: Contract price reduction",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-743": {
+  "decision": "skip",
+  "reason": "triage: Vendor payment list",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-745": {
+  "decision": "skip",
+  "reason": "triage: Contract amendment for bulkhead",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "atlantic-city-council-620-resolution-746": {
+  "decision": "skip",
+  "reason": "triage: Contract price reduction",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0781-e": {
+  "decision": "skip",
+  "reason": "triage: Private land-use map change",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0785-e": {
+  "decision": "skip",
+  "reason": "triage: Private land-use map change",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0787-e": {
+  "decision": "skip",
+  "reason": "triage: Private land-use map change",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0801-e": {
+  "decision": "skip",
+  "reason": "triage: Road closure for a private company",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0807-e": {
+  "decision": "promising",
+  "reason": "triage: Enacted zoning rules for community and market gardens; writer checks what's newly allowed",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0845-e": {
+  "decision": "skip",
+  "reason": "triage: Board reappointment",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0846-e": {
+  "decision": "skip",
+  "reason": "triage: Honorary street naming",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0847-e": {
+  "decision": "promising",
+  "reason": "triage: Funded college culinary program; writer checks who it serves",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0848-e": {
+  "decision": "skip",
+  "reason": "triage: Small direct grant to one private school",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0849-e": {
+  "decision": "skip",
+  "reason": "triage: Historic fire tower restoration",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0850-e": {
+  "decision": "promising",
+  "reason": "triage: Adds manufactured housing strategy to state-funded housing aid",
+  "impact": 2,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0851-e": {
+  "decision": "skip",
+  "reason": "triage: Spending deadline extension",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0852-e": {
+  "decision": "skip",
+  "reason": "triage: Entry sign improvements",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0853-e": {
+  "decision": "skip",
+  "reason": "triage: Small grant for business assistance",
+  "impact": 1,
+  "date": "2026-12-04"
+ },
+ "jacksonville-2026-0854-e": {
+  "decision": "skip",
+  "reason": "triage: Audit noncompliance forgiveness",
+  "impact": 1,
+  "date": "2026-12-04"
  }
 }

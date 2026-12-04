@@ -98,9 +98,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
-  verdict: corrected
-  notes: Confirmed the ordinance, funding, scope, city vote, and latest documented procurement status. Added the state transportation board chair and board responsible for approving the project funding.
+    date: 2026-12-04
+  verdict: pass
+  notes: Confirmed the ordinance, four project segments, $1,385,900 reimbursement, CTB approval, credited roles, and unanimous 8-0 council vote against [Richmond’s record](https://richmondva.legistar.com/LegislationDetail.aspx?FullText=1&GUID=A3C1AAA9-09AD-4268-B672-1F60611DED52&ID=7431932&Options=&Search=). The latest documented milestone remains the July 2025 bid tabulation.
 source_key: richmond-ord-2025-141
 ---
 
