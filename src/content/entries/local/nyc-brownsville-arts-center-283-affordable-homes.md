@@ -20,16 +20,16 @@ impact:
     label: apartments set aside for formerly homeless households
 status:
   state: phasing-in
-  as_of: 2026-09-25
-  note: HPD reported construction above foundation level on April 28, 2026. A Department of Buildings record updated September 25, 2026 showed dual personnel hoists fully permitted for the new-building construction. Completion remains projected for December 2027.
-  source: https://data.cityofnewyork.us/resource/w9ak-ipjd.json?job_filing_number=B01368479-I1
+  as_of: 2026-12-04
+  note: HPD reported construction above foundation level on April 28, 2026. A Department of Buildings record updated November 20, 2026 showed a temporary heavy-duty sidewalk shed fully permitted for the 283-unit project. Completion remains projected for December 2027.
+  source: https://data.cityofnewyork.us/resource/w9ak-ipjd.json?job_filing_number=B01248949-I1
 credit:
-  - official: darlene-mealy
-    role: championed
-    note: Worked with the development team on Community Board 16’s demand that no apartment exceed 70% of area median income
   - official: genese-morgan
     role: championed
     note: Led Community Board 16 when it demanded 30%-to-70%-of-AMI tiers and met with the development team about the change; the board recommended disapproval of the land-use applications
+  - official: darlene-mealy
+    role: championed
+    note: Worked with the development team on Community Board 16’s demand that no apartment exceed 70% of area median income
   - official: alicka-ampry-samuel
     role: secured-funding
     note: Allocated $2 million in City Council capital funding to the project as the Council member for District 41
@@ -95,9 +95,6 @@ sources:
     publisher: NYC Office of the Mayor
     url: https://www.nyc.gov/mayors-office/news/2025/07/most-pro-housing-administration-city-history-mayor-adams-gilbane-development-blue-sea
     date: 2025-07-10
-  - title: MCB4 Affordable Housing Plan Update July 2025
-    publisher: Manhattan Community Board 4
-    url: https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2025/08/74-HHHS-MCB4-Affordable-Housing-Plan-2025.pdf
   - title: Brooklyn Community Board 16 public meeting minutes, September 23, 2025
     publisher: Brooklyn Community Board 16
     url: https://www.nyc.gov/assets/brooklyncb16/downloads/pdf/minutes/2025/CB16BK%209.23.25%20PUBLIC%20HEARING%20MINUTES.pdf
@@ -112,10 +109,10 @@ sources:
     publisher: NYC Department of Housing Preservation and Development
     url: https://www.nyc.gov/assets/hpd/downloads/pdfs/services/brownsville-plan-april-2026-presentation.pdf
     date: 2026-04-28
-  - title: "DOB NOW: Build job filing B01368479-I1"
+  - title: "DOB NOW: Build job filing B01248949-I1"
     publisher: NYC Department of Buildings
-    url: https://data.cityofnewyork.us/resource/w9ak-ipjd.json?job_filing_number=B01368479-I1
-    date: 2026-09-25
+    url: https://data.cityofnewyork.us/resource/w9ak-ipjd.json?job_filing_number=B01248949-I1
+    date: 2026-11-20
 verification:
   writer:
     model: claude-opus-5-5
@@ -124,9 +121,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
-  verdict: pass
-  notes: Confirmed the housing count, affordability tiers, funding, credits, Council approvals, application route, and current construction status against the cited primary records. No corrections are needed.
+    date: 2026-12-04
+  verdict: corrected
+  notes: Confirmed the project, affordability, financing, Council approvals, credits, and ongoing construction. Refreshed the status with the newest DOB evidence and corrected the credit order and source list.
 source_key: nyc-mayor-2025-09-most-pro-housing-administration-in-city-history-mayor-adams-gi
 ---
 

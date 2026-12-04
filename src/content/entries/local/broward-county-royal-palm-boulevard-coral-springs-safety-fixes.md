@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
+    date: 2026-12-04
   verdict: pass
-  notes: Confirmed the project scope, funding math, detailed improvements, both 9–0 votes, Mark Bogen’s role and party, and the September bid milestone. No later award, cancellation, funding loss, or other status change was found through December 3, 2026.
+  notes: Confirmed the project scope, $2,492,178 cost, $1.825 million federal reimbursement, funding split, both 9–0 approvals, Mark Bogen’s role and party, and the September bid milestone. No later award, cancellation, funding loss, or court action was found through December 4, 2026.
 source_key: broward-county-26-038
 ---
 

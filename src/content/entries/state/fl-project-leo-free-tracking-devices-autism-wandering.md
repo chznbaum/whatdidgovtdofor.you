@@ -75,9 +75,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
+    date: 2026-12-04
   verdict: pass
-  notes: Confirmed the chapter law, current statute, funding, eligibility, legislative credits, signature, dates, and both official roll calls. No later repeal, funding cut, court block, or substantive rollout update was found through Dec. 3, 2026.
+  notes: Confirmed the enacted law, funding and eligibility rules, sponsors, signature date, current statute, and both official roll calls. No later repeal, funding cut, court block, or rollout update was found through Dec. 4, 2026.
 source_key: fl-2026-172
 ---
 

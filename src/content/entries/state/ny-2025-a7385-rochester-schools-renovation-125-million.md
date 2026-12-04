@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
+    date: 2026-12-04
   verdict: pass
-  notes: Confirmed the enacted text, sponsors, cosponsors, signing date, and both final-passage totals in New York’s official legislative records. The six-school plan and phasing-in status remain supported; no later repeal, cancellation, court block, or funding cut was found through Dec. 3, 2026.
+  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, vote totals, six-school plan, project details, and current phasing-in status. No repeal, cancellation, court block, or Phase III funding cut was found through Dec. 4, 2026.
 source_key: ny-2025-a7385
 ---
 

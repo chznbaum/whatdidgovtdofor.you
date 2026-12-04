@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-03
+    date: 2026-12-04
   verdict: pass
-  notes: Confirmed the consent-order date, eligibility, figures, investigation findings, credit, and payment reports. Newer official reporting identifies 15,290 covered workers but still does not confirm that every payment was completed, so the cautious phasing-in status remains appropriate.
+  notes: Confirmed the consent-order date, eligibility, restitution figures, investigation findings, credit, and reported payment activity. Newer city reporting identifies 15,290 covered workers but does not establish that every payment was completed, so phasing-in remains appropriate.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 
