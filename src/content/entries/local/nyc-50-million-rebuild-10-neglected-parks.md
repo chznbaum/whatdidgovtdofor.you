@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: pass
-  notes: Confirmed the funding, 10 sites, beneficiary count, adopted resolution, credits, rollout status, and cited URLs. The September commitment plan still lists all 10 projects, and no later cancellation or funding removal was found.
+  notes: Confirmed the $50 million allocation, 10 sites, beneficiary count, adopted budget resolution, credits, implementation timeline, and current rollout status. No later cancellation, funding removal, or material overstatement was found.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 

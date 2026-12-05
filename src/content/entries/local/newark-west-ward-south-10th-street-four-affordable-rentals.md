@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: pass
-  notes: Confirmed the project terms, sponsors, 9–0 vote, deadlines, sale terms, fund split, and contractor rule against Newark’s official resolution and final minutes. A current parcel record still shows the site as public property, and no later official action changing its status was found through Dec. 4, 2026.
+  notes: Confirmed the resolution terms, sponsors, 9–0 vote, sale figures, deadlines, fund split, and contractor requirement. Later searches and the current parcel record found no confirmed transfer, construction, cancellation, or extension through Dec. 5, 2026.
 source_key: newark-26-0849
 ---
 

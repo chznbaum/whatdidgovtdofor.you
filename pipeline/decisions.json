@@ -210999,5 +210999,811 @@
   "reason": "triage: Audit noncompliance forgiveness",
   "impact": 1,
   "date": "2026-12-04"
+ },
+ "tampa-council-2973": {
+  "decision": "skip",
+  "reason": "split into 6 approved actions",
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921": {
+  "decision": "skip",
+  "reason": "split into 22 approved actions",
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942": {
+  "decision": "skip",
+  "reason": "split into 48 approved actions",
+  "date": "2026-12-05"
+ },
+ "camden-county-news-roosevelt-park-to-be-closed-on-monday-december-7-for-construction": {
+  "decision": "skip",
+  "reason": "triage: Closure notice",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "nj-gov-20261204a": {
+  "decision": "skip",
+  "reason": "triage: Reimburses government storm costs",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-announces-protected-bike-lane-expansion-and-safety": {
+  "decision": "promising",
+  "reason": "triage: Street safety project; writer confirms it's ordered",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "savannah-news-3438": {
+  "decision": "skip",
+  "reason": "triage: Town hall event",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "va-gov-1130749": {
+  "decision": "skip",
+  "reason": "triage: Statement on arch litigation",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "va-gov-1130759": {
+  "decision": "drafted",
+  "reason": "Virginia voters approved a constitutional amendment that makes reproductive freedom a fundamental right. It is an enacted rights protection, set to take effect Jan. 1, 2027 once certified, and no existing entry covers it.",
+  "file": "src/content/entries/state/va-2026-reproductive-freedom-amendment.md",
+  "impact": 5,
+  "date": "2026-12-05"
+ },
+ "va-gov-1130778": {
+  "decision": "skip",
+  "reason": "triage: Summit speech",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-cm26-29449": {
+  "decision": "skip",
+  "reason": "triage: Council scheduling",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-cm26-29450": {
+  "decision": "skip",
+  "reason": "triage: Report request on procedures",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-cm26-29451": {
+  "decision": "skip",
+  "reason": "triage: Honorary renaming",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-cm26-29452": {
+  "decision": "skip",
+  "reason": "triage: Honorary renaming",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-cm26-29453": {
+  "decision": "skip",
+  "reason": "triage: Fee study follow-up",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-e2026-8-ch-14": {
+  "decision": "skip",
+  "reason": "triage: First reading only",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-e2026-8-ch-28": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-e2026-8-ch-28-14": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-su1-26-69-c": {
+  "decision": "skip",
+  "reason": "triage: Single-property zoning waiver",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-file-no-vac-26-18": {
+  "decision": "skip",
+  "reason": "triage: Alley vacation, first reading",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-139": {
+  "decision": "skip",
+  "reason": "triage: Alley vacation",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-140": {
+  "decision": "skip",
+  "reason": "triage: Annexation",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-141": {
+  "decision": "skip",
+  "reason": "triage: Annexation",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-142": {
+  "decision": "skip",
+  "reason": "triage: Single-property rezoning",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-143": {
+  "decision": "skip",
+  "reason": "triage: Single-property rezoning",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-144": {
+  "decision": "skip",
+  "reason": "triage: Single-property rezoning",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-145": {
+  "decision": "skip",
+  "reason": "triage: Single-property rezoning",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-ordinance-no-2026-146": {
+  "decision": "skip",
+  "reason": "triage: Single-property rezoning",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1025": {
+  "decision": "skip",
+  "reason": "triage: Donated container",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1026": {
+  "decision": "skip",
+  "reason": "triage: Police software purchase",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1027": {
+  "decision": "skip",
+  "reason": "triage: Small police work-zone grant",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1028": {
+  "decision": "skip",
+  "reason": "triage: Budget transfer for same grant",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1029": {
+  "decision": "skip",
+  "reason": "triage: Internal firefighter training agreement",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1030": {
+  "decision": "skip",
+  "reason": "triage: Academy agreement, thin public effect shown",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1031": {
+  "decision": "skip",
+  "reason": "triage: Small internship administration contract",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1032": {
+  "decision": "skip",
+  "reason": "triage: Cleanup liens",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1033": {
+  "decision": "skip",
+  "reason": "triage: Cleanup liens",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1034": {
+  "decision": "skip",
+  "reason": "triage: Cleanup liens",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1035": {
+  "decision": "skip",
+  "reason": "triage: Routine polling site agreement",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1036": {
+  "decision": "skip",
+  "reason": "triage: Minor EEOC contract funds",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1037": {
+  "decision": "skip",
+  "reason": "triage: Budget transfer",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1038": {
+  "decision": "skip",
+  "reason": "triage: Routine landfill contract",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1039": {
+  "decision": "skip",
+  "reason": "triage: Routine meter supply renewal",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1040": {
+  "decision": "skip",
+  "reason": "triage: Consultant agreement amendment",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1041": {
+  "decision": "skip",
+  "reason": "triage: Internal software renewal",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1042": {
+  "decision": "drafted",
+  "reason": "Tampa City Council approved up to $444,750 in state housing money for eviction prevention plus rent, security deposit and utility deposit help for people who are homeless or at risk of it. That is direct help to working people, and it doesn't repeat the other Tampa entries, which cover different resolutions and providers.",
+  "file": "src/content/entries/local/tampa-salvation-army-eviction-and-deposit-help.md",
+  "impact": 3,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1043": {
+  "decision": "promising",
+  "reason": "triage: Funded eviction and deposit help",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1044": {
+  "decision": "drafted",
+  "reason": "The council approved state SHIP housing money for a nonprofit to give eviction prevention, rent, and security and utility deposit help to Tampa residents who are homeless or at risk of it. That is a direct, funded benefit, and it is a different grant from the existing Tampa rent-help entries.",
+  "file": "src/content/entries/local/tampa-metropolitan-charities-eviction-deposit-help.md",
+  "impact": 3,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1045": {
+  "decision": "skip",
+  "reason": "triage: $1 property sale, no clear benefit; same address as RAD item",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1046": {
+  "decision": "skip",
+  "reason": "triage: RAD conversion, procedural subordination",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1047": {
+  "decision": "skip",
+  "reason": "triage: Routine maintenance contract renewal",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1048": {
+  "decision": "promising",
+  "reason": "triage: Funded North O'Brien Street sidewalk",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1049": {
+  "decision": "promising",
+  "reason": "triage: Funded River Grove sidewalks",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1050": {
+  "decision": "skip",
+  "reason": "triage: City vehicle purchases",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1051": {
+  "decision": "skip",
+  "reason": "triage: Sets hearings only",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1052": {
+  "decision": "promising",
+  "reason": "triage: Income-capped housing for 50 years; writer confirms units",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1053": {
+  "decision": "skip",
+  "reason": "triage: Routine added spending on wellness center contract",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2942-resolution-no-2026-1054": {
+  "decision": "skip",
+  "reason": "triage: Small budget transfer, no concrete work shown",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2973-ab2-26-27": {
+  "decision": "skip",
+  "reason": "triage: Alcohol permit, first reading",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2973-e2026-8-ch-2-e2026-8-ch-10-e2026-8-ch-12": {
+  "decision": "skip",
+  "reason": "triage: Procedural scheduling",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2973-rez-26-109": {
+  "decision": "skip",
+  "reason": "triage: Single-lot rezoning, first reading",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2973-rez-26-30": {
+  "decision": "skip",
+  "reason": "triage: Private rezoning, first reading",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2973-rez-26-79": {
+  "decision": "skip",
+  "reason": "triage: Private rezoning, first reading",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "tampa-council-2973-ta-cpa-26-06": {
+  "decision": "skip",
+  "reason": "triage: Land use map change, first reading",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "us-law-119-155": {
+  "decision": "promising",
+  "reason": "triage: Enacted; sexual-act lawsuit damages untaxed. Writer checks net effect of permitting changes and other provisions",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "us-law-119-150": {
+  "decision": "skip",
+  "reason": "triage: Tribal trust land transfer; no direct working-people effect shown",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "us-law-119-151": {
+  "decision": "skip",
+  "reason": "triage: Tribal trust land transfer; no direct working-people effect shown",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "us-law-119-152": {
+  "decision": "skip",
+  "reason": "triage: Private events at park",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "us-law-119-153": {
+  "decision": "skip",
+  "reason": "triage: Vendor liability limits, government operations",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "us-law-119-154": {
+  "decision": "skip",
+  "reason": "triage: Federal land jurisdiction swap",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0408": {
+  "decision": "skip",
+  "reason": "triage: Routine ratification of property agreements",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0409": {
+  "decision": "skip",
+  "reason": "triage: Easement agreement",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0410": {
+  "decision": "skip",
+  "reason": "triage: Watershed levies, mostly a charge",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0411": {
+  "decision": "promising",
+  "reason": "triage: Funds child and teen checkup program through 2027",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0412": {
+  "decision": "skip",
+  "reason": "triage: Budget line adjustments only",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0413": {
+  "decision": "promising",
+  "reason": "triage: Extends naloxone training and kits to Sept. 2027",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0414": {
+  "decision": "skip",
+  "reason": "triage: Claims software contract",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0415": {
+  "decision": "skip",
+  "reason": "triage: Statement of focus, no concrete action shown",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0416": {
+  "decision": "skip",
+  "reason": "triage: Omnibus contracts, no specific benefit shown",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0417": {
+  "decision": "promising",
+  "reason": "triage: Continues Bloomington Restorative Court through 2029",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0418": {
+  "decision": "skip",
+  "reason": "triage: Duplicates Minneapolis 3rd Precinct trauma response entry",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0419": {
+  "decision": "drafted",
+  "reason": "The Hennepin County Board extended and added $453,429 to six contracts that pay for advocates, a legal aid lawyer and other help at the Domestic Abuse Service Center through 2027, a direct service to abuse survivors that no existing entry covers.",
+  "file": "src/content/entries/local/hennepin-domestic-abuse-survivors-keep-advocates-and-legal-help-through-2027.md",
+  "impact": 3,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0420": {
+  "decision": "promising",
+  "reason": "triage: Funds youth diversion through 2027",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0421": {
+  "decision": "promising",
+  "reason": "triage: Funds adult felony diversion services; writer confirms terms",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0422": {
+  "decision": "promising",
+  "reason": "triage: Extends child abuse interviews through 2027, new funding beyond 2026 entry",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0423": {
+  "decision": "promising",
+  "reason": "triage: Legal representation for parents and others in 2027",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0424": {
+  "decision": "promising",
+  "reason": "triage: $1.8M more for supportive housing for corrections clients",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0425": {
+  "decision": "promising",
+  "reason": "triage: More money for client services including addiction treatment",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0426": {
+  "decision": "skip",
+  "reason": "triage: Court-ordered DWI workshops; narrow, routine",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0427": {
+  "decision": "skip",
+  "reason": "triage: Law enforcement grant pass-through between governments",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0428": {
+  "decision": "skip",
+  "reason": "triage: Routine mandated police training contract",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0429": {
+  "decision": "skip",
+  "reason": "triage: Police service contract amendment between governments",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0430": {
+  "decision": "skip",
+  "reason": "triage: Intergovernmental 911 coordination agreement",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0431": {
+  "decision": "drafted",
+  "reason": "The Hennepin board adopted a cost-sharing agreement that commits Bloomington's estimated $6.7 million toward rebuilding Nicollet Avenue with new sidewalks, drainage and accessibility and safety improvements. Construction is set to start in 2027.",
+  "file": "src/content/entries/local/hennepin-bloomington-nicollet-avenue-rebuild.md",
+  "impact": 3,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0432": {
+  "decision": "skip",
+  "reason": "triage: Agency maintenance procedure",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0433": {
+  "decision": "promising",
+  "reason": "triage: $4.5M for Penn Avenue reconstruction design and administration",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0434": {
+  "decision": "promising",
+  "reason": "triage: Contracts awarded for lake access with accessible ramp and lift",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0435": {
+  "decision": "skip",
+  "reason": "triage: Bridge maintenance agreement among agencies",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0436": {
+  "decision": "skip",
+  "reason": "triage: Staff cost reimbursement for light rail project",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0437": {
+  "decision": "skip",
+  "reason": "triage: Staff cost reimbursement for light rail project",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0438": {
+  "decision": "skip",
+  "reason": "triage: Maintenance and parking rules agreement",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0439": {
+  "decision": "skip",
+  "reason": "triage: Upkeep of tax-forfeit properties",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0440": {
+  "decision": "skip",
+  "reason": "triage: Inspections of tax-forfeit properties",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0441": {
+  "decision": "skip",
+  "reason": "triage: Law library print purchases",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0444": {
+  "decision": "skip",
+  "reason": "triage: Claims register",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0445": {
+  "decision": "skip",
+  "reason": "triage: Claims register",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0446": {
+  "decision": "skip",
+  "reason": "triage: Claims register",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0447": {
+  "decision": "skip",
+  "reason": "triage: Park district budget and levy approval",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0448": {
+  "decision": "skip",
+  "reason": "triage: Health system annual financial plan; no specific benefit shown",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0449": {
+  "decision": "skip",
+  "reason": "triage: Ownership transfer paperwork",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-0450": {
+  "decision": "skip",
+  "reason": "triage: Commemorative anniversary",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "hennepin-26-hcrra-0024": {
+  "decision": "skip",
+  "reason": "triage: Claims register",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-3": {
+  "decision": "promising",
+  "reason": "triage: New HUD money for child care center; check overlap with Savannah entry",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-4": {
+  "decision": "promising",
+  "reason": "triage: HUD construction money for 83 homes; check overlap with site-prep entry",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-5": {
+  "decision": "skip",
+  "reason": "triage: Routine traffic enforcement grant",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-6": {
+  "decision": "skip",
+  "reason": "triage: Shared administrative costs",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-7": {
+  "decision": "skip",
+  "reason": "triage: Land bought only for potential future housing",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-8": {
+  "decision": "skip",
+  "reason": "triage: Private event alcohol permit",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-a": {
+  "decision": "skip",
+  "reason": "triage: Building controls purchase",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-b": {
+  "decision": "skip",
+  "reason": "triage: Surplus property disposal",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-c": {
+  "decision": "skip",
+  "reason": "triage: Small drainage change order",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-d": {
+  "decision": "skip",
+  "reason": "triage: Court software renewal",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-e": {
+  "decision": "promising",
+  "reason": "triage: Funds first responder PTSD benefit required by state law",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-f": {
+  "decision": "skip",
+  "reason": "triage: Soil-removal change order; procedural construction cost",
+  "impact": 2,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-g": {
+  "decision": "skip",
+  "reason": "triage: Study contract time extension",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-h": {
+  "decision": "skip",
+  "reason": "triage: Routine fire station furniture purchase",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-i": {
+  "decision": "skip",
+  "reason": "triage: Internal security system upgrade",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-j": {
+  "decision": "skip",
+  "reason": "triage: Deductive change order on study",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-k": {
+  "decision": "skip",
+  "reason": "triage: Minor entrance concrete repair",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-10-9-l": {
+  "decision": "skip",
+  "reason": "triage: Routine equipment purchase",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-12-1": {
+  "decision": "skip",
+  "reason": "triage: Technical floodplain ordinance update",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-action-calendar-item-2": {
+  "decision": "skip",
+  "reason": "triage: Routine claims payment",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-approved-a-noise-ordinance-variance-for-an-outdoor-community": {
+  "decision": "skip",
+  "reason": "triage: One-event noise variance",
+  "impact": 1,
+  "date": "2026-12-05"
+ },
+ "chatham-county-council-1921-approved-fy2026-and-fy2027-budget-amendments-and-transfers-i": {
+  "decision": "skip",
+  "reason": "triage: Budget transfers; child care center and Carter Manor overlap existing entries",
+  "impact": 2,
+  "date": "2026-12-05"
  }
 }
