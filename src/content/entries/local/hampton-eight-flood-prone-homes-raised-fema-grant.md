@@ -83,9 +83,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: pass
-  notes: Confirmed the eight-home scope, funding split, approval, vote, credit, homeowner process, and cautious dated status against Hampton’s records. No later project-specific completion, extension, or cancellation record was found.
+  notes: Confirmed the eight-home scope, exact funding split, no required local match, council approval, vote, credit, homeowner process, and cautious dated status against Hampton’s records. No later project-specific completion, extension, cancellation, or rollback record was found.
 source_key: hampton-24-0053
 ---
 

@@ -98,9 +98,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: pass
-  notes: Confirmed the ordinance, four project segments, $1,385,900 reimbursement, CTB approval, credited roles, and unanimous 8-0 council vote against [Richmond’s record](https://richmondva.legistar.com/LegislationDetail.aspx?FullText=1&GUID=A3C1AAA9-09AD-4268-B672-1F60611DED52&ID=7431932&Options=&Search=). The latest documented milestone remains the July 2025 bid tabulation.
+  notes: Confirmed the ordinance, $1,385,900 reimbursement, four road segments, CTB allocation, credits, and 8-0 vote. No newer source established completion, so the July 2025 procurement milestone and phasing-in status remain appropriate.
 source_key: richmond-ord-2025-141
 ---
 

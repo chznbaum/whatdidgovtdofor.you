@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: pass
-  notes: Confirmed the appropriation, project scope, benefit area, impact figures, committee credit, and 13–0 roll call. Searches through Dec. 4 found no completion, cancellation, funding reversal, or other status change.
+  notes: Confirmed the appropriation, project scope, beneficiaries, impact figures, committee credit, and 13–0 roll call. Searches through Dec. 5 found no completion, cancellation, funding reversal, or other status change.
 source_key: atlanta-council-4108-26-o-1413
 ---
 

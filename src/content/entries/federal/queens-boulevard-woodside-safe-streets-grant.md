@@ -77,7 +77,7 @@ sources:
   - title: Queens Boulevard infrastructure update
     publisher: NYC Department of Design and Construction
     url: https://home4.nyc.gov/assets/ddc/downloads/presentations/QBP%20DDC%20infra%20June%202026.pdf
-    date: 2026-06-02
+    date: 2026-06-01
   - title: Queens Boulevard Great Streets Capital presentation
     publisher: NYC Department of Transportation and NYC Department of Design and Construction
     url: https://www.nyc.gov/assets/ddc/downloads/presentations/20261006CB2TCPresentationforHWQ1190AQnsBlvdPhaseA.pdf
@@ -95,13 +95,13 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-26
+    date: 2026-12-05
   verdict: corrected
-  notes: Confirmed the grant, project scope and credited officials. Updated the award date, executed amount, construction schedule and cost using 2026 federal and city records, and added source-named lawmakers who helped secure it.
+  notes: Confirmed the grant scope, obligated amount, current construction schedule and credited officials. Corrected the earlier redesign’s safety figures and the date of the June 2026 city presentation.
 source_key: nyc-mayor-2023-12-mayor-adams-nearly-30-million-federal-funding-queens-boulevard-safety-improvements
 ---
 
-Queens Boulevard was once known as the "Boulevard of Death." This federal grant helps rebuild its Woodside stretch, from Roosevelt Avenue to 73rd Street, with permanent capital improvements. Painted safety markings put down in 2015 will give way to a raised pedestrian mall in the service-road medians, a bike path set apart from traffic, shorter crossings at the slip ramps, and bus stops that are easier to reach. Plantings and a barrier will separate people on foot from the main lanes, and the stretch will get new lighting, seating and trees. The city says the earlier painted redesign cut total crashes by 13% and pedestrian injuries by 42%.
+Queens Boulevard was once known as the "Boulevard of Death." This federal grant helps rebuild its Woodside stretch, from Roosevelt Avenue to 73rd Street, with permanent capital improvements. Painted safety markings put down in 2015 will give way to a raised pedestrian mall in the service-road medians, a bike path set apart from traffic, shorter crossings at the slip ramps, and bus stops that are easier to reach. Plantings and a barrier will separate people on foot from the main lanes, and the stretch will get new lighting, seating and trees. The city says the earlier painted redesign cut total injuries by 4% and pedestrian injuries by 37%.
 
 You don't need to apply for anything. The city is building it. The same award also pays for better tracking of injuries to e-bike and scooter riders, and for speed-limiting technology on about 1,700 more city fleet vehicles.
 
