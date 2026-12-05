@@ -73,9 +73,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: pass
-  notes: Confirmed the funding and contract authorizations, unanimous vote, sponsorship, beneficiaries, impact figures, and latest documented project status. No later source showed the permanent pitch completed, cancelled, blocked, or defunded.
+  notes: Confirmed the May funding resolution and 5–0 roll call, the June one-pitch contract authorization, beneficiaries, sponsorship, impact figures, and current project status. No later evidence showed the pitch completed, cancelled, blocked, or defunded.
 source_key: miami-council-3574-r-26-0235
 ---
 

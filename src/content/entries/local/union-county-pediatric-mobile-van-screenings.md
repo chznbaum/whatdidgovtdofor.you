@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: pass
-  notes: Confirmed the grant amount and 9–0 vote in the official record, and verified the planned services, locations, licensing requirement, 2027 target, attribution and party. No later launch, cancellation, funding cut or legal block was found through December 4, 2026.
+  notes: Confirmed the grant amount, action date, 9–0 vote and Palmieri-Mouded’s role in the official minutes, plus the planned services, locations, licensing requirement and 2027 target in the cited coverage. Later sources show separate summer clinics but no launch, cancellation, funding cut or legal block affecting the planned Union County van.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

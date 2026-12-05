@@ -30,10 +30,10 @@ credit:
     role: proposed
     note: Public Works director; led the department that secured the grant and pursued the agreement
   - official: louise-lockett-gordon
-    role: championed
+    role: led
     note: Chaired the commission that supported the city's application for this project
   - official: richmond-safe-and-healthy-streets-commission
-    role: championed
+    role: voted-yes
     note: Supported the city's Highway Safety Improvement Program application
   - official: richmond-city-council
     role: voted-yes
@@ -71,9 +71,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
+    date: 2026-12-05
   verdict: corrected
-  notes: Confirmed the ordinance, scope, adoption, zero city match, and continuing rollout. Corrected the funding description and added the agency and commission leaders whom the sources identify with developing and securing the project.
+  notes: Confirmed the ordinance, scope, funding, adoption date, project rollout, and named officials. Corrected two commission credit roles to match the evidence.
 source_key: richmond-ord-2024-290
 ---
 

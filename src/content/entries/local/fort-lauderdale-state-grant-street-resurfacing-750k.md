@@ -17,8 +17,8 @@ impact:
     label: state grant for street resurfacing in Fort Lauderdale's Sunset neighborhood
 status:
   state: phasing-in
-  as_of: 2026-06-02
-  note: The City Commission approved the grant agreement on June 2, 2026. Its memo said the work would take about three weeks after the agreement was fully executed; no later public completion notice was found.
+  as_of: 2026-12-05
+  note: The City Commission approved the grant agreement on June 2, 2026. Its memo said the work would take about three weeks after the agreement was fully executed; as of Dec. 5, 2026, no later public completion notice was found.
   source: https://fortlauderdale.legistar.com/View.ashx?GUID=719041EA-3071-4183-AD49-FED7E570ED9A&ID=15513922&M=F
 credit:
   - official: daryl-campbell
@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-04
-  verdict: pass
-  notes: Confirmed the $750,000 appropriation and grant, Sunset scope, sponsor roles, June 30 budget signing, 5-0 city approval, three-week estimate, and absence of a later completion record as of Dec. 4, 2026.
+    date: 2026-12-05
+  verdict: corrected
+  notes: Confirmed the $750,000 grant, Sunset scope, sponsors, budget signing, city approval, and three-week estimate. Updated the status check to Dec. 5, 2026; no later start or completion notice was found.
 source_key: fort-lauderdale-26-0456
 ---
 
