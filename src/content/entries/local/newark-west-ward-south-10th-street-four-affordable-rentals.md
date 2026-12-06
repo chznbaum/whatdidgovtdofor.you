@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-05
+    date: 2026-12-06
   verdict: pass
-  notes: Confirmed the resolution terms, sponsors, 9–0 vote, sale figures, deadlines, fund split, and contractor requirement. Later searches and the current parcel record found no confirmed transfer, construction, cancellation, or extension through Dec. 5, 2026.
+  notes: Confirmed the resolution terms, sponsors, 9–0 vote, sale figures, deadlines, fund split, contractor requirement, and reverter. Current parcel data still lists Newark as owner, and no later transfer, permit, extension, cancellation, or amendment was found.
 source_key: newark-26-0849
 ---
 

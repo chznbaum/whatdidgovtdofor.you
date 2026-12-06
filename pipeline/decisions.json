@@ -211805,5 +211805,130 @@
   "reason": "triage: Budget transfers; child care center and Carter Manor overlap existing entries",
   "impact": 2,
   "date": "2026-12-05"
+ },
+ "gainesville-council-744": {
+  "decision": "skip",
+  "reason": "split into 19 approved actions",
+  "date": "2026-12-06"
+ },
+ "chesapeake-news-809": {
+  "decision": "skip",
+  "reason": "triage: event announcement, no action",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-623-2026": {
+  "decision": "promising",
+  "reason": "triage: towing fees resolution; unclear effect, may raise fees",
+  "impact": 2,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-642-2026": {
+  "decision": "skip",
+  "reason": "triage: fire grant award, effect on government/unspecified",
+  "impact": 2,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-650-2026": {
+  "decision": "skip",
+  "reason": "triage: developer district, benefits owners",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-651-2026": {
+  "decision": "skip",
+  "reason": "triage: historic tax break for one property owner",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-659-2026": {
+  "decision": "skip",
+  "reason": "triage: vague traffic safety subgrant",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-667-2026": {
+  "decision": "skip",
+  "reason": "triage: MOU renewal, no concrete effect",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-707-2026": {
+  "decision": "skip",
+  "reason": "This is the routine yearly acceptance of FDOT's formula block grant for RTS bus operations, and no source I could open gives the FY 2027 amount. The minutes give none, and FDOT's draft work program PDF only appeared in search snippets that don't say which year each amount belongs to. So the entry would have no verifiable impact figure.",
+  "impact": 3,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-715-2026": {
+  "decision": "skip",
+  "reason": "triage: intersection contract award, details thin",
+  "impact": 2,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-716-2026": {
+  "decision": "skip",
+  "reason": "triage: opt-out of affordable housing tax exemption; harms",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-728-2026": {
+  "decision": "skip",
+  "reason": "triage: police evidence system, government itself",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-733-2026": {
+  "decision": "skip",
+  "reason": "triage: juvenile citation coordinator funded; narrow",
+  "impact": 2,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-738-2026": {
+  "decision": "skip",
+  "reason": "triage: grant application only, not enacted",
+  "impact": 2,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-740-2026": {
+  "decision": "skip",
+  "reason": "triage: procedural staff review",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-741-2026": {
+  "decision": "skip",
+  "reason": "triage: election report, procedural",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-744-2026": {
+  "decision": "skip",
+  "reason": "triage: grant application only, not enacted",
+  "impact": 2,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-750-2026": {
+  "decision": "skip",
+  "reason": "triage: fare increases cost riders",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-762-2026": {
+  "decision": "skip",
+  "reason": "triage: plan adopted, no funded action",
+  "impact": 2,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-782-2026": {
+  "decision": "skip",
+  "reason": "triage: golf course land sale to private operator",
+  "impact": 1,
+  "date": "2026-12-06"
+ },
+ "gainesville-council-744-802-2026": {
+  "decision": "skip",
+  "reason": "triage: budget amendment, government itself",
+  "impact": 1,
+  "date": "2026-12-06"
  }
 }

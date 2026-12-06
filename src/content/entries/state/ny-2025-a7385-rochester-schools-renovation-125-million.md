@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-05
+    date: 2026-12-06
   verdict: pass
-  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, vote totals, six-school plan, impact figures, financing structure, and phasing-in status. No repeal, cancellation, court block, or project-specific funding cut was found through Dec. 5, 2026.
+  notes: Confirmed the enacted text, both official roll calls, sponsors and cosponsors, six-school plan, impact figures, financing structure, project labor agreement, and phasing-in status through Dec. 6, 2026.
 source_key: ny-2025-a7385
 ---
 
