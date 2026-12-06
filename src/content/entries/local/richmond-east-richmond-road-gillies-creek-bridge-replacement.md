@@ -18,8 +18,8 @@ impact:
     label: estimated total cost of replacing the bridge
 status:
   state: phasing-in
-  as_of: 2026-09-20
-  note: The city expected the project to be finished by December 2026. A nearby nursery said East Richmond Road had reopened by Sept. 20, but no official notice confirming the bridge project was complete could be found through Dec. 5.
+  as_of: 2026-12-06
+  note: The city expected the project to be finished by December 2026. A nearby nursery said East Richmond Road had reopened by Sept. 20, but no official notice confirming the bridge project was complete could be found through Dec. 6.
   source: https://www.lern-rva.org/events
 credit:
   - official: danny-avula
@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-05
+    date: 2026-12-06
   verdict: corrected
-  notes: Confirmed the ordinance, vote, engineering claims, credit, reopening evidence, and current status. Corrected the project-wide funding breakdown and extended the completion search through Dec. 5.
+  notes: Confirmed the ordinance, funding arithmetic, engineering claims, adoption, credit, and reopening evidence. Updated the status review through Dec. 6; no official completion notice was found.
 source_key: richmond-ord-2026-006
 ---
 
@@ -67,4 +67,4 @@ The bridge that carries East Richmond Road over Gillies Creek, in Richmond's Eas
 
 The whole project is estimated to cost about $4.09 million. This ordinance authorized the city to accept $960,896 in Virginia Department of Transportation funding for it. Of that, $810,896 comes from the State of Good Repair program for worn-out roads and bridges and needs no city match. The other $150,000 is state revenue-sharing money, matched with city funds already set aside for the project. Across the full project, the funding plan includes $1.05 million in state revenue-sharing money, $1.05 million in city matching funds and $1.18 million in city general-obligation bond money.
 
-Mayor Danny Avula's administration brought the ordinance to the City Council, which adopted it on its consent agenda on Feb. 9, 2026. The city expected to finish the bridge by December 2026, but no official notice confirming the project was complete could be found through Dec. 5.
+Mayor Danny Avula's administration brought the ordinance to the City Council, which adopted it on its consent agenda on Feb. 9, 2026. The city expected to finish the bridge by December 2026, but no official notice confirming the project was complete could be found through Dec. 6.

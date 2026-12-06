@@ -95,16 +95,16 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-05
+    date: 2026-12-06
   verdict: corrected
-  notes: Confirmed the grant scope, obligated amount, current construction schedule and credited officials. Corrected the earlier redesign’s safety figures and the date of the June 2026 city presentation.
+  notes: Confirmed the grant, scope, figures, schedule, status, and credited roles against federal and NYC records. Trimmed the explainer to meet the content guide’s length limit.
 source_key: nyc-mayor-2023-12-mayor-adams-nearly-30-million-federal-funding-queens-boulevard-safety-improvements
 ---
 
-Queens Boulevard was once known as the "Boulevard of Death." This federal grant helps rebuild its Woodside stretch, from Roosevelt Avenue to 73rd Street, with permanent capital improvements. Painted safety markings put down in 2015 will give way to a raised pedestrian mall in the service-road medians, a bike path set apart from traffic, shorter crossings at the slip ramps, and bus stops that are easier to reach. Plantings and a barrier will separate people on foot from the main lanes, and the stretch will get new lighting, seating and trees. The city says the earlier painted redesign cut total injuries by 4% and pedestrian injuries by 37%.
+Queens Boulevard was once known as the "Boulevard of Death." This federal grant helps rebuild its Woodside stretch, from Roosevelt Avenue to 73rd Street, with permanent improvements. Paint-and-plastic safety treatments installed in 2015 will give way to a raised pedestrian mall in the service-road medians, a bike path set apart from traffic, shorter crossings at the slip ramps, and bus stops that are easier to reach. Plantings and a barrier will separate pedestrians from the main lanes, and the stretch will get lighting, seating and trees. The city says the redesign cut total injuries by 4% and pedestrian injuries by 37%.
 
-You don't need to apply for anything. The city is building it. The same award also pays for better tracking of injuries to e-bike and scooter riders, and for speed-limiting technology on about 1,700 more city fleet vehicles.
+You don't need to apply for anything. The city is building it. The same award pays for tracking injuries to e-bike and scooter riders, and for speed-limiting technology on about 1,700 more city fleet vehicles.
 
 The city's Department of Transportation, led by Commissioner Ydanis Rodriguez, applied through Safe Streets and Roads for All. Sen. Kirsten Gillibrand wrote Transportation Secretary Pete Buttigieg in support, and Sen. Chuck Schumer's office said the two senators delivered the award. Reps. Nydia Velázquez and Grace Meng said they championed the redesign and worked to secure its funding. Deputy Mayor Meera Joshi chaired the city's federal funding task force, and Buttigieg's department announced the selection in December 2023.
 
-The grant agreement was approved at $27.375 million in August 2026. The city now expects construction to begin in summer 2027. The reconstruction is projected to cost $188 million, so the federal grant covers part of it.
+The grant agreement was approved at $27.375 million in August 2026. The city expects construction to begin in summer 2027. The reconstruction is projected to cost $188 million, so the federal grant covers part of it.

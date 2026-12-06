@@ -1,6 +1,6 @@
 ---
 title: $1.3 million more to build a drop-in center for homeless Newark residents
-dek: On Aug. 5, 2026, Newark accepted $1.32 million more from the state for its Drop-In Center Program. The program's total rises to $8.05 million for a downtown center offering housing, health and job help, at no cost to the city.
+dek: On Aug. 5, 2026, Newark accepted $1.32 million more from the state for its Drop-In Center Program. The program's total rises to $8.05 million for a downtown center planned to offer housing, health and job help, with no city contribution.
 level: local
 jurisdiction: newark
 action:
@@ -20,7 +20,7 @@ impact:
 status:
   state: phasing-in
   as_of: 2026-10-07
-  note: On Oct. 7, 2026, Newark extended the center's renovation contract through Nov. 30 to allow the project to be completed. The grant runs through Dec. 31, 2026.
+  note: The latest official record found, adopted Oct. 7, said the renovation still needed to be completed and extended the construction contract through Nov. 30. No later official record found through Dec. 6 confirms completion. The grant period runs through Dec. 31, 2026.
   source: https://newark.legistar.com/LegislationDetail.aspx?GUID=39831807-AF98-419E-B75A-00AD5AD0A09E&ID=8258390&Options=&Search=
 credit:
   - official: luis-quintana
@@ -29,10 +29,39 @@ credit:
   - official: newark-municipal-council
     role: voted-yes
     note: Adopted the resolution on Aug. 5, 2026
+votes:
+  - chamber: Newark Municipal Council
+    date: 2026-08-05
+    yes: 8
+    no: 0
+    members:
+      - official: amina-bey
+        vote: yes
+      - official: patrick-council
+        vote: yes
+      - official: c-lawrence-crump
+        vote: yes
+      - official: donna-jackson
+        vote: yes
+      - official: dupre-kelly
+        vote: yes
+      - official: anibal-ramos-jr
+        vote: yes
+      - official: louise-scott-rountree
+        vote: yes
+      - official: luis-quintana
+        vote: yes
+      - official: michael-silva
+        vote: absent
+    source: https://newark.legistar.com/View.ashx?GUID=A6C8BFD1-3E01-4F99-B2B2-BB17DBD7559D&ID=1432058&M=M
 sources:
   - title: "File 26-1068: Amending Resolution 7R7-a to increase the NJ Department of Community Affairs grant for the Newark Drop-In Center Program"
     publisher: City of Newark Municipal Council (Legistar)
     url: https://newark.legistar.com/LegislationDetail.aspx?GUID=12FEA8B1-BB0A-4905-B8D2-48925C5512FD&ID=8158449&Options=&Search=
+    date: 2026-08-05
+  - title: Aug. 5, 2026 Municipal Council meeting minutes
+    publisher: City of Newark Municipal Council (Legistar)
+    url: https://newark.legistar.com/View.ashx?GUID=A6C8BFD1-3E01-4F99-B2B2-BB17DBD7559D&ID=1432058&M=M
     date: 2026-08-05
   - title: New Jersey 2024 Annual Performance Report — Capital Projects Fund
     publisher: State of New Jersey
@@ -54,14 +83,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-16
+    date: 2026-12-06
   verdict: corrected
-  notes: Confirmed the council’s 8-0 vote and both grant amounts. Updated the status using the October construction extension and narrowed unsupported descriptions of eligibility and operations.
+  notes: Confirmed the action, grant amounts, council credit and 8–0 roll call. Narrowed the planned services and clarified that no official record found through Dec. 6 confirms completion after the Nov. 30 construction deadline.
 source_key: newark-26-1068
 ---
 
 Newark is buying, renovating and planning to operate a community resource center where residents can get help with housing, health care and work. On May 27, 2026, the New Jersey Department of Community Affairs notified the city that it had awarded an additional $1,316,188. That raised the grant from $6,732,267 to $8,048,455, with no city money required. The grant includes federal Capital Projects Fund money from the American Rescue Plan.
 
-New Jersey's Capital Projects Fund report says the state is partnering with Newark, the North Jersey Community Research Initiative and Bridges Outreach to develop the center near Newark Penn Station. The original federal award was described in March 2024 as expanding services from NJCRI's Crossroads center for homeless adults and Project WOW for LGBTQIA+ youth into a multipurpose downtown facility. Plans include housing navigation, health and workforce services, meals, showers, laundry and free high-speed internet. The facility will be open to the public, with a focus on unsheltered Newark residents, especially people experiencing chronic homelessness.
+New Jersey's Capital Projects Fund report says the state is partnering with Newark, the North Jersey Community Research Initiative and Bridges Outreach to develop the center near Newark Penn Station. The original federal award was described in March 2024 as expanding services from NJCRI's Crossroads center for homeless adults and Project WOW for LGBTQIA+ youth into a multipurpose downtown facility. Plans include housing navigation, health and workforce services, meals, showers, laundry, and phone and internet service. The facility will be open to the public, with a focus on unsheltered Newark residents, especially people experiencing chronic homelessness.
 
-The Council of the Whole sponsored the grant amendment, and the Municipal Council adopted it 8-0 on Aug. 5, with one member absent. Council President Luis Quintana led the body. On Oct. 7, the council extended the center's renovation contract through Nov. 30 because the project still needed to be completed. The grant runs through Dec. 31, 2026.
+The Council of the Whole sponsored the grant amendment, and the Municipal Council adopted it 8-0 on Aug. 5, with one member absent. Council President Luis Quintana led the body. On Oct. 7, the council extended the center's renovation contract through Nov. 30 because the project still needed to be completed. No later official record found through Dec. 6 confirms completion. The grant period runs through Dec. 31, 2026.
