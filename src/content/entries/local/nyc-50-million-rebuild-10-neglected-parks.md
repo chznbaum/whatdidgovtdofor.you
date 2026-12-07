@@ -21,9 +21,9 @@ impact:
     label: New Yorkers the city says the 10 parks serve
 status:
   state: phasing-in
-  as_of: 2026-09-29
-  note: "Included in the fiscal 2027 adopted capital budget. As of Sept. 29, 2026, community design was underway: NYC Parks scheduled a community input meeting for Morris Mesa Playground for that day. The September capital commitment plan schedules major construction commitments for some sites as late as June 2032 and June 2033."
-  source: https://www.nycgovparks.org/events/2026/09/29/morris-mesa-playground-reconstruction-community-input-meetin
+  as_of: 2026-10-07
+  note: Included in the fiscal 2027 adopted capital budget. On Oct. 7, 2026, NYC Parks listed Vladeck Park and St. Nicholas Park's 133rd Street Playground in pre-design and said the necessary funding for the projects discussed in the consultation was secured. The September capital commitment plan schedules major construction commitments for some sites as late as June 2032 and June 2033.
+  source: https://www.nyc.gov/assets/manhattancb3/downloads/resources/FY-2028-Budget-Consulation/DPR-Manhattan-Borough-Budget-Consultations-FY2028.pdf#page=4
 credit:
   - official: zohran-mamdani
     role: proposed
@@ -49,6 +49,10 @@ sources:
   - title: FY 2027 September Capital Commitment Plan - Volume 3
     publisher: NYC Mayor's Office of Management and Budget
     url: https://www.nyc.gov/assets/omb/downloads/pdf/ccp/fy27/ccp-09-26c.pdf
+  - title: FY 2028 Borough Budget Consultations - Manhattan Department of Parks and Recreation
+    publisher: NYC Department of Parks and Recreation
+    url: https://www.nyc.gov/assets/manhattancb3/downloads/resources/FY-2028-Budget-Consulation/DPR-Manhattan-Borough-Budget-Consultations-FY2028.pdf
+    date: 2026-10-07
   - title: Mayor Zohran Mamdani announces $19.5M for Bronx park upgrades as part of citywide investment
     publisher: Bronx Times
     url: https://www.bxtimes.com/zohran-mamdani-announces-bronx-park-upgrades/
@@ -77,14 +81,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-07
   verdict: corrected
-  notes: Confirmed the allocation, ten sites, beneficiary count, budget adoption, credits, and rollout. Updated the timeline to match the newer official capital plan.
+  notes: Confirmed the $50 million allocation, 10 sites, 116,500-person estimate, budget adoption, credits, and construction-commitment dates. Updated the status with newer Parks evidence and narrowed the description of community input to what the sources support.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 
 New York City is spending $50 million to fully rebuild 10 neighborhood parks and playgrounds that have gone without major upgrades for years. The sites are in neighborhoods with high need: Mott, Fountain of Youth and Morris Mesa playgrounds in the Bronx; Van Dyke, Roebling and Elizabeth Stroud playgrounds in Brooklyn; Vladeck Park and the 133rd Street playground in St. Nicholas Park in Manhattan; Corona Health Sanctuary in Queens; and Kaltenmeier Playground on Staten Island. The three Bronx sites alone get $19.5 million.
 
-You don't need to apply for anything. Before each design is drawn, NYC Parks holds community meetings where neighbors say how they use the park and what they want, such as new play equipment, seating, courts and more green space. The September capital plan schedules major construction commitments for some sites as late as June 2032 and June 2033.
+You don't need to apply for anything. At the start of design, NYC Parks holds community meetings where neighbors can explain how they use the park and what they want the rebuilt space to include. The September capital plan schedules major construction commitments for some sites as late as June 2032 and June 2033.
 
 Mayor Zohran Mamdani and Parks Commissioner Tricia Shimamura announced the money in March 2026 as part of the mayor's proposed fiscal 2027 capital spending. Council Finance Chair Linda Lee sponsored Resolution 542, which the City Council adopted on June 30. The September commitment plan continued to list the reconstruction projects. The work runs through the Community Parks Initiative, which has finished 70 park rebuilds over the past decade. With these 10, the program has 57 active projects. Advocates noted that the mayor's overall parks budget still fell short of his campaign pledge to give parks 1% of city spending.

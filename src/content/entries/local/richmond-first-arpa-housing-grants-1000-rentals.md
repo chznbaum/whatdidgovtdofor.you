@@ -19,16 +19,13 @@ impact:
     label: first round of Richmond's federal relief money set aside for affordable housing
 status:
   state: phasing-in
-  as_of: 2026-10-08
-  note: The award list was amended in 2022 and 2023, and in December 2024 the council recaptured $250,000 from one first-round project for reallocation. In October 2026, the city said its $1 million investment in the 150-unit Pinnacle at Afton had brought those income-restricted units into its affordable-housing portfolio. The announcement did not give a current completion count for the entire first round; the city's 2025 programwide report had said most ARPA-backed units were expected in 2026.
+  as_of: 2026-12-07
+  note: The award list was amended in 2022 and 2023, and in December 2024 the council recaptured $250,000 from one first-round project for reallocation. By September 2026, the city said many of the roughly 2,135 units in its programwide ARPA-backed housing pipeline had begun leasing. In October 2026, the city said its $1 million investment in the 150-unit Pinnacle at Afton had brought those income-restricted units into its affordable-housing portfolio. The city did not give a current completion count for the entire first round.
   source: https://www.rva.gov/index.php/press-releases-and-announcements-mayors-office/news/remarks-delivered-mayor-danny-avula-affordable
 credit:
   - official: levar-stoney
     role: proposed
     note: Patron of the ordinance; his administration recommended the awards
-  - official: sherrill-hampton
-    role: proposed
-    note: Led the housing department that ran the application process and sent the award recommendations to the council
   - official: richmond-city-council
     role: voted-yes
     note: Approved 8-0 on its consent agenda on April 25, 2022
@@ -76,10 +73,10 @@ sources:
     publisher: City of Richmond (Legistar)
     url: https://richmondva.legistar.com/LegislationDetail.aspx?FullText=1&GUID=FADE977C-37FB-43E3-BDB9-396D26EF3A48&ID=7019882
     date: 2024-12-09
-  - title: PY 2024/FY 2025 Consolidated Annual Performance Evaluation Report
+  - title: PY 2025/FY 2026 Consolidated Annual Performance Evaluation Report (draft)
     publisher: City of Richmond Department of Housing and Community Development
-    url: https://www.rva.gov/sites/default/files/2025-09/PY2024%20FY2025%20CAPER%20-%20For%20Public%20Review_0.pdf
-    date: 2025-09-10
+    url: https://rva.gov/sites/default/files/2026-09/DRAFT%20-%20PY25%20CAPER%20-%20For%20Public%20Display_0.pdf
+    date: 2026-09-08
   - title: Afton Avenue Apartments 2024 Federal Low-Income Housing Tax Credit application
     publisher: Virginia Housing
     url: https://s-www.virginiahousing.com/-/media/docs/partners/rental-housing/historical-tax-credits-data/2024/4-pct/afton-avenue-apartments---application.pdf?hash=C342102EF309D9A0B390A851A2A49B42&sc_lang=en
@@ -97,9 +94,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-20
+    date: 2026-12-07
   verdict: corrected
-  notes: Confirmed the ordinance, $10 million award round, 1,000-plus rental figure, patron, roll call, amendments, and net impact. Updated the status with 2026 evidence and added the housing director who oversaw the application and award-recommendation process.
+  notes: Confirmed the ordinance, vote, award figures, amendments, funding source, and Afton opening. Removed an unsupported individual credit and refreshed the status with the latest official program report.
 source_key: richmond-ord-2022-104
 ---
 
@@ -107,4 +104,4 @@ In spring 2022, Richmond approved its first round of federal pandemic-relief awa
 
 Residents do not apply to the city for the development money. It goes to housing providers. People apply to rent or buy the resulting homes, which have income limits; preservation awards can also help existing residents remain in affordable homes.
 
-The city opened applications for the $10 million round in December 2021. Mayor Levar Stoney was the ordinance's patron, and Housing and Community Development Director Sherrill Hampton's department ran the application process and sent the award recommendations to the council. The City Council approved them 8-0 on April 25, 2022. A 2023 city resolution said the first $10 million supported more than 1,000 affordable rental units, but it did not establish that all those homes were finished. The city later revised the award list and recaptured $250,000 from one project for reallocation. By October 2026, the city said the $1 million first-round-backed Pinnacle at Afton had added 150 income-restricted apartments. It did not give a current completion count for the whole first round. The awards used federal relief money rather than a new city tax.
+The city opened applications for the $10 million round in December 2021. A city review panel scored the applications, and Mayor Levar Stoney was the ordinance's patron. The City Council approved the awards 8-0 on April 25, 2022. A 2023 city resolution said the first $10 million supported more than 1,000 affordable rental units, but it did not establish that all those homes were finished. The city later revised the award list and recaptured $250,000 from one project for reallocation. By October 2026, the city said the $1 million first-round-backed Pinnacle at Afton had added 150 income-restricted apartments. It did not give a current completion count for the whole first round. The awards used federal relief money rather than a new city tax.

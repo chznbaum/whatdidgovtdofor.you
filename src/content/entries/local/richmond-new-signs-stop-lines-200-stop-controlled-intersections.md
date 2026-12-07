@@ -71,9 +71,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-07
   verdict: pass
-  notes: Confirmed the ordinance, project scope, funding, adoption date, rollout status, and every credit against primary records. The entry accurately preserves uncertainty about how many intersections are finished.
+  notes: Confirmed the ordinance, project scope, funding, adoption date, rollout status and credits against primary records. I also searched through Dec. 7, 2026 for cancellation, funding cuts or later completion updates and found none.
 source_key: richmond-ord-2024-290
 ---
 

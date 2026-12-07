@@ -73,9 +73,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-07
   verdict: pass
-  notes: Confirmed the funding resolution, sponsor, 5–0 vote, $500,000 cap, June one-pitch authorization, beneficiaries, and status. No later reliable evidence showed the permanent pitch completed, cancelled, blocked, or defunded.
+  notes: Confirmed the $500,000 authorization, one-pitch construction action, Gabela’s sponsorship, 5–0 vote, beneficiaries, and current status; no later reliable evidence showed the permanent pitch completed, cancelled, blocked, or defunded.
 source_key: miami-council-3574-r-26-0235
 ---
 

@@ -33,6 +33,33 @@ credit:
   - official: lori-berman
     role: cosponsored
     note: Co-introduced SB 1570
+  - official: james-buchanan
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: kimberly-daniels
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: anna-eskamani
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: johanna-lopez
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: randy-maggard
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: bill-partington
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: susan-plasencia
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: dana-trabulsy
+    role: cosponsored
+    note: Co-introduced HB 1405
+  - official: susan-valdes
+    role: cosponsored
+    note: Co-introduced HB 1405
   - official: ron-desantis
     role: signed
 votes:
@@ -75,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
-  verdict: pass
-  notes: Confirmed the enacted law, funding, eligibility, sponsors, signature and effective dates, and both official roll calls. The current statute remains in force, and no later repeal, funding cut, court block, or rollout update was found through Dec. 6, 2026.
+    date: 2026-12-07
+  verdict: corrected
+  notes: Confirmed the enacted text, funding, eligibility, dates, rollout evidence, current statute, and both unanimous roll calls. Added the House co-introducers omitted from the credit list.
 source_key: fl-2026-172
 ---
 

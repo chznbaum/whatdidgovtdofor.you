@@ -71,9 +71,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-07
   verdict: pass
-  notes: Confirmed the $344,988 grant, June 2 approval and named 5-0 vote, the program’s post-overdose treatment work, and Aug. 18 evidence that services were operating. No later cancellation, expiration, or funding rollback was found through Dec. 6, 2026.
+  notes: Confirmed the $344,988 grant, its treatment-linkage purpose, June 2 approval and named 5–0 vote, Aug. 18 operating evidence, and correct credit. No later cancellation, expiration, or funding rollback was found through Dec. 7, 2026.
 source_key: fort-lauderdale-26-0084
 ---
 

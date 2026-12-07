@@ -1,6 +1,6 @@
 ---
 title: Parts of Commerce Road, Bells Road and Broad Rock Boulevard get repaved
-dek: Richmond accepted $1.39 million in state paving money in June 2025. It pays to mill and resurface four worn stretches of Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond and to bring their curb ramps up to ADA standards.
+dek: Richmond accepted $1.39 million in VDOT paving money in June 2025. It pays to mill and resurface four worn stretches of Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond and make accessibility upgrades required by the ADA.
 level: local
 jurisdiction: richmond
 action:
@@ -13,7 +13,7 @@ topics:
 who_benefits: People who drive, ride the bus, walk or roll along Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond.
 impact:
   - figure: $1.39 million
-    label: in VDOT paving money for milling, resurfacing and ADA curb ramp upgrades
+    label: in VDOT paving money for milling, resurfacing and ADA accessibility upgrades
   - figure: "4"
     label: stretches of Commerce, Bells and Broad Rock roads being repaved
 status:
@@ -98,14 +98,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
-  verdict: pass
-  notes: Confirmed the funding, four segments, project scope, ordinance dates, credits, and 8-0 vote against Richmond and VDOT records. No newer authoritative source established completion or cancellation, so the documented phasing-in status remains appropriate.
+    date: 2026-12-07
+  verdict: corrected
+  notes: Confirmed the ordinance, funding, four projects, credits, CTB approval, and 8-0 council vote. Corrected an unsupported curb-ramp detail, one segment’s location, and the description of the funding source.
 source_key: richmond-ord-2025-141
 ---
 
-The funded work covers milling and resurfacing four worn stretches of road in South Richmond and upgrading their curb ramps to meet ADA standards. Two stretches are on Commerce Road south of Walmsley Boulevard. The others are Bells Road from Lynhaven Avenue to Commerce Road, and Broad Rock Boulevard from Pompey Springs Road to Deloak Avenue. You don't have to apply for anything: the city does the work.
+The funded work covers milling and resurfacing four worn stretches of road in South Richmond and making accessibility upgrades required by the ADA. One Commerce Road stretch runs from Walmsley Boulevard to Bells Road; the other runs from Walmsley Boulevard to the Philip Morris entrance near the railroad tracks. The remaining stretches are Bells Road from Lynhaven Avenue to Commerce Road, and Broad Rock Boulevard from Pompey Springs Road to Deloak Avenue. You don't have to apply for anything: the city does the work.
 
-The money comes from the Virginia Department of Transportation's Primary Extension paving program. The program repaves state and U.S. routes that run through cities, ranking them by how badly the pavement has worn. Richmond applied in December 2023 under Mayor Levar Stoney. In June 2024, the Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, approved $1,526,088 for the four stretches. After $140,188 in VDOT administrative costs, $1,385,900 goes to the city to cover construction, and the state reimburses all of it.
+The money comes from the Virginia Department of Transportation's Primary Extension paving program. The program repaves state and U.S. routes that run through cities, ranking them by how badly the pavement has worn. Richmond applied in December 2023 under Mayor Levar Stoney. In June 2024, the Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, approved $1,526,088 for the four stretches. After $140,188 in VDOT administrative costs, $1,385,900 goes to the city to cover construction, and VDOT reimburses the full construction amount.
 
 Stoney was the patron of the ordinance authorizing agreements for the four paving projects. After Mayor Danny Avula took office, his administration brought the ordinance to accept the money and add it to the Department of Public Works' Complete Streets budget. City Council adopted it 8-0 on its consent agenda on June 23, 2025.
