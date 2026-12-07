@@ -98,9 +98,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-05
+    date: 2026-12-06
   verdict: pass
-  notes: Confirmed the ordinance, $1,385,900 reimbursement, four road segments, CTB allocation, credits, and 8-0 vote. No newer source established completion, so the July 2025 procurement milestone and phasing-in status remain appropriate.
+  notes: Confirmed the funding, four segments, project scope, ordinance dates, credits, and 8-0 vote against Richmond and VDOT records. No newer authoritative source established completion or cancellation, so the documented phasing-in status remains appropriate.
 source_key: richmond-ord-2025-141
 ---
 
