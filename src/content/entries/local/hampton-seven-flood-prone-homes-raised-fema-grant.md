@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-08
   verdict: pass
-  notes: Confirmed the resolution, funding split, seven/eight-home conflict, homeowner costs, credit, and federal funding origin. No project-specific completion, cancellation, or extension was found through Dec. 6, 2026.
+  notes: Confirmed the council action, funding split, seven/eight-home discrepancy, homeowner costs, credit, and federal funding origin. Searches through Dec. 8, 2026 found newer activity under the broader DR-4512 award but no later completion, cancellation, or other status record specific to this project.
 source_key: hampton-24-0158
 ---
 

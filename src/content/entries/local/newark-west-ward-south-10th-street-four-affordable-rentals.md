@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-08
   verdict: pass
-  notes: Confirmed the resolution terms, sponsors, 9–0 vote, sale figures, deadlines, fund split, contractor requirement, and reverter. Current parcel data still lists Newark as owner, and no later transfer, permit, extension, cancellation, or amendment was found.
+  notes: Confirmed the project terms, sponsors, unanimous vote, sale figures, deadlines, and redevelopment requirements against Newark’s official Legistar record and final minutes. Current parcel records still show the lot as public property, and no later transfer, permit, extension, amendment, or cancellation was found.
 source_key: newark-26-0849
 ---
 

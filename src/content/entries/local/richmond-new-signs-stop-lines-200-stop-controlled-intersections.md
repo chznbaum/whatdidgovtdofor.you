@@ -27,14 +27,20 @@ credit:
     role: proposed
     note: Mayor; patron of the ordinance
   - official: bobby-vincent-jr
-    role: proposed
-    note: Public Works director; led the department that secured the grant and pursued the agreement
+    role: secured-funding
+    note: Led the Public Works department that secured the competitive safety funding
   - official: louise-lockett-gordon
     role: led
     note: Chaired the commission that supported the city's application for this project
   - official: richmond-safe-and-healthy-streets-commission
     role: voted-yes
     note: Supported the city's Highway Safety Improvement Program application
+  - official: shep-miller
+    role: issued
+    note: Chaired the Commonwealth Transportation Board when it unanimously approved the project's $3,534,388 allocation on Feb. 21, 2023
+  - official: commonwealth-transportation-board
+    role: voted-yes
+    note: Unanimously added the fully funded project to Virginia's Six-Year Improvement Program
   - official: richmond-city-council
     role: voted-yes
     note: Adopted the ordinance on Dec. 9, 2024
@@ -47,6 +53,10 @@ sources:
     publisher: City of Richmond Department of Public Works
     url: https://rva.gov/press-releases-and-announcements-public-works/news/city-awarded-8859934-virginia-highway-safety
     date: 2023-02-22
+  - title: Addition of projects to the revised FY 2023–2028 Six-Year Improvement Program
+    publisher: Commonwealth Transportation Board
+    url: https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2023/feb/res/15.pdf
+    date: 2023-02-21
   - title: FY 2025–2030 Six-Year Improvement Program, UPC 123018
     publisher: Virginia Department of Transportation
     url: https://syip.virginiadot.org/reports/305/FY25-FINAL.pdf#page=500
@@ -54,10 +64,6 @@ sources:
   - title: Richmond Safe and Healthy Streets Commission annual report 2024
     publisher: Richmond Safe and Healthy Streets Commission
     url: https://www.rva.gov/sites/default/files/2025-02/Safe%20and%20Healthy%20Streets%20Commission.pdf
-  - title: High visibility crosswalks installed at various intersections in the Fan
-    publisher: City of Richmond Department of Public Works
-    url: https://www.rva.gov/sites/default/files/2019-09/press20190604.pdf
-    date: 2019-06-04
   - title: City of Richmond continues commitment to Vision Zero
     publisher: City of Richmond
     url: https://rva.gov/press-releases-and-announcements/news/city-richmond-continues-commitment-vision-zero
@@ -71,15 +77,15 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
-  verdict: pass
-  notes: Confirmed the ordinance, project scope, funding, adoption date, rollout status, and every credit against primary records. The entry accurately preserves uncertainty about how many intersections are finished.
+    date: 2026-12-08
+  verdict: corrected
+  notes: Confirmed the scope, funding, ordinance, rollout status, and current absence of a cancellation or repeal. Added the state officials who approved the project funding and corrected Bobby Vincent Jr.’s role.
 source_key: richmond-ord-2024-290
 ---
 
 Richmond is putting new signs and paint at up to 200 intersections that are controlled by stop signs. Each one is set to get new regulatory and warning signs, freshly marked stop lines, and corner clearance marks. Corner clearance marks keep parked cars back from the corner so drivers and people crossing can see each other. You don't need to do anything to benefit. The work happens on city streets, and the city chose locations on its High Injury Street Network, in pedestrian safety corridors, or in underserved neighborhoods.
 
-The money comes through Virginia's Highway Safety Improvement Program. VDOT's final six-year program allocated both federal and state safety funds to the stop-controlled-intersection project, with no required local match from Richmond. Funding began in fiscal year 2025, which started July 1, 2024. To use the money, the city had to approve an agreement with VDOT, which oversees the program.
+The money comes through Virginia's Highway Safety Improvement Program. The Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, unanimously approved the project's $3.53 million allocation on Feb. 21, 2023. VDOT's final six-year program allocated both federal and state safety funds to the project, with no required local match from Richmond. Funding began in fiscal year 2025, which started July 1, 2024. To use the money, the city had to approve an agreement with VDOT, which oversees the program.
 
 Mayor Levar Stoney was the patron of the ordinance that approved the agreement. Public Works Director Bobby Vincent Jr. led the department when it secured the grant. The city also thanked the Safe and Healthy Streets Commission, chaired by Louise Lockett Gordon, for helping seek funding. The City Council's land use and transportation committee recommended the ordinance, and the full council adopted it on Dec. 9, 2024.
 

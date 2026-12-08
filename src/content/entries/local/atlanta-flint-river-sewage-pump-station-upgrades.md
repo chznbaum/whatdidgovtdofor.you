@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-08
   verdict: pass
-  notes: Confirmed the appropriation, project scope, impact figures, committee credit, 13–0 roll call, funding source, beneficiaries, and current status. No completion, cancellation, funding reversal, or other status change was found through Dec. 6, 2026.
+  notes: Confirmed the appropriation, scope, figures, committee-chair credit, and 13–0 roll call against the council records, [city announcement](https://citycouncil.atlantaga.gov/Home/Components/News/News/4622/175?npage=35), and [GEFA plan](https://gefa.georgia.gov/document/document/2025-supplemental-and-base-cwsrf-iup/download). No later completion, cancellation, or funding reversal was found through Dec. 8, 2026.
 source_key: atlanta-council-4108-26-o-1413
 ---
 

@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-08
   verdict: pass
-  notes: Confirmed the consent-order date, settlement figures, eligibility, investigation findings, payment reports, and credit. Recent official reporting still recognizes the settlement, with no evidence of repeal, cancellation, or a successful challenge.
+  notes: Confirmed the consent order, eligibility, figures, action date, credit, and payment reports. Current NYC records still recognize the settlement, with no later official completion notice, reversal, or cancellation found.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 

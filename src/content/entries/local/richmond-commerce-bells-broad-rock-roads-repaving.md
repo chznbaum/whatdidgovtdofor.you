@@ -1,6 +1,6 @@
 ---
 title: Parts of Commerce Road, Bells Road and Broad Rock Boulevard get repaved
-dek: Richmond accepted $1.39 million in state paving money in June 2025. It pays to mill and resurface four worn stretches of Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond and to bring their curb ramps up to ADA standards.
+dek: Richmond accepted $1.39 million in VDOT paving money in June 2025. It pays to mill and resurface four worn stretches of Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond and make accessibility upgrades required by the ADA.
 level: local
 jurisdiction: richmond
 action:
@@ -13,14 +13,14 @@ topics:
 who_benefits: People who drive, ride the bus, walk or roll along Commerce Road, Bells Road and Broad Rock Boulevard in South Richmond.
 impact:
   - figure: $1.39 million
-    label: in VDOT paving money for milling, resurfacing and ADA curb ramp upgrades
+    label: in VDOT paving money for milling, resurfacing and ADA accessibility upgrades
   - figure: "4"
     label: stretches of Commerce, Bells and Broad Rock roads being repaved
 status:
   state: phasing-in
-  as_of: 2025-07-29
-  note: City Council accepted the money and added it to the Complete Streets budget on June 23, 2025. A July 29, 2025 bid tabulation shows that the four-project contract reached procurement. No later city source we could find says whether the paving is finished, so the status remains phasing-in.
-  source: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
+  as_of: 2025-09-25
+  note: Richmond announced alternating lane closures for paving on Commerce Road, Bells Road and Broad Rock Boulevard from Sept. 30 through Oct. 31, 2025. No later city source we could find confirms that all four stretches and the accessibility work were finished, so the latest confirmed status remains phasing-in.
+  source: https://richmondvastreetcloser.blogspot.com/2025/09/lane-closure-broad-rock-blvd-bells-road.html
 credit:
   - official: levar-stoney
     role: proposed
@@ -89,6 +89,10 @@ sources:
     publisher: Lakewave
     url: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
     date: 2025-07-29
+  - title: Lane Closure – Broad Rock Blvd, Bells Road & Commerce Road
+    publisher: City of Richmond Department of Public Works
+    url: https://richmondvastreetcloser.blogspot.com/2025/09/lane-closure-broad-rock-blvd-bells-road.html
+    date: 2025-09-25
 featured: false
 verification:
   writer:
@@ -98,14 +102,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
-  verdict: pass
-  notes: Confirmed the funding, four segments, project scope, ordinance dates, credits, and 8-0 vote against Richmond and VDOT records. No newer authoritative source established completion or cancellation, so the documented phasing-in status remains appropriate.
+    date: 2026-12-08
+  verdict: corrected
+  notes: Confirmed the ordinance, four resurfacing projects, funding, CTB approval, credits, and 8-0 council vote. Updated the status to the newest official project evidence; Richmond announced fall 2025 paving work, but no later official source confirms that every project was completed.
 source_key: richmond-ord-2025-141
 ---
 
-The funded work covers milling and resurfacing four worn stretches of road in South Richmond and upgrading their curb ramps to meet ADA standards. Two stretches are on Commerce Road south of Walmsley Boulevard. The others are Bells Road from Lynhaven Avenue to Commerce Road, and Broad Rock Boulevard from Pompey Springs Road to Deloak Avenue. You don't have to apply for anything: the city does the work.
+The funded work covers milling and resurfacing four worn stretches of road in South Richmond and making accessibility upgrades required by the ADA. One Commerce Road stretch runs from Walmsley Boulevard to Bells Road; the other runs from Walmsley Boulevard to the Philip Morris entrance near the railroad tracks. The remaining stretches are Bells Road from Lynhaven Avenue to Commerce Road, and Broad Rock Boulevard from Pompey Springs Road to Deloak Avenue. You don't have to apply for anything: the city does the work.
 
-The money comes from the Virginia Department of Transportation's Primary Extension paving program. The program repaves state and U.S. routes that run through cities, ranking them by how badly the pavement has worn. Richmond applied in December 2023 under Mayor Levar Stoney. In June 2024, the Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, approved $1,526,088 for the four stretches. After $140,188 in VDOT administrative costs, $1,385,900 goes to the city to cover construction, and the state reimburses all of it.
+The money comes from the Virginia Department of Transportation's Primary Extension paving program. The program repaves state and U.S. routes that run through cities, ranking them by how badly the pavement has worn. Richmond applied in December 2023 under Mayor Levar Stoney. In June 2024, the Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, approved $1,526,088 for the four stretches. After $140,188 in VDOT administrative costs, $1,385,900 goes to the city to cover construction, and VDOT reimburses the full construction amount.
 
 Stoney was the patron of the ordinance authorizing agreements for the four paving projects. After Mayor Danny Avula took office, his administration brought the ordinance to accept the money and add it to the Department of Public Works' Complete Streets budget. City Council adopted it 8-0 on its consent agenda on June 23, 2025.

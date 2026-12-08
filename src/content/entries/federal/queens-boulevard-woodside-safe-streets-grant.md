@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
-  verdict: corrected
-  notes: Confirmed the grant, scope, figures, schedule, status, and credited roles against federal and NYC records. Trimmed the explainer to meet the content guide’s length limit.
+    date: 2026-12-08
+  verdict: pass
+  notes: Confirmed the executed award amount, project scope, injury figures, schedule, current status, and credited roles against federal records and current NYC sources.
 source_key: nyc-mayor-2023-12-mayor-adams-nearly-30-million-federal-funding-queens-boulevard-safety-improvements
 ---
 

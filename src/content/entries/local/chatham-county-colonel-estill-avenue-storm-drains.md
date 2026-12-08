@@ -54,9 +54,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-06
+    date: 2026-12-08
   verdict: pass
-  notes: Confirmed the contract award, amount, scope, location, bid comparison, unanimous approval, funding, credit, and September construction activity. Current searches found no later completion, cancellation, or funding-cut record.
+  notes: Confirmed the contract award, $469,380 amount, drainage scope, location, funding, credit, and September construction activity. Searches through Dec. 8 found no later completion, cancellation, funding cut, or contract change.
 source_key: chatham-county-council-1908-agenda-item-11-17-i
 ---
 
