@@ -211930,5 +211930,215 @@
   "reason": "triage: budget amendment, government itself",
   "impact": 1,
   "date": "2026-12-06"
+ },
+ "us-fr-2026-24834": {
+  "decision": "skip",
+  "reason": "triage: final FDA rule, but only better risk communication on sunlamps",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "camden-county-news-camden-county-roadwork-projects-60": {
+  "decision": "skip",
+  "reason": "triage: weekly roadwork notice",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "essex-county-news-18467": {
+  "decision": "skip",
+  "reason": "triage: procedural CDBG scope change notice",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "essex-county-news-18471": {
+  "decision": "skip",
+  "reason": "triage: procedural CDBG scope change notice",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "hampton-news-6104": {
+  "decision": "skip",
+  "reason": "triage: presentation on plans, no enacted action",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "hampton-news-6105": {
+  "decision": "skip",
+  "reason": "triage: survey on hiring",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "henrico-news-183157": {
+  "decision": "skip",
+  "reason": "triage: appointment",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "metro-atlanta-news-do-atlantans-want-to-fill-the-missing-middle": {
+  "decision": "skip",
+  "reason": "triage: blog post, no action",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "nj-gov-20261207a": {
+  "decision": "skip",
+  "reason": "triage: request to delay; Medicaid work rules are a harm, not a win",
+  "impact": 2,
+  "date": "2026-12-08"
+ },
+ "nj-gov-20261207d": {
+  "decision": "skip",
+  "reason": "triage: op-ed, no enacted action",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "nj-pl2026-c111": {
+  "decision": "skip",
+  "reason": "triage: appropriation reassignment to one nonprofit, tiny",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "nj-pl2026-c112": {
+  "decision": "skip",
+  "reason": "triage: revises language of a residency program appropriation",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-announces-construction-underway-on-five-new-public": {
+  "decision": "promising",
+  "reason": "triage: construction underway on five park restrooms; modest local service, funded",
+  "impact": 2,
+  "date": "2026-12-08"
+ },
+ "richmond-news-22026": {
+  "decision": "skip",
+  "reason": "triage: meeting materials link",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "richmond-news-city-portfolios": {
+  "decision": "skip",
+  "reason": "triage: administrative page",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "savannah-news-3439": {
+  "decision": "skip",
+  "reason": "triage: survey launch",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "st-louis-county-news-43524ec": {
+  "decision": "skip",
+  "reason": "triage: committee meeting",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "st-louis-county-news-43543bc": {
+  "decision": "skip",
+  "reason": "triage: accident notice",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "st-louis-county-news-fdl-4": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "st-louis-county-news-fdl-5": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "st-louis-county-news-fdl-6": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "st-louis-county-news-fdl-7": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "st-louis-county-news-st-louis-county-suicide-prevention-coalition-provides-message-of-support-during-holiday-season": {
+  "decision": "skip",
+  "reason": "triage: awareness message",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "us-grant-fema-20261207-fema-approves-more-530000-funding-help-communities-recover-recent-disasters": {
+  "decision": "skip",
+  "reason": "triage: small Virginia FEMA project, details unclear",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "va-gov-1130801": {
+  "decision": "skip",
+  "reason": "triage: executive order on small business red tape, benefits businesses",
+  "impact": 2,
+  "date": "2026-12-08"
+ },
+ "va-gov-1130802": {
+  "decision": "skip",
+  "reason": "triage: job announcement for a wealth firm",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "va-gov-1130810": {
+  "decision": "skip",
+  "reason": "triage: reactions to executive order",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "fl-eo-2026-259": {
+  "decision": "skip",
+  "reason": "triage: emergency declaration extension",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "fl-eo-2026-260": {
+  "decision": "skip",
+  "reason": "triage: emergency declaration extension",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "minneapolis-lims-2026-01279-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: construction bid for a civic building",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "minneapolis-lims-2026-01285-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: contract amendment for a safety center, cost overrun",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "minneapolis-lims-2026-01287-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: contract amendment funding lead pipe replacement, continuing existing program",
+  "impact": 2,
+  "date": "2026-12-08"
+ },
+ "minneapolis-lims-2026-01311-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: snow removal contract for business district",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "minneapolis-lims-2026-01321-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: guideline revision to restrict enrollment, unclear benefit",
+  "impact": 1,
+  "date": "2026-12-08"
+ },
+ "minneapolis-lims-2026-01323-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: $6,969 camera grant for police lab",
+  "impact": 1,
+  "date": "2026-12-08"
  }
 }

@@ -11,7 +11,7 @@ action:
 topics:
   - housing
   - health
-who_benefits: Newark residents, especially people who are unsheltered or experiencing chronic homelessness, who need housing, health, basic-needs and job services.
+who_benefits: More than 2,000 Newark residents are expected to benefit, especially people who are unsheltered or experiencing chronic homelessness and need housing, health, basic-needs and job services.
 impact:
   - figure: $1.32 million
     label: added state grant money accepted by Newark in August 2026
@@ -19,8 +19,8 @@ impact:
     label: total grant for the drop-in center, with no city money required
 status:
   state: phasing-in
-  as_of: 2026-10-07
-  note: The latest official record found, adopted Oct. 7, said the renovation still needed to be completed and extended the construction contract through Nov. 30. No later official record found through Dec. 7 confirms completion. The grant period runs through Dec. 31, 2026.
+  as_of: 2026-12-08
+  note: The latest official record found, adopted Oct. 7, said the renovation still needed to be completed and extended the construction contract through Nov. 30. No later official record found through Dec. 8 confirms completion. The grant period runs through Dec. 31, 2026.
   source: https://newark.legistar.com/LegislationDetail.aspx?GUID=39831807-AF98-419E-B75A-00AD5AD0A09E&ID=8258390&Options=&Search=
 credit:
   - official: luis-quintana
@@ -83,9 +83,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-07
+    date: 2026-12-08
   verdict: corrected
-  notes: Confirmed the grant amounts, services, council credit, 8–0 roll call, and construction extension. Updated the status search through Dec. 7; the [Oct. 7 official record](https://newark.legistar.com/LegislationDetail.aspx?GUID=39831807-AF98-419E-B75A-00AD5AD0A09E&ID=8258390&Options=&Search=) remains the latest project update found.
+  notes: Confirmed the grant amounts, services, council credit, and 8–0 vote. Added the state’s estimated beneficiary count and updated the status search through Dec. 8.
 source_key: newark-26-1068
 ---
 
@@ -93,4 +93,4 @@ Newark is buying, renovating and planning to operate a community resource center
 
 New Jersey's Capital Projects Fund report says the state is partnering with Newark, the North Jersey Community Research Initiative and Bridges Outreach to develop the center near Newark Penn Station. The original federal award was described in March 2024 as expanding services from NJCRI's Crossroads center for homeless adults and Project WOW for LGBTQIA+ youth into a multipurpose downtown facility. Plans include housing navigation, health and workforce services, meals, showers, laundry, and phone and internet service. The facility will be open to the public, with a focus on unsheltered Newark residents, especially people experiencing chronic homelessness.
 
-The Council of the Whole sponsored the grant amendment, and the Municipal Council adopted it 8-0 on Aug. 5, with one member absent. Council President Luis Quintana led the body. On Oct. 7, the council extended the center's renovation contract through Nov. 30 because the project still needed to be completed. No later official record found through Dec. 7 confirms completion. The grant period runs through Dec. 31, 2026.
+The Council of the Whole sponsored the grant amendment, and the Municipal Council adopted it 8-0 on Aug. 5, with one member absent. Council President Luis Quintana led the body. On Oct. 7, the council extended the center's renovation contract through Nov. 30 because the project still needed to be completed. No later official record found through Dec. 8 confirms completion. The grant period runs through Dec. 31, 2026.

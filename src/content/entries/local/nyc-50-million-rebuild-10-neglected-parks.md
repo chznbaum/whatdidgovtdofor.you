@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-07
-  verdict: corrected
-  notes: Confirmed the $50 million allocation, 10 sites, 116,500-person estimate, budget adoption, credits, and construction-commitment dates. Updated the status with newer Parks evidence and narrowed the description of community input to what the sources support.
+    date: 2026-12-08
+  verdict: pass
+  notes: Confirmed the allocation, sites, beneficiary estimate, budget adoption, credits, implementation timeline, and current status against the cited primary records and newer searches.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 

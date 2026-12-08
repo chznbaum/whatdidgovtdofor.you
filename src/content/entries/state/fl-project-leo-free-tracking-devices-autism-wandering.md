@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-07
-  verdict: corrected
-  notes: Confirmed the enacted text, funding, eligibility, dates, rollout evidence, current statute, and both unanimous roll calls. Added the House co-introducers omitted from the credit list.
+    date: 2026-12-08
+  verdict: pass
+  notes: Confirmed the enacted text, credits, dates, funding, eligibility, current statute, rollout evidence, and both unanimous roll calls. No later repeal, block, funding cut, or rollout report was found.
 source_key: fl-2026-172
 ---
 

@@ -18,9 +18,9 @@ impact:
     label: stretches of Commerce, Bells and Broad Rock roads being repaved
 status:
   state: phasing-in
-  as_of: 2025-07-29
-  note: City Council accepted the money and added it to the Complete Streets budget on June 23, 2025. A July 29, 2025 bid tabulation shows that the four-project contract reached procurement. No later city source we could find says whether the paving is finished, so the status remains phasing-in.
-  source: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
+  as_of: 2025-09-25
+  note: Richmond announced alternating lane closures for paving on Commerce Road, Bells Road and Broad Rock Boulevard from Sept. 30 through Oct. 31, 2025. No later city source we could find confirms that all four stretches and the accessibility work were finished, so the latest confirmed status remains phasing-in.
+  source: https://richmondvastreetcloser.blogspot.com/2025/09/lane-closure-broad-rock-blvd-bells-road.html
 credit:
   - official: levar-stoney
     role: proposed
@@ -89,6 +89,10 @@ sources:
     publisher: Lakewave
     url: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
     date: 2025-07-29
+  - title: Lane Closure – Broad Rock Blvd, Bells Road & Commerce Road
+    publisher: City of Richmond Department of Public Works
+    url: https://richmondvastreetcloser.blogspot.com/2025/09/lane-closure-broad-rock-blvd-bells-road.html
+    date: 2025-09-25
 featured: false
 verification:
   writer:
@@ -98,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-07
+    date: 2026-12-08
   verdict: corrected
-  notes: Confirmed the ordinance, funding, four projects, credits, CTB approval, and 8-0 council vote. Corrected an unsupported curb-ramp detail, one segment’s location, and the description of the funding source.
+  notes: Confirmed the ordinance, four resurfacing projects, funding, CTB approval, credits, and 8-0 council vote. Updated the status to the newest official project evidence; Richmond announced fall 2025 paving work, but no later official source confirms that every project was completed.
 source_key: richmond-ord-2025-141
 ---
 

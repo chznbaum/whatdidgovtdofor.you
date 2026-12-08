@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-07
+    date: 2026-12-08
   verdict: pass
-  notes: Confirmed the scope, funding, cost-sharing, and both 9–0 votes against the official Broward County record, and verified the construction solicitation. No later award, cancellation, funding loss, or court action was found through December 7, 2026.
+  notes: Confirmed the project scope, funding amounts, cost sharing, Mark Bogen’s role, and both 9–0 votes against official records and construction documents. No later award, cancellation, funding loss, or court action was found through December 8, 2026.
 source_key: broward-county-26-038
 ---
 
