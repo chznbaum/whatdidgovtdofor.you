@@ -71,9 +71,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
+    date: 2026-12-09
   verdict: pass
-  notes: Confirmed the $344,988 grant, its post-overdose treatment purpose, June 2 approval and 5–0 vote, Mayor Trantalis’s credit, and the August operating evidence. No later cancellation, expiration, court block, or funding rollback was found through Dec. 8, 2026.
+  notes: Confirmed the $344,988 grant, its treatment-linkage purpose, June 2 approval and 5–0 vote, credited officials, and August operating evidence. No later cancellation, expiration, court block, or funding rollback was found through Dec. 9, 2026.
 source_key: fort-lauderdale-26-0084
 ---
 

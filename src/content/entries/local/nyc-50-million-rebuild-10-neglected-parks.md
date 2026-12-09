@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
+    date: 2026-12-09
   verdict: pass
-  notes: Confirmed the allocation, sites, beneficiary estimate, budget adoption, credits, implementation timeline, and current status against the cited primary records and newer searches.
+  notes: Confirmed the allocation and beneficiary count against the [Mayor’s Office announcement](https://www.nyc.gov/mayors-office/news/2026/03/mayor-mamdani-announces--50-million-capital-investment-to-recons), and the adoption, sponsor, schedule, credits, and status against official budget records. No later cancellation, funding cut, or other contrary status evidence was found.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 

@@ -212140,5 +212140,90 @@
   "reason": "triage: $6,969 camera grant for police lab",
   "impact": 1,
   "date": "2026-12-08"
+ },
+ "us-fr-2026-24985": {
+  "decision": "skip",
+  "reason": "triage: Federal workforce discipline rule; mainly affects government itself",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "camden-county-news-camden-county-department-of-health-and-human-services-receives-national-reaccreditation": {
+  "decision": "skip",
+  "reason": "triage: Accreditation award, no direct effect",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "essex-county-news-18474": {
+  "decision": "skip",
+  "reason": "triage: Procurement notice, routine",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "essex-county-news-18477": {
+  "decision": "skip",
+  "reason": "triage: Advisory board meeting notice",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nj-gov-20261208a": {
+  "decision": "skip",
+  "reason": "triage: New state office; mainly government itself, no concrete benefit shown",
+  "impact": 2,
+  "date": "2026-12-09"
+ },
+ "nj-gov-20261208b": {
+  "decision": "drafted",
+  "reason": "The governor committed $5 million in new state money for Code Blue warming centers and shelters this winter, plus $385,000 to run the NJ 211 homeless hotline, so this is a funded action that directly helps people sleeping without adequate shelter.",
+  "file": "src/content/entries/state/nj-code-blue-winter-shelter-funding-2026.md",
+  "impact": 3,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-el-alcalde-mamdani-propone-impuestos-para-los-ricos-y-bajar-el-c": {
+  "decision": "skip",
+  "reason": "triage: Proposal and rally, not enacted",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs": {
+  "decision": "skip",
+  "reason": "triage: Proposal and rally, not enacted",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-sues-citimed-for-defrauding-city-of-3-million-thr": {
+  "decision": "skip",
+  "reason": "triage: Lawsuit over fraud against city; no direct worker benefit",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-remarks-as-prepared-mayor-mamdani-delivers-remarks-at-the-tax-t": {
+  "decision": "skip",
+  "reason": "triage: Rally remarks, no enacted action",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "va-gov-1130864": {
+  "decision": "skip",
+  "reason": "triage: Ticket reciprocity agreement; enforcement, unclear benefit to workers",
+  "impact": 2,
+  "date": "2026-12-09"
+ },
+ "va-gov-1130885": {
+  "decision": "promising",
+  "reason": "triage: $4.7M awarded for rural healthcare apprenticeships; funded, modest",
+  "impact": 2,
+  "date": "2026-12-09"
+ },
+ "union-county-news-126433": {
+  "decision": "skip",
+  "reason": "triage: Volunteer event, not government action",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "us-eo-14440": {
+  "decision": "skip",
+  "reason": "triage: Renaming a national forest; commemorative",
+  "impact": 1,
+  "date": "2026-12-09"
  }
 }

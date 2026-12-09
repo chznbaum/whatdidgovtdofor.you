@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
+    date: 2026-12-09
   verdict: pass
-  notes: Confirmed the grant amount, resolution, 9–0 vote, sponsorship, planned services and locations, licensing requirement, and 2027 launch target. Searches through Dec. 8 found no cancellation, funding cut, court block, or later launch affecting the Union County van.
+  notes: Confirmed the grant amount, resolution, 9–0 vote, sponsorship, services, locations, licensing requirement, and 2027 launch target. Searches through Dec. 9 found no cancellation, funding cut, court block, or later launch affecting the Union County van.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

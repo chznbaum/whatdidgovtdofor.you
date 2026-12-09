@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
-  verdict: corrected
-  notes: Confirmed the scope, funding, ordinance, rollout status, and current absence of a cancellation or repeal. Added the state officials who approved the project funding and corrected Bobby Vincent Jr.’s role.
+    date: 2026-12-09
+  verdict: pass
+  notes: Confirmed the ordinance, project scope, funding and zero city match, credited roles, and phased rollout. Found no later cancellation, repeal, court block, or funding loss.
 source_key: richmond-ord-2024-290
 ---
 

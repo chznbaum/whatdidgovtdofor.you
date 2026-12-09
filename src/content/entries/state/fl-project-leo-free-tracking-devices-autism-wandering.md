@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
+    date: 2026-12-09
   verdict: pass
-  notes: Confirmed the enacted text, credits, dates, funding, eligibility, current statute, rollout evidence, and both unanimous roll calls. No later repeal, block, funding cut, or rollout report was found.
+  notes: Confirmed the enacted law, current statute, funding, eligibility, credits, dates, rollout evidence, and both official roll calls. No later repeal, court block, funding cut, extension, or rollout report was found.
 source_key: fl-2026-172
 ---
 

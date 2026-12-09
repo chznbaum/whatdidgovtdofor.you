@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
+    date: 2026-12-09
   verdict: pass
-  notes: Confirmed the executed award amount, project scope, injury figures, schedule, current status, and credited roles against federal records and current NYC sources.
+  notes: Confirmed the $27.375 million executed award, $188 million project estimate, summer 2027 construction start, scope, injury figures, and credited roles against [USAspending](https://www.usaspending.gov/award/ASST_NON_693JJ32640138_6920) and current [NYC project materials](https://www.nyc.gov/assets/ddc/downloads/presentations/20261006CB2TCPresentationforHWQ1190AQnsBlvdPhaseA.pdf). No later cancellation, rollback, or funding cut was found.
 source_key: nyc-mayor-2023-12-mayor-adams-nearly-30-million-federal-funding-queens-boulevard-safety-improvements
 ---
 
