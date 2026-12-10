@@ -29,7 +29,7 @@ credit:
     role: sponsored
     note: West Ward council member; sponsored the resolution, which covers a lot in his ward
   - official: donna-jackson
-    role: sponsored
+    role: cosponsored
     note: Co-sponsored the resolution
   - official: newark-municipal-council
     role: voted-yes
@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
+    date: 2026-12-10
   verdict: pass
-  notes: Confirmed the project terms, sponsors, unanimous vote, sale figures, deadlines, and redevelopment requirements against Newark’s official Legistar record and final minutes. Current parcel records still show the lot as public property, and no later transfer, permit, extension, amendment, or cancellation was found.
+  notes: Confirmed the housing plan, sale terms, deadlines, sponsors, unanimous vote, and continued city ownership. No later transfer, permit, amendment, extension, cancellation, or construction record was found.
 source_key: newark-26-0849
 ---
 

@@ -212140,5 +212140,983 @@
   "reason": "triage: $6,969 camera grant for police lab",
   "impact": 1,
   "date": "2026-12-08"
+ },
+ "us-fr-2026-24985": {
+  "decision": "skip",
+  "reason": "triage: Federal workforce discipline rule; mainly affects government itself",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "camden-county-news-camden-county-department-of-health-and-human-services-receives-national-reaccreditation": {
+  "decision": "skip",
+  "reason": "triage: Accreditation award, no direct effect",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "essex-county-news-18474": {
+  "decision": "skip",
+  "reason": "triage: Procurement notice, routine",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "essex-county-news-18477": {
+  "decision": "skip",
+  "reason": "triage: Advisory board meeting notice",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nj-gov-20261208a": {
+  "decision": "skip",
+  "reason": "triage: New state office; mainly government itself, no concrete benefit shown",
+  "impact": 2,
+  "date": "2026-12-09"
+ },
+ "nj-gov-20261208b": {
+  "decision": "drafted",
+  "reason": "The governor committed $5 million in new state money for Code Blue warming centers and shelters this winter, plus $385,000 to run the NJ 211 homeless hotline, so this is a funded action that directly helps people sleeping without adequate shelter.",
+  "file": "src/content/entries/state/nj-code-blue-winter-shelter-funding-2026.md",
+  "impact": 3,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-el-alcalde-mamdani-propone-impuestos-para-los-ricos-y-bajar-el-c": {
+  "decision": "skip",
+  "reason": "triage: Proposal and rally, not enacted",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs": {
+  "decision": "skip",
+  "reason": "triage: Proposal and rally, not enacted",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-sues-citimed-for-defrauding-city-of-3-million-thr": {
+  "decision": "skip",
+  "reason": "triage: Lawsuit over fraud against city; no direct worker benefit",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "nyc-mayor-2026-12-remarks-as-prepared-mayor-mamdani-delivers-remarks-at-the-tax-t": {
+  "decision": "skip",
+  "reason": "triage: Rally remarks, no enacted action",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "va-gov-1130864": {
+  "decision": "skip",
+  "reason": "triage: Ticket reciprocity agreement; enforcement, unclear benefit to workers",
+  "impact": 2,
+  "date": "2026-12-09"
+ },
+ "va-gov-1130885": {
+  "decision": "promising",
+  "reason": "triage: $4.7M awarded for rural healthcare apprenticeships; funded, modest",
+  "impact": 2,
+  "date": "2026-12-09"
+ },
+ "union-county-news-126433": {
+  "decision": "skip",
+  "reason": "triage: Volunteer event, not government action",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "us-eo-14440": {
+  "decision": "skip",
+  "reason": "triage: Renaming a national forest; commemorative",
+  "impact": 1,
+  "date": "2026-12-09"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28": {
+  "decision": "skip",
+  "reason": "split into 15 approved actions",
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089": {
+  "decision": "skip",
+  "reason": "split into 24 approved actions",
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270": {
+  "decision": "skip",
+  "reason": "split into 29 approved actions",
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184": {
+  "decision": "skip",
+  "reason": "split into 61 approved actions",
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1648": {
+  "decision": "skip",
+  "reason": "triage: Lien collection procedure",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1649": {
+  "decision": "skip",
+  "reason": "triage: Consulting contract amendment",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1650": {
+  "decision": "skip",
+  "reason": "triage: Routine meter contract extension",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1657": {
+  "decision": "skip",
+  "reason": "triage: Technical zoning correction",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1658": {
+  "decision": "skip",
+  "reason": "triage: Airport on-call electrical contract",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1659": {
+  "decision": "skip",
+  "reason": "triage: Airport curbside contract extension",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1660": {
+  "decision": "skip",
+  "reason": "triage: Airport equipment purchase",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1661": {
+  "decision": "skip",
+  "reason": "triage: Property acquisition step only",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1662": {
+  "decision": "promising",
+  "reason": "triage: Funds signals and street safety; writer checks projects",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1663": {
+  "decision": "skip",
+  "reason": "triage: Sidewalk land acquisition step only",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1665": {
+  "decision": "skip",
+  "reason": "triage: Single-parcel land use change",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1668": {
+  "decision": "skip",
+  "reason": "triage: Alcohol distance exemption for one address",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1675": {
+  "decision": "skip",
+  "reason": "triage: Small visioning engagement grant",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1676": {
+  "decision": "skip",
+  "reason": "triage: Internal IT agreements",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1677": {
+  "decision": "skip",
+  "reason": "triage: Small donation, purpose unclear",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1679": {
+  "decision": "skip",
+  "reason": "triage: Business procurement programs",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1680": {
+  "decision": "skip",
+  "reason": "triage: Festival event funding",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4191": {
+  "decision": "skip",
+  "reason": "triage: Only requests a study",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4359": {
+  "decision": "skip",
+  "reason": "triage: Office furniture purchasing",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4408": {
+  "decision": "skip",
+  "reason": "triage: Routine airfield repairs",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4409": {
+  "decision": "skip",
+  "reason": "triage: Airport terminal restroom upgrade, mainly travelers",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4418": {
+  "decision": "skip",
+  "reason": "triage: Airport air system replacement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4423": {
+  "decision": "skip",
+  "reason": "triage: Internal call center software contract",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4426": {
+  "decision": "skip",
+  "reason": "triage: Individual damage claim",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4427": {
+  "decision": "skip",
+  "reason": "triage: Individual injury claim",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4428": {
+  "decision": "skip",
+  "reason": "triage: Individual damage claim",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4429": {
+  "decision": "skip",
+  "reason": "triage: Individual damage claim",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4458": {
+  "decision": "skip",
+  "reason": "triage: Lawsuit settlement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4459": {
+  "decision": "skip",
+  "reason": "triage: Lawsuit settlement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4460": {
+  "decision": "skip",
+  "reason": "triage: Lawsuit settlement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4461": {
+  "decision": "skip",
+  "reason": "triage: Insurer subrogation settlement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4462": {
+  "decision": "skip",
+  "reason": "triage: City security system contracts",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4463": {
+  "decision": "skip",
+  "reason": "triage: Routine safety equipment purchasing",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4464": {
+  "decision": "skip",
+  "reason": "triage: Bill printing renewal",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4465": {
+  "decision": "skip",
+  "reason": "triage: Routine food purchasing extension",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-r-4466": {
+  "decision": "skip",
+  "reason": "triage: Sculpture custody agreement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-521": {
+  "decision": "skip",
+  "reason": "triage: Routine pump-out service funding",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-522": {
+  "decision": "skip",
+  "reason": "triage: Internal software purchase",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-523": {
+  "decision": "promising",
+  "reason": "triage: Failed seawall replacement; writer checks who benefits",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-524": {
+  "decision": "skip",
+  "reason": "triage: Theater roof maintenance",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-4": {
+  "decision": "skip",
+  "reason": "triage: Tax exemption for one organization",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-5": {
+  "decision": "skip",
+  "reason": "triage: Tax exemption for one organization",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-6": {
+  "decision": "skip",
+  "reason": "triage: Tax exemption for one organization",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-7": {
+  "decision": "skip",
+  "reason": "triage: Tax exemption for one organization",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-8": {
+  "decision": "skip",
+  "reason": "triage: Routine carryover transfer, uses not stated",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-9": {
+  "decision": "skip",
+  "reason": "triage: Farmland easement purchase, little direct effect",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-1": {
+  "decision": "skip",
+  "reason": "triage: Private university zoning approval",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-2": {
+  "decision": "skip",
+  "reason": "triage: Site plan change for private center",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-3": {
+  "decision": "skip",
+  "reason": "triage: Zoning for storage yard",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-4": {
+  "decision": "skip",
+  "reason": "triage: Private rezoning, no affordability shown",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-5": {
+  "decision": "skip",
+  "reason": "triage: Industrial rezoning",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-6": {
+  "decision": "skip",
+  "reason": "triage: Private business permit",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-7": {
+  "decision": "skip",
+  "reason": "triage: Private use permit",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-8": {
+  "decision": "skip",
+  "reason": "triage: Zoning design exception, park not funded here",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-k-9": {
+  "decision": "skip",
+  "reason": "triage: Zoning design exception for garage",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1401": {
+  "decision": "skip",
+  "reason": "The ordinance mainly sets internal city rules for buying surveillance technology (an inventory sorted into tiers, a review panel, impact reports and audits), so it has no direct, tangible effect on residents; the ACLU of Georgia also urged the council to reject the final draft as leaving too much oversight to the city's IT department, so a privacy win can't be clearly shown.",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1453": {
+  "decision": "skip",
+  "reason": "triage: Private developer rezoning",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1469": {
+  "decision": "skip",
+  "reason": "triage: Land use map change",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1487": {
+  "decision": "drafted",
+  "reason": "The Atlanta City Council adopted the ordinance 14-0 on Dec. 7, 2026. It gives up to $815,348 from the General Fund to Intown Cares for street outreach and rehousing for homeless residents, which is a direct, funded service for people who have no housing.",
+  "file": "src/content/entries/local/atlanta-intown-cares-homeless-outreach-rehousing.md",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1530": {
+  "decision": "skip",
+  "reason": "triage: Same North Fork tank project as o-1639",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1541": {
+  "decision": "skip",
+  "reason": "triage: Annexation zoning",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1542": {
+  "decision": "skip",
+  "reason": "triage: Annexation, mainly jurisdictional",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1543": {
+  "decision": "skip",
+  "reason": "triage: Annexation land use designation",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1549": {
+  "decision": "skip",
+  "reason": "triage: Sign waiver",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1572": {
+  "decision": "skip",
+  "reason": "triage: Small private rezoning",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1574": {
+  "decision": "skip",
+  "reason": "triage: Small private rezoning",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1576": {
+  "decision": "skip",
+  "reason": "triage: Private sales permit",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1583": {
+  "decision": "skip",
+  "reason": "triage: Narrow development code rule",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1635": {
+  "decision": "skip",
+  "reason": "triage: No-cost grant extension",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1636": {
+  "decision": "promising",
+  "reason": "triage: Funds water pump station upgrades",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1637": {
+  "decision": "promising",
+  "reason": "triage: Funds green stormwater work; writer checks scope",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1638": {
+  "decision": "skip",
+  "reason": "triage: Same North Fork tank project as o-1639",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1639": {
+  "decision": "skip",
+  "reason": "This adds up to $17.5 million through a change order to Ruby-Collins' existing contract for the North Fork Peachtree Creek tank and pump station, which has been under construction since 2024; the council record doesn't say the money buys anything new for residents, and the agenda PDF couldn't be read to find out.",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1640": {
+  "decision": "skip",
+  "reason": "triage: Design change order, same tank project",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1641": {
+  "decision": "skip",
+  "reason": "triage: Intergovernmental information services",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1642": {
+  "decision": "promising",
+  "reason": "triage: Buys 15.7 acres of forest permanently",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1643": {
+  "decision": "skip",
+  "reason": "triage: Administrative grant MOUs",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1644": {
+  "decision": "drafted",
+  "reason": "The Atlanta City Council adopted 26-O-1644, 14-0, which commits up to $7.75 million in city money to public park improvements at Southside Park, managed by the Atlanta Fulton County Recreation Authority. The council record and Rough Draft Atlanta confirm it, though no source found gives the scope of work or names a sponsor.",
+  "file": "src/content/entries/local/atlanta-southside-park-improvements-afcra.md",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1646": {
+  "decision": "skip",
+  "reason": "triage: Event procurement waiver",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "atlanta-council-4184-26-o-1647": {
+  "decision": "skip",
+  "reason": "triage: Adds penalties to liens; no benefit",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "us-fr-2026-25055": {
+  "decision": "skip",
+  "reason": "triage: TANF state performance formula",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "camden-county-news-commissioners-approve-1-1-million-in-grants-for-recreational-and-historic-enhancement-projects": {
+  "decision": "promising",
+  "reason": "triage: Approved local recreation grants",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "chesterfield-news-7704": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "metro-atlanta-news-connecting-metro-atlanta-how-trails-and-safe-bikeways-are-expanding-everyday-travel-choices": {
+  "decision": "skip",
+  "reason": "triage: Feature article, no action",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "nj-gov-20261209a": {
+  "decision": "skip",
+  "reason": "triage: Open enrollment publicity event",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "nyc-mayor-2026-12-mamdani-administration-announces-debt-demolisher-has-saved-new-y": {
+  "decision": "skip",
+  "reason": "triage: Results report; likely retracted fine amnesty",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-and-governor-hochul-announce-major-steps-to-accele": {
+  "decision": "skip",
+  "reason": "triage: Review procedure progress announcement",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-begins-installing-real-time-arrival-displays-at-mo": {
+  "decision": "drafted",
+  "reason": "NYC DOT began installing real-time bus arrival screens at more than 1,400 bus shelters on Dec. 9, 2026, a service bus riders can now use, confirmed by the mayor's and DOT's own releases.",
+  "file": "src/content/entries/local/nyc-real-time-bus-arrival-screens-1400-shelters.md",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-unveils-comprehensive-plan-to-bring-homeless-new-y": {
+  "decision": "skip",
+  "reason": "triage: Plan, not enacted action",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "nyc-mayor-2026-12-no-more-housefishing-mamdani-administration-cracks-down-on-fa": {
+  "decision": "skip",
+  "reason": "The press release announces a proposed DCWP rule that is open for public comment through Jan. 8, 2027 and hasn't been adopted, so it's an announcement of intent, not an enacted action.",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "savannah-news-3440": {
+  "decision": "promising",
+  "reason": "triage: 41 affordable apartments under construction",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "savannah-news-3441": {
+  "decision": "skip",
+  "reason": "triage: Routine calendar distribution",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-louis-county-news-435b5b6": {
+  "decision": "skip",
+  "reason": "triage: Board meeting notice",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-louis-county-news-i-uvyg5dqzdzmaynlxfxugwot2yedztds-w-wsgah-w-452": {
+  "decision": "skip",
+  "reason": "triage: Board meeting notice",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "va-gov-1130948": {
+  "decision": "skip",
+  "reason": "triage: Advocacy letter to Congress",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "va-gov-1130964": {
+  "decision": "skip",
+  "reason": "triage: Proposed legislation only",
+  "impact": 4,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287a": {
+  "decision": "promising",
+  "reason": "triage: Funds community mental health and addiction services",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287b": {
+  "decision": "promising",
+  "reason": "triage: Funds addiction treatment",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287c": {
+  "decision": "skip",
+  "reason": "triage: Very small prevention grant",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287d": {
+  "decision": "skip",
+  "reason": "triage: Very small recovery grant",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287e": {
+  "decision": "skip",
+  "reason": "triage: $100 donation",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287f": {
+  "decision": "skip",
+  "reason": "triage: Property transfer, effect unclear",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287g": {
+  "decision": "skip",
+  "reason": "triage: Court filing procedure",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287h": {
+  "decision": "skip",
+  "reason": "triage: Transfer between governments",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287i": {
+  "decision": "skip",
+  "reason": "triage: Government property title transfer",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-287j": {
+  "decision": "skip",
+  "reason": "triage: One-time $500 for few staff",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-288": {
+  "decision": "skip",
+  "reason": "triage: Government's own building",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-26-289": {
+  "decision": "skip",
+  "reason": "triage: Developer selection only",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-up-26-14-26-286c": {
+  "decision": "skip",
+  "reason": "triage: Private development permit, no affordability shown",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-z-26-02-26-258": {
+  "decision": "skip",
+  "reason": "triage: Zoning review process, effect unclear",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "portsmouth-council-61173e1f-da25-4605-bbc4-6a8fbd483e28-zta-26-01-26-232": {
+  "decision": "skip",
+  "reason": "triage: Short-term rental rules, no clear gain",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-1": {
+  "decision": "skip",
+  "reason": "triage: Organization tax exemption",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-10": {
+  "decision": "skip",
+  "reason": "triage: Commemorative naming",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-11": {
+  "decision": "promising",
+  "reason": "triage: Funds stormwater improvements; writer identifies projects",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-12": {
+  "decision": "skip",
+  "reason": "triage: University bond modification",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-13": {
+  "decision": "skip",
+  "reason": "triage: Settlement sign-on, no funded service",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-14": {
+  "decision": "skip",
+  "reason": "triage: Equipment and vehicle replacement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-15": {
+  "decision": "skip",
+  "reason": "triage: Internal budget transfer",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-2": {
+  "decision": "skip",
+  "reason": "triage: Organization tax exemption",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "virginia-beach-council-51926089-j-3": {
+  "decision": "skip",
+  "reason": "triage: Organization tax exemption",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-525": {
+  "decision": "skip",
+  "reason": "triage: Design work only; project effect not shown",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-526": {
+  "decision": "skip",
+  "reason": "triage: Air taxi pilot, no direct effect",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-527": {
+  "decision": "skip",
+  "reason": "triage: Routine facility license",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-528": {
+  "decision": "skip",
+  "reason": "triage: Event declaration",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-531": {
+  "decision": "promising",
+  "reason": "triage: Pension raise for city retirees",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-532": {
+  "decision": "skip",
+  "reason": "triage: Internal review committee",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-533": {
+  "decision": "promising",
+  "reason": "triage: Funds and extends opioid support services",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-534": {
+  "decision": "skip",
+  "reason": "triage: Likely same RUSH money as existing $2.33M entry",
+  "impact": 3,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-535": {
+  "decision": "skip",
+  "reason": "triage: Report submission only",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-536": {
+  "decision": "promising",
+  "reason": "triage: Child homelessness services; check overlap with $40,000 entry",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-537": {
+  "decision": "skip",
+  "reason": "triage: Events management contract",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-538": {
+  "decision": "skip",
+  "reason": "triage: Engineering amendment only",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-2026-539": {
+  "decision": "promising",
+  "reason": "triage: Below-value townhome sales to eligible buyers",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-approved-the-2026-repetitive-loss-area-analysis": {
+  "decision": "skip",
+  "reason": "triage: Report approval",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-cra-resolution-2026-09": {
+  "decision": "skip",
+  "reason": "triage: Duplicate step of Deuces Rising sale",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-cra-resolution-2026-10": {
+  "decision": "skip",
+  "reason": "triage: Private tower plan consistency finding",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-ordinance-655-h": {
+  "decision": "skip",
+  "reason": "triage: Zoning limits raised; no direct or affordable homes shown",
+  "impact": 2,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-ordinance-656-h": {
+  "decision": "skip",
+  "reason": "triage: Property tax exemption for owners, not workers",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-ordinance-657-h": {
+  "decision": "skip",
+  "reason": "triage: Permitting procedure",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-ordinance-658-h": {
+  "decision": "skip",
+  "reason": "triage: Technical code updates",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-ordinance-659-h": {
+  "decision": "skip",
+  "reason": "triage: Minor noise code change",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-ordinance-660-h": {
+  "decision": "skip",
+  "reason": "triage: Utility easement",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-ordinance-661-h": {
+  "decision": "skip",
+  "reason": "triage: Government procedure",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-referred-a-discussion-of-the-city-s-auditing-process-to-the-": {
+  "decision": "skip",
+  "reason": "triage: Committee referral",
+  "impact": 1,
+  "date": "2026-12-10"
+ },
+ "st-petersburg-council-2026-12-03-numbered-action-taken-agenda-pdf-t-202612090926270-requested-a-revised-scope-of-work-for-the-citywide-resilienc": {
+  "decision": "skip",
+  "reason": "triage: Plan scope request",
+  "impact": 1,
+  "date": "2026-12-10"
  }
 }

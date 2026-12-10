@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-08
-  verdict: corrected
-  notes: Confirmed the ordinance, four resurfacing projects, funding, CTB approval, credits, and 8-0 council vote. Updated the status to the newest official project evidence; Richmond announced fall 2025 paving work, but no later official source confirms that every project was completed.
+    date: 2026-12-10
+  verdict: pass
+  notes: Confirmed the ordinances, funding arithmetic, four project locations, CTB approval and chair, mayoral patrons, 8-0 council vote, and latest official paving evidence. The conservative phasing-in status remains appropriate.
 source_key: richmond-ord-2025-141
 ---
 
