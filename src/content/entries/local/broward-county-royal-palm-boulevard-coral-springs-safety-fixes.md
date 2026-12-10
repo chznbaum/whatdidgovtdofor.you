@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-09
+    date: 2026-12-10
   verdict: pass
-  notes: Confirmed both 9–0 approvals, the project scope, and the funding figures against Broward County’s [official record](https://broward.legistar.com/gateway.aspx?M=L&ID=17582), and verified the later [construction solicitation](https://floridapublicnotices.com/notices/11648663). No later award, cancellation, funding loss, or court action was found through December 9, 2026.
+  notes: Confirmed both 9–0 approvals, the funding figures and the project scope against Broward County records and construction documents. No later award, cancellation, funding loss or court action was found through December 10, 2026.
 source_key: broward-county-26-038
 ---
 

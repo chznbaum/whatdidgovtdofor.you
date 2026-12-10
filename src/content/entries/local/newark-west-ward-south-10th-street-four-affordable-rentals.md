@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-09
-  verdict: corrected
-  notes: Confirmed the housing plan, sale terms, deadlines, sponsors, unanimous vote, and continued city ownership. Corrected Donna Jackson’s credit role to co-sponsor.
+    date: 2026-12-10
+  verdict: pass
+  notes: Confirmed the housing plan, sale terms, deadlines, sponsors, unanimous vote, and continued city ownership. No later transfer, permit, amendment, extension, cancellation, or construction record was found.
 source_key: newark-26-0849
 ---
 

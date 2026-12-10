@@ -24,7 +24,7 @@ impact:
     label: more city fleet vehicles set to get intelligent speed assistance
 status:
   state: phasing-in
-  as_of: 2026-10-06
+  as_of: 2026-12-10
   note: The federal grant agreement was approved in August 2026, but construction has not started. NYC DOT and DDC told Community Board 2 in October 2026 that work is expected to begin in summer 2027.
   source: https://www.nyc.gov/assets/ddc/downloads/presentations/20261006CB2TCPresentationforHWQ1190AQnsBlvdPhaseA.pdf
 credit:
@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-09
-  verdict: pass
-  notes: Confirmed the $27.375 million executed award, $188 million project estimate, summer 2027 construction start, scope, injury figures, and credited roles against [USAspending](https://www.usaspending.gov/award/ASST_NON_693JJ32640138_6920) and current [NYC project materials](https://www.nyc.gov/assets/ddc/downloads/presentations/20261006CB2TCPresentationforHWQ1190AQnsBlvdPhaseA.pdf). No later cancellation, rollback, or funding cut was found.
+    date: 2026-12-10
+  verdict: corrected
+  notes: Confirmed the executed $27.375 million award, project scope, $188 million estimate, credited roles and planned summer 2027 start. The award remains active; I refreshed the status date.
 source_key: nyc-mayor-2023-12-mayor-adams-nearly-30-million-federal-funding-queens-boulevard-safety-improvements
 ---
 

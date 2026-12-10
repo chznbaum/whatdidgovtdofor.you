@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-09
+    date: 2026-12-10
   verdict: pass
-  notes: Confirmed the enacted text, sponsors and cosponsors, impact figures, six-school plan, signing date, and both official roll-call totals. Phase III remains active and in design; no later repeal, cancellation, court block, or funding withdrawal was found.
+  notes: Confirmed the enacted text, sponsors and cosponsors, impact figures, six-school plan, signing date, and both official roll-call totals. Phase III remains active, with no later repeal, cancellation, court block, or funding withdrawal found.
 source_key: ny-2025-a7385
 ---
 
