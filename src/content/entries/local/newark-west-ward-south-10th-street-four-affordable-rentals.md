@@ -81,9 +81,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-10
+    date: 2026-12-11
   verdict: pass
-  notes: Confirmed the housing plan, sale terms, deadlines, sponsors, unanimous vote, and continued city ownership. No later transfer, permit, amendment, extension, cancellation, or construction record was found.
+  notes: Confirmed the project terms, affordability level, sale price, deadlines, sponsors, 9-0 vote, and current city ownership. No later transfer, amendment, extension, cancellation, permit, or construction record was found.
 source_key: newark-26-0849
 ---
 

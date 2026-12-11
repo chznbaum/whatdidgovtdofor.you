@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-10
+    date: 2026-12-11
   verdict: pass
-  notes: Confirmed the council action, funding split, conflicting seven/eight-home count, homeowner costs, credit, and federal funding origin. Current searches found no project-specific completion, cancellation, rollback, or later status record.
+  notes: Confirmed the Hampton council action, funding split, homeowner costs, attribution, and federal funding origin. Current award data and searches found no project-specific completion, cancellation, or rollback record.
 source_key: hampton-24-0158
 ---
 
