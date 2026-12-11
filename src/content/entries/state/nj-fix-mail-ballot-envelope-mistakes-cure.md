@@ -78,9 +78,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-18
-  verdict: corrected
-  notes: Confirmed the enacted text, sponsors, both final roll calls, rejection count, and delayed 2027 implementation. Corrected the conditional effective date, cure-process description, impact figures, and missing credit for Tahesha Way.
+    date: 2026-12-11
+  verdict: pass
+  notes: Confirmed the enacted text, conditional 2027 implementation, four legislative sponsors, 5,200 figure, both final votes, and credited roles. No later repeal, court block, certification, or other status change was found.
 source_key: nj-pl2025-c322
 ---
 

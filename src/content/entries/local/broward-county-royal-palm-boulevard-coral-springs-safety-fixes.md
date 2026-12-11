@@ -20,8 +20,8 @@ impact:
     label: estimated total cost, including construction and inspection
 status:
   state: phasing-in
-  as_of: 2026-09-14
-  note: The Broward County Commission approved both agreements on May 26, 2026. Design was complete, and Broward County later advertised the construction contract, with bids due Sept. 14, 2026.
+  as_of: 2026-12-11
+  note: The Broward County Commission approved both agreements on May 26, 2026. Design was complete, and Broward County advertised the construction contract, with bids due Sept. 14, 2026. No later award, cancellation, funding loss or court action was found through Dec. 11, 2026.
   source: https://floridapublicnotices.com/notices/11648663
 credit:
   - official: mark-bogen
@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-10
-  verdict: pass
-  notes: Confirmed both 9–0 approvals, the funding figures and the project scope against Broward County records and construction documents. No later award, cancellation, funding loss or court action was found through December 10, 2026.
+    date: 2026-12-11
+  verdict: corrected
+  notes: Confirmed both separate 9–0 approvals, funding amounts, project scope, Mark Bogen’s role and party, and the construction solicitation. Updated the status check through December 11, 2026.
 source_key: broward-county-26-038
 ---
 
