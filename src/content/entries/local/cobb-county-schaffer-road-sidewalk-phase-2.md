@@ -19,16 +19,13 @@ impact:
     label: approximate length of the new sidewalk
 status:
   state: phasing-in
-  as_of: 2026-10-13
-  note: The Cobb County Board of Commissioners awarded the construction contract on Oct. 13, 2026; the sidewalk was not delivered by that action.
-  source: https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10314,plainText=false)
+  as_of: 2026-11-06
+  note: A pre-construction meeting was held in October, and Cobb County's latest status report said construction was scheduled to begin in December 2026.
+  source: https://assets.cobbcounty.gov/files/2026-11/2022-SPLOST-Status-11-01-2026.pdf
 credit:
-  - official: erick-allen
-    role: voted-yes
-    note: Moved to approve the contract
-  - official: keli-gambrill
-    role: voted-yes
-    note: Seconded the motion
+  - official: lisa-cupid
+    role: led
+    note: Chaired the board that approved the contract on Oct. 13, 2026
   - official: cobb-county-board-of-commissioners
     role: voted-yes
     note: Approved the contract 5–0
@@ -37,30 +34,19 @@ votes:
     date: 2026-10-13
     yes: 5
     no: 0
-    members:
-      - official: lisa-cupid
-        vote: yes
-      - official: keli-gambrill
-        vote: yes
-      - official: erick-allen
-        vote: yes
-      - official: joann-birrell
-        vote: yes
-      - official: monique-sheffield
-        vote: yes
     source: https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10314,plainText=false)
 sources:
   - title: Board of Commissioners Regular Meeting minutes, Oct. 13, 2026 (Item 35)
     publisher: Cobb County Board of Commissioners
     url: https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10314,plainText=false)
     date: 2026-10-13
-  - title: 2022 SPLOST status report, June 1, 2026
+  - title: 2022 SPLOST status report, Nov. 1, 2026
     publisher: Cobb County
-    url: https://assets.cobbcounty.gov/files/2026-06/2022-SPLOST-Status-06-01-2026.pdf
-    date: 2026-06-01
-  - title: Cobb County DOT project services and funding
+    url: https://assets.cobbcounty.gov/files/2026-11/2022-SPLOST-Status-11-01-2026.pdf
+    date: 2026-11-01
+  - title: Transportation Project Services Division
     publisher: Cobb County Department of Transportation
-    url: https://www.cobbcounty.gov/transportation/about/project-services
+    url: https://www.cobbcounty.gov/transportation/about-department-transportation/transportation-project-services-division
 featured: false
 verification:
   writer:
@@ -70,14 +56,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-14
+    date: 2026-12-12
   verdict: corrected
-  notes: Confirmed the contract, project identifiers, motion, unanimous vote, parties, and SPLOST project. Removed unsupported claims and changed the status date to the latest official evidence.
+  notes: Confirmed the contract amount, identifiers, project scope, funding, and 5–0 vote. Updated the construction status from the newest county report and corrected the attribution under the site's credit rules.
 source_key: cobb-county-council-1191-item-35
 ---
 
-Cobb County awarded Tetrabuild Infracon, LLC a construction contract for about 1,300 feet, or one-quarter mile, of sidewalk along the north side of Schaffer Road. It will run between the Center for Children and Young Adults and Favor Road, giving people walking that segment a path off the roadway. You will not need to apply to use the public sidewalk.
+Cobb County awarded Tetrabuild Infracon, LLC a construction contract for about 1,300 feet, or one-quarter mile, of sidewalk along Schaffer Road. It will run between the Center for Children and Young Adults and Favor Road, giving people walking that segment a path off the roadway. You will not need to apply to use the public sidewalk.
 
 The contract caps the county's payment to Tetrabuild at $719,081.56. The project is listed in Cobb's 2022 SPLOST transportation program. Cobb voters approved that one-cent sales tax for six years beginning in 2022, with part of its revenue dedicated to transportation projects.
 
-The Cobb County Board of Commissioners approved the contract 5–0 on Oct. 13, 2026. Commissioner Erick Allen made the motion, and Commissioner Keli Gambrill seconded it. The board also authorized Chairwoman Lisa Cupid to execute the necessary contract documents.
+Chairwoman Lisa Cupid led the Cobb County Board of Commissioners meeting where the board approved the contract 5–0 on Oct. 13, 2026. A county status report generated Nov. 6 said a pre-construction meeting had been held in October and construction was scheduled to begin in December.

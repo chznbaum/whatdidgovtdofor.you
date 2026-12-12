@@ -75,9 +75,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-11
+    date: 2026-12-12
   verdict: pass
-  notes: Confirmed the allocation, sites, beneficiary count, budget adoption, project rollout, credits, and current status. No later cancellation, funding removal, or material change was found through Dec. 11, 2026.
+  notes: Confirmed the $50 million allocation, 10 sites, 116,500-person city estimate, budget adoption, credits, rollout and current status through Dec. 12, 2026. No later cancellation, funding removal or material change was found.
 source_key: nyc-mayor-2026-03-mayor-mamdani-announces-50-million-capital-investment-to-recons
 ---
 

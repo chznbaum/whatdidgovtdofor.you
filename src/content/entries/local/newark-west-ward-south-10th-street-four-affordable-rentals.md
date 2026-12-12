@@ -21,9 +21,9 @@ impact:
     label: authorized lot sale price, above its $28,800 assessment
 status:
   state: phasing-in
-  as_of: 2026-09-09
-  note: The latest official evidence reviewed is the council's Sept. 9, 2026 authorization. The developer had 30 days after certification to execute the agreement unless the city extended that deadline; no later official record located confirms execution or transfer. After transfer, construction must begin within three months and finish within 18 months, subject to up to two six-month extensions.
-  source: https://newark.legistar.com/LegislationDetail.aspx?GUID=143D1753-047D-4DCB-BC4C-712336060EF6&ID=8199930&Options=&Search=
+  as_of: 2026-12-12
+  note: The council authorized the deal on Sept. 9, 2026. Current public-record parcel data still classifies Block 1783, Lot 20 as public property; no later official record located confirms execution, transfer, a permit, amendment, extension, cancellation or construction. The developer had 30 days after certification to execute the agreement unless the city extended that deadline. After transfer, construction must begin within three months and finish within 18 months, subject to up to two six-month extensions.
+  source: https://njparcels.com/property/0714/1783/20
 credit:
   - official: dupre-kelly
     role: sponsored
@@ -72,6 +72,9 @@ sources:
     publisher: City of Newark Municipal Council
     url: https://legistar1.granicus.com/Newark/meetings/2026/9/302222_M_Municipal_Council_26-09-09_Meeting_Minutes.pdf
     date: 2026-09-09
+  - title: 325-327 S 10th Street parcel record
+    publisher: NJParcels.com
+    url: https://njparcels.com/property/0714/1783/20
 featured: false
 verification:
   writer:
@@ -81,9 +84,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-11
-  verdict: pass
-  notes: Confirmed the project terms, affordability level, sale price, deadlines, sponsors, 9-0 vote, and current city ownership. No later transfer, amendment, extension, cancellation, permit, or construction record was found.
+    date: 2026-12-12
+  verdict: corrected
+  notes: Confirmed the project terms, sponsors, 9-0 vote, and current public-property classification. Updated the status through Dec. 12, 2026, and added the current parcel source.
 source_key: newark-26-0849
 ---
 
