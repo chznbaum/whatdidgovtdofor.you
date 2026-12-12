@@ -83,9 +83,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-11
+    date: 2026-12-12
   verdict: pass
-  notes: Confirmed the eight-home scope, exact funding split, approval date, council roster and 7–0 vote, homeowner process, credit, and separate April grant. No later project-specific completion, extension, cancellation, or rollback report was found, so the cautiously dated status remains appropriate.
+  notes: Confirmed the eight-home scope, funding split, homeowner costs and process, approval date, council roster, 7–0 vote, credit, and separate April grant. No later project-specific completion, extension, cancellation, or rollback report was found, so the cautiously dated status remains appropriate.
 source_key: hampton-24-0053
 ---
 

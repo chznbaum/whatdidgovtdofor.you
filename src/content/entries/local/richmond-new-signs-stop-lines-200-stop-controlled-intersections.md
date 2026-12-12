@@ -61,9 +61,9 @@ sources:
     publisher: Virginia Department of Transportation
     url: https://syip.virginiadot.org/reports/305/FY25-FINAL.pdf#page=500
     date: 2024-06-18
-  - title: Richmond Safe and Healthy Streets Commission annual report 2024
+  - title: Richmond Safe and Healthy Streets Commission annual report 2022
     publisher: Richmond Safe and Healthy Streets Commission
-    url: https://www.rva.gov/sites/default/files/2025-02/Safe%20and%20Healthy%20Streets%20Commission.pdf
+    url: https://www.rva.gov/sites/default/files/2023-04/Safe%20and%20Healthy%20Streets%20Commission%202022.pdf
   - title: City of Richmond continues commitment to Vision Zero
     publisher: City of Richmond
     url: https://rva.gov/press-releases-and-announcements/news/city-richmond-continues-commitment-vision-zero
@@ -77,16 +77,16 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-11
-  verdict: pass
-  notes: Confirmed the ordinance, project scope, $3.534 million fully funded allocation, credited roles, and phased rollout. Found no later cancellation, funding loss, or material scope reduction through Dec. 11, 2026.
+    date: 2026-12-12
+  verdict: corrected
+  notes: Confirmed the ordinance, scope, funding, credited roles and phased status. Replaced a temporally mismatched credit source and shortened the explainer to meet the 250-word limit.
 source_key: richmond-ord-2024-290
 ---
 
-Richmond is putting new signs and paint at up to 200 intersections that are controlled by stop signs. Each one is set to get new regulatory and warning signs, freshly marked stop lines, and corner clearance marks. Corner clearance marks keep parked cars back from the corner so drivers and people crossing can see each other. You don't need to do anything to benefit. The work happens on city streets, and the city chose locations on its High Injury Street Network, in pedestrian safety corridors, or in underserved neighborhoods.
+Richmond is putting new signs and paint at up to 200 stop-sign intersections. Each is set to get regulatory and warning signs, freshly marked stop lines, and corner-clearance marks, which keep parked cars back so drivers and people crossing can see each other. You do not need to apply. The city chose locations on its High Injury Street Network, in pedestrian safety corridors, or in underserved neighborhoods.
 
-The money comes through Virginia's Highway Safety Improvement Program. The Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, unanimously approved the project's $3.53 million allocation on Feb. 21, 2023. VDOT's final six-year program allocated both federal and state safety funds to the project, with no required local match from Richmond. Funding began in fiscal year 2025, which started July 1, 2024. To use the money, the city had to approve an agreement with VDOT, which oversees the program.
+The money comes through Virginia's Highway Safety Improvement Program. The Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, unanimously approved $3.53 million on Feb. 21, 2023. VDOT's final six-year program used federal and state safety funds, with no required Richmond match. Funding began in fiscal year 2025, which started July 1, 2024. The city approved an agreement with VDOT to use it.
 
-Mayor Levar Stoney was the patron of the ordinance that approved the agreement. Public Works Director Bobby Vincent Jr. led the department when it secured the grant. The city also thanked the Safe and Healthy Streets Commission, chaired by Louise Lockett Gordon, for helping seek funding. The City Council's land use and transportation committee recommended the ordinance, and the full council adopted it on Dec. 9, 2024.
+Mayor Levar Stoney was the ordinance's patron. Public Works Director Bobby Vincent Jr. led the department when it secured the grant. The city thanked the Safe and Healthy Streets Commission, chaired by Louise Lockett Gordon, for helping seek funding. The council's land use and transportation committee recommended the ordinance, and the full council adopted it Dec. 9, 2024.
 
-In August 2026, the city's new Department of Transportation said the first phase of its intersection safety work was scheduled to start that fall. Its project map then listed 186 stop-controlled intersections.
+In August 2026, Richmond's new Department of Transportation said the first phase was scheduled to start that fall. Its project map listed 186 stop-controlled intersections.

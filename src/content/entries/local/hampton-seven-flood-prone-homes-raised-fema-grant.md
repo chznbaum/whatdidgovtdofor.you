@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-11
+    date: 2026-12-12
   verdict: pass
-  notes: Confirmed the Hampton council action, funding split, homeowner costs, attribution, and federal funding origin. Current award data and searches found no project-specific completion, cancellation, or rollback record.
+  notes: Confirmed the council action, funding split, homeowner costs, attribution, and federal funding origin against the [Hampton record](https://hampton.legistar.com/LegislationDetail.aspx?ID=6613351&GUID=1D3E20E1-1DF5-4762-B836-FA8C80C4AF2F), [city FAQ](https://www.hampton.gov/1717/Mitigate), and [award data](https://govtribe.com/award/federal-grant-award/project-grant-4512drvap00000005). Searches through Dec. 12, 2026 found no project-specific completion, cancellation, or rollback record.
 source_key: hampton-24-0158
 ---
 
