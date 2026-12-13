@@ -104,9 +104,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
-  verdict: corrected
-  notes: Confirmed the law, impact figures, credits, parties, and all three vote totals. Updated the implementation status to the Pharmacy Board’s later October 14 agenda.
+    date: 2026-12-13
+  verdict: pass
+  notes: Confirmed the enacted law, dates, credits, vote totals, supply limits, and 2,485 diagnoses. The latest available Pharmacy Board record still showed implementation in progress on October 14, with no later repeal or court block found.
 source_key: ga-20252026-sb195
 ---
 

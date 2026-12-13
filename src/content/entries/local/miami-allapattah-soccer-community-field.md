@@ -73,9 +73,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-12
+    date: 2026-12-13
   verdict: pass
-  notes: Confirmed the funding and construction authorizations, impact figures, project history, sponsorship, unanimous May vote, named voters, and credited officials. Searches through Dec. 12 found no reliable later evidence of completion, cancellation, defunding, or a court block.
+  notes: Confirmed the two resolutions, $500,000 limit, one-pitch construction authorization, unanimous vote, credits, beneficiaries, and project history. Searches through Dec. 13 found no reliable later evidence that the permanent pitch opened, was cancelled, defunded, repealed, or blocked.
 source_key: miami-council-3574-r-26-0235
 ---
 

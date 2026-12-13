@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-12
-  verdict: corrected
-  notes: Confirmed the ordinance, scope, funding, credited roles and phased status. Replaced a temporally mismatched credit source and shortened the explainer to meet the 250-word limit.
+    date: 2026-12-13
+  verdict: pass
+  notes: Confirmed the ordinance, up-to-200 scope, $3.534 million federal/state allocation with no city match, credited roles, and phased status. No later cancellation, funding loss, or material scope reduction was found through Dec. 13, 2026.
 source_key: richmond-ord-2024-290
 ---
 

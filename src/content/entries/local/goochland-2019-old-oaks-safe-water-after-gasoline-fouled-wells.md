@@ -35,17 +35,6 @@ votes:
     date: 2019-02-05
     yes: 5
     no: 0
-    members:
-      - official: susan-lascolette
-        vote: yes
-      - official: manuel-alvarez
-        vote: yes
-      - official: robert-minnick
-        vote: yes
-      - official: ken-peterson
-        vote: yes
-      - official: john-lumpkins
-        vote: yes
     source: https://goochlandcountyva.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1227
 sources:
   - title: Board of Supervisors Regular Meeting, Feb. 5, 2019
@@ -76,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-30
+    date: 2026-12-13
   verdict: corrected
-  notes: Confirmed the project, funding, contamination figures, completion, credit, and 5–0 vote. Added the five named voters and updated the status using EPA’s October 2026 data.
+  notes: Confirmed the project, funding, contamination, completion, chair, and 5–0 vote. Removed individually named voters because the official record reports only “all ayes,” not a member-by-member roll call.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

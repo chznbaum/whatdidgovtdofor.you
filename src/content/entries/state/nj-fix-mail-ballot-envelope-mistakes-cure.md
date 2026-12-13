@@ -78,9 +78,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-12
-  verdict: corrected
-  notes: Confirmed the law, sponsors, votes, 5,200 figure, conditional implementation, and current status. No repeal, court block, certification, or later status change was found.
+    date: 2026-12-13
+  verdict: pass
+  notes: Confirmed the law text, sponsors, vote totals, 5,200 figure and its caveat, conditional implementation, and current status through Dec. 13, 2026. No later certification, repeal, court block, or other status change was found.
 source_key: nj-pl2025-c322
 ---
 
