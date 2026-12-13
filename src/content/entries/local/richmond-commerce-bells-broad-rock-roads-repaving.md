@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-12
+    date: 2026-12-13
   verdict: pass
-  notes: Confirmed the ordinance, funding arithmetic, four paving projects, credit chronology, council vote and current status. No later official source confirmed completion or showed cancellation, so the conservative phasing-in status remains supported.
+  notes: Confirmed the ordinance, funding arithmetic, four project locations, CTB approval, credited roles, 8-0 council vote, and latest official paving evidence. No later authoritative source confirmed completion, cancellation, or a funding change.
 source_key: richmond-ord-2025-141
 ---
 

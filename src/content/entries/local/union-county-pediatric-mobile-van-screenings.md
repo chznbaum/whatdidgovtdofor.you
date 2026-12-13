@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-12
+    date: 2026-12-13
   verdict: pass
-  notes: Confirmed the grant amount, resolution, vote, sponsorship, services, locations, licensing requirement, party, and 2027 target. Searches through Dec. 12 found no launch, cancellation, funding cut, court action, or other status change.
+  notes: Confirmed the grant, 9-0 vote, sponsorship, planned services and locations, licensing requirement, 2027 target, and Democratic party affiliation. Searches through Dec. 13 found no launch, cancellation, funding cut, court action, or other status change.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

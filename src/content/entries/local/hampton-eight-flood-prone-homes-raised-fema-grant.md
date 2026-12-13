@@ -70,10 +70,6 @@ sources:
   - title: Flood Mitigation and Home Elevation FAQ
     publisher: City of Hampton
     url: https://www.hampton.gov/1717/Mitigate
-  - title: FEMA Hazard Mitigation Grant Program DR-4512-0014 award, File 24-0158
-    publisher: City of Hampton
-    url: https://hampton.legistar.com/LegislationDetail.aspx?GUID=1D3E20E1-1DF5-4762-B836-FA8C80C4AF2F&ID=6613351&Options=&Search=
-    date: 2024-04-10
 featured: false
 verification:
   writer:
@@ -83,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-12
-  verdict: pass
-  notes: Confirmed the eight-home scope, funding split, homeowner costs and process, approval date, council roster, 7–0 vote, credit, and separate April grant. No later project-specific completion, extension, cancellation, or rollback report was found, so the cautiously dated status remains appropriate.
+    date: 2026-12-13
+  verdict: corrected
+  notes: Confirmed the award, funding split, homeowner process and costs, council roster and 7–0 vote, credit, and cautiously dated status. Removed an ancillary claim that overstated what the separate April grant record establishes.
 source_key: hampton-24-0053
 ---
 
@@ -93,4 +89,4 @@ Hampton received grant funding to lift eight homes subject to repeated flooding.
 
 The project budget is $3,152,564. The Federal Emergency Management Agency provides $2,852,319.80: $2,702,197.80 for the project and $150,122 for management costs. The Virginia Department of Emergency Management provides a $300,244.20 state match. The award requires no local cash or in-kind match. That does not necessarily make participation cost-free for the households: Hampton says elevation participants may still have to cover pre-existing damage, some code work, and temporary housing.
 
-Homeowners cannot apply directly to FEMA. For Hampton elevation grants, the city contacts flood-prone areas, willing homeowners respond, and the city evaluates FEMA eligibility and risk factors. Hampton City Council accepted and appropriated this award 7–0 on February 28, 2024. In April 2024, the council accepted a separate FEMA grant intended to raise seven additional homes.
+Homeowners cannot apply directly to FEMA. For Hampton elevation grants, the city contacts flood-prone areas, willing homeowners respond, and the city evaluates FEMA eligibility and risk factors. Hampton City Council accepted and appropriated this award 7–0 on February 28, 2024.

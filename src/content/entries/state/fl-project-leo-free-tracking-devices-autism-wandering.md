@@ -102,13 +102,13 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-12
-  verdict: pass
-  notes: Confirmed the active statute, chapter law, $1 million appropriation, eligibility rules, credits, approval date, and official 109–0 and 38–0 roll calls. The September rollout report remains the newest Project Leo update found; no later repeal, expiration, court block, funding cut, or contradictory report was found through Dec. 12, 2026.
+    date: 2026-12-13
+  verdict: corrected
+  notes: Confirmed the law, funding, sponsors, roll calls, eligibility rules, and current statute. Narrowed one operational claim that was supported only for Jacksonville, not every participating sheriff’s office statewide.
 source_key: fl-2026-172
 ---
 
-If someone in your family has autism or a related disability and tends to wander off, Florida's Project Leo can give them a free wearable device that helps searchers find them fast. The devices use GPS or radio signals. When a person goes missing, the family can ask the sheriff's office to start tracking right away. Drowning is the most common cause of death when a child with autism wanders, so minutes count.
+If someone in your family has autism or a related disability and tends to wander off, Florida's Project Leo can give them a free wearable device that helps searchers find them fast. The devices use GPS or radio signals to help narrow the search when someone goes missing. Drowning is the most common cause of death when a child with autism wanders, so minutes count.
 
 The program runs through Florida's Centers for Autism and Related Disabilities. Each participating center sets its own rules for who qualifies, and risk of wandering has to be one of them. Spots go first come, first served while the money lasts. The centers give the devices to county sheriff's offices to hand out and pay the monitoring costs. Joining is voluntary and free. To ask about it, contact your local center.
 
