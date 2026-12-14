@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: corrected
-  notes: Confirmed the award, funding split, homeowner process and costs, council roster and 7–0 vote, credit, and cautiously dated status. Removed an ancillary claim that overstated what the separate April grant record establishes.
+    date: 2026-12-14
+  verdict: pass
+  notes: Confirmed the award, funding split, homeowner process and possible costs, council roster, 7–0 vote, credit, and cautiously dated status. Current searches found no project-specific completion, extension, cancellation, or rollback.
 source_key: hampton-24-0053
 ---
 

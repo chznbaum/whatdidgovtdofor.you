@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
+    date: 2026-12-14
   verdict: pass
-  notes: Confirmed the consent order, eligibility dates, payment formula, agency credit, and reported 2026 payments. NYC’s FY2026 report gives the more precise count of 15,290 workers, consistent with the entry’s “15,000+” wording; no later official record confirms every payment is complete.
+  notes: Confirmed the consent order, restitution figures, eligibility dates, automatic payment formula, investigation history, credit, and reported 2026 payments. The latest official record identifies 15,290 covered workers, consistent with “15,000+,” and no later official source confirms every payment is complete.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 

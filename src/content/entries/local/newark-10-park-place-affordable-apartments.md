@@ -84,9 +84,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: corrected
-  notes: Confirmed the apartment counts, affordability bands, PILOT terms, NJEDA awards, council leadership, and 8–0 vote. Softened one unsupported statement about leasing.
+    date: 2026-12-14
+  verdict: pass
+  notes: Confirmed the ordinance, roll call, affordability breakdown, PILOT terms, financing, credit, and latest available project-status evidence. No corrections were needed.
 source_key: newark-26-0781
 ---
 

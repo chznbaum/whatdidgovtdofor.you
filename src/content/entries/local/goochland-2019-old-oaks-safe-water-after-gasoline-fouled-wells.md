@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: corrected
-  notes: Confirmed the project, funding, contamination, completion, chair, and 5–0 vote. Removed individually named voters because the official record reports only “all ayes,” not a member-by-member roll call.
+    date: 2026-12-14
+  verdict: pass
+  notes: Confirmed the contract, funding, contamination figures, completion, credited chair, unanimous vote, and current status against the official meeting record, [county annual report](https://www.goochlandva.us/DocumentCenter/View/6958/DPU-Annual-Report---FY20pdf), and [EPA water-system data](https://echo.epa.gov/detailed-facility-report?fid=VA4075100&sys=SDWIS).
 source_key: goochland-council-iqm2-1227-3063
 ---
 

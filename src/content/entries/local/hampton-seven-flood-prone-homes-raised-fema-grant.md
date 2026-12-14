@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
+    date: 2026-12-14
   verdict: pass
-  notes: Confirmed the April 10, 2024 action and attribution against Hampton’s [official meeting record](https://hampton.legistar.com/MeetingDetail.aspx?ID=1160651&GUID=D9BCDF45-B7F4-4CC3-BD3C-C9984CD40F70), and checked the funding, homeowner costs, and federal origin against the cited sources. Current searches and [award data](https://govtribe.com/award/federal-grant-award/project-grant-4512drvap00000005) found no project-specific completion, cancellation, or rollback; Feb. 3, 2025 remains the latest project-specific status evidence.
+  notes: Confirmed the action, funding arithmetic, homeowner caveats, attribution, and federal origin. Current [award data](https://govtribe.com/award/federal-grant-award/project-grant-4512drvap00000005) show the parent award active through September 2027, but no newer project-specific completion, cancellation, or rollback; Feb. 3, 2025 remains the latest evidence for subaward 14S.
 source_key: hampton-24-0158
 ---
 

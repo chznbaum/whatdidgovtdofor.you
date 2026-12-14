@@ -34,6 +34,9 @@ credit:
   - official: danny-avula
     role: proposed
     note: Patron of the ordinance, which his administration sent to City Council to accept the VDOT money
+  - official: cynthia-newbille
+    role: led
+    note: Presided over the City Council meeting that adopted the ordinance on June 23, 2025
   - official: richmond-city-council
     role: voted-yes
     note: Adopted it 8-0 on the consent agenda on June 23, 2025
@@ -85,6 +88,10 @@ sources:
     publisher: Richmond City Council (Legistar)
     url: https://webapi.legistar.com/v1/richmondva/eventitems/240471/votes
     date: 2025-06-23
+  - title: Richmond City Council formal meeting minutes, June 23, 2025
+    publisher: Richmond City Council
+    url: https://richmondva.legistar.com/View.ashx?M=E1&ID=1135772&GUID=E14CC3BF-7D0F-45AF-B298-67D2BAB44858
+    date: 2025-06-23
   - title: City of Richmond bid results, SGR Paving Project UPC 125367–125370
     publisher: Lakewave
     url: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
@@ -102,9 +109,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: pass
-  notes: Confirmed the ordinance, funding arithmetic, four project locations, CTB approval, credited roles, 8-0 council vote, and latest official paving evidence. No later authoritative source confirmed completion, cancellation, or a funding change.
+    date: 2026-12-14
+  verdict: corrected
+  notes: Confirmed the ordinance, funding, project locations, CTB action, 8–0 vote, and latest available status evidence. Added the council president who presided over the adoption vote.
 source_key: richmond-ord-2025-141
 ---
 
