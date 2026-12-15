@@ -109,9 +109,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
-  verdict: corrected
-  notes: Confirmed the ordinance, funding, project locations, CTB action, 8–0 vote, and latest available status evidence. Added the council president who presided over the adoption vote.
+    date: 2026-12-15
+  verdict: pass
+  notes: Confirmed the ordinance, funding arithmetic, four paving projects, credited roles, 8–0 council vote, and construction evidence. No later authoritative source confirmed completion, cancellation, or a funding change.
 source_key: richmond-ord-2025-141
 ---
 

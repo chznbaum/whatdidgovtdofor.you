@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, impact figures, six-school plan, and both final-passage totals. Later 2026 records show the program remains active, with no repeal, cancellation, court block, or funding withdrawal found.
+  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, impact figures, six-school plan, and both final-passage totals against the [legislative record](https://www.nysenate.gov/legislation/bills/2025/A7385) and [June 2026 status reporting](https://www.wxxinews.org/local-news/2026-06-22/rcsd-prepares-for-a-summer-of-construction). No later repeal, cancellation, court block, or funding withdrawal was found.
 source_key: ny-2025-a7385
 ---
 

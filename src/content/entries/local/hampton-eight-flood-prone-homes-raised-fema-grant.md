@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the award, funding split, homeowner process and possible costs, council roster, 7–0 vote, credit, and cautiously dated status. Current searches found no project-specific completion, extension, cancellation, or rollback.
+  notes: Confirmed the grant, exact funding split, homeowner process, council roster, 7–0 vote, credit order, and cautiously dated status. Searches found no project-specific completion, extension, cancellation, or rollback.
 source_key: hampton-24-0053
 ---
 

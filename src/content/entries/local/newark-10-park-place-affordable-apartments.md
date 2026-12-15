@@ -84,9 +84,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the ordinance, roll call, affordability breakdown, PILOT terms, financing, credit, and latest available project-status evidence. No corrections were needed.
+  notes: Confirmed the ordinance terms, affordability breakdown, NJEDA financing, council leadership, 8–0 roll call, and latest available project-status evidence. No corrections were needed.
 source_key: newark-26-0781
 ---
 

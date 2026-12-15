@@ -214097,5 +214097,869 @@
   "reason": "triage: Design contract amendment only",
   "impact": 1,
   "date": "2026-12-14"
+ },
+ "savannah-council-actionminutes-2026-12-10": {
+  "decision": "skip",
+  "reason": "split into 52 approved actions",
+  "date": "2026-12-15"
+ },
+ "richmond-news-22106": {
+  "decision": "skip",
+  "reason": "triage: audit progress report, government itself",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "richmond-news-22116": {
+  "decision": "skip",
+  "reason": "triage: system maintenance notice",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "st-louis-county-news-fdl-8": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "union-county-news-126452": {
+  "decision": "skip",
+  "reason": "triage: one-off event announcement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "va-gov-1131111": {
+  "decision": "skip",
+  "reason": "triage: task force and plans, not enacted action",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "va-gov-1131120": {
+  "decision": "skip",
+  "reason": "triage: small business grants, modest and narrow; low direct worker effect",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "camden-county-news-commissioners-corrections-officers-and-santa-delivered-presents-to-students-at-larc-norcross-school": {
+  "decision": "skip",
+  "reason": "triage: toy giveaway event",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "fl-eo-2026-261": {
+  "decision": "skip",
+  "reason": "triage: summit emergency declaration, no summary",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-26-004645-za": {
+  "decision": "skip",
+  "reason": "triage: routine rezoning for economic authority",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-26-005346-za": {
+  "decision": "skip",
+  "reason": "triage: wine sales permit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-26-005779-za": {
+  "decision": "skip",
+  "reason": "triage: temporary data center ban extension, unclear effect",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-10": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-11": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-12": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-13": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-29": {
+  "decision": "skip",
+  "reason": "triage: routine revenue ordinance, no detail",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-30": {
+  "decision": "skip",
+  "reason": "triage: routine procurement of carts",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-31": {
+  "decision": "skip",
+  "reason": "triage: equipment rental procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-32": {
+  "decision": "skip",
+  "reason": "triage: contract renewal, unclear service",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-33": {
+  "decision": "skip",
+  "reason": "triage: HR vendor contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-34": {
+  "decision": "skip",
+  "reason": "triage: design modification only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-35": {
+  "decision": "skip",
+  "reason": "triage: restroom renovation, minor",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-36": {
+  "decision": "skip",
+  "reason": "triage: pump equipment purchase, procurement",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-37": {
+  "decision": "skip",
+  "reason": "triage: surveillance camera contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-38": {
+  "decision": "skip",
+  "reason": "triage: software renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-39": {
+  "decision": "skip",
+  "reason": "triage: software renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-40": {
+  "decision": "skip",
+  "reason": "triage: software renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-41": {
+  "decision": "skip",
+  "reason": "triage: police office roof",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-42": {
+  "decision": "skip",
+  "reason": "triage: fire gear procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-43": {
+  "decision": "skip",
+  "reason": "triage: fleet lease, government internal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-44": {
+  "decision": "skip",
+  "reason": "triage: police vehicle purchase",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-45": {
+  "decision": "skip",
+  "reason": "triage: dump truck purchase",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-46": {
+  "decision": "skip",
+  "reason": "triage: fire truck procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-47": {
+  "decision": "skip",
+  "reason": "triage: shop lifts procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-48": {
+  "decision": "skip",
+  "reason": "triage: tire contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-49": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-50": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-51": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-52": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-53": {
+  "decision": "skip",
+  "reason": "triage: airport license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8130": {
+  "decision": "skip",
+  "reason": "triage: procedural, electronic delivery tickets",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8410": {
+  "decision": "skip",
+  "reason": "triage: agency reporting, government itself",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8680": {
+  "decision": "skip",
+  "reason": "triage: notice before ending fluoridation; minor, procedural",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8713": {
+  "decision": "skip",
+  "reason": "triage: duplicates existing dating-app ban entry (us-law-119-129 style); minor records rule",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9113": {
+  "decision": "skip",
+  "reason": "triage: electronic self-exclusion requests; small procedural",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9140": {
+  "decision": "skip",
+  "reason": "triage: liability protection for providers, not workers",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9195": {
+  "decision": "promising",
+  "reason": "triage: religious items on doors; narrow right",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9209": {
+  "decision": "promising",
+  "reason": "triage: lights required on e-bikes sold; safety",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9259": {
+  "decision": "promising",
+  "reason": "triage: charter bus seat belt briefings; safety",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9334": {
+  "decision": "skip",
+  "reason": "triage: property transfer between governments",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9381": {
+  "decision": "skip",
+  "reason": "triage: helps rental companies repossess",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9600": {
+  "decision": "promising",
+  "reason": "triage: eating disorder definition; coverage effect unclear",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s10077": {
+  "decision": "skip",
+  "reason": "triage: local fence ad lease",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s2627": {
+  "decision": "drafted",
+  "reason": "Signed as Chapter 461 on Dec. 14, 2026, S2627A writes New York's free foreclosure and deed-theft help program into state law, so it is no longer only a yearly budget item; the governor's approval memo (No. 23) could not be found, so a verifier should check whether a chapter amendment changes any details.",
+  "file": "src/content/entries/state/ny-free-foreclosure-deed-theft-help-now-law.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s372": {
+  "decision": "drafted",
+  "reason": "Signed Dec. 14, 2026 (Chapter 459) and in effect immediately, the law gives every New York worker offered severance in exchange for giving up legal claims 21 days to decide, 7 days to change their mind, and notice that they can see a lawyer, all at no cost to services.",
+  "file": "src/content/entries/state/ny-severance-offers-21-days-to-decide.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s5003": {
+  "decision": "skip",
+  "reason": "triage: bridge rededication",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s5183": {
+  "decision": "skip",
+  "reason": "triage: ballot envelope wording, procedural",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s5257": {
+  "decision": "promising",
+  "reason": "triage: background checks for youth businesses; child safety",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s6020": {
+  "decision": "skip",
+  "reason": "triage: certification cure time for business enterprises",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s7158": {
+  "decision": "skip",
+  "reason": "triage: tower lease renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s7933": {
+  "decision": "skip",
+  "reason": "triage: raises fees on mortgagees; between businesses/government",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8044": {
+  "decision": "skip",
+  "reason": "triage: guidance to libraries, no direct effect",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8401": {
+  "decision": "skip",
+  "reason": "triage: dentist licensing pathways",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8440": {
+  "decision": "skip",
+  "reason": "triage: bridge dedication",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8544": {
+  "decision": "skip",
+  "reason": "triage: shields medication abortion prescribers; duplicates existing NY shield entries",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8609": {
+  "decision": "promising",
+  "reason": "triage: raises victim age in sex-buyer law; criminal law",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s900": {
+  "decision": "skip",
+  "reason": "triage: municipal bond bidding procedure",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9062": {
+  "decision": "skip",
+  "reason": "triage: waterway definition technical",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9272": {
+  "decision": "drafted",
+  "reason": "Signed into law Dec. 14, 2026 (Chapter 474): New York schools, public libraries, BOCES, charter schools and private schools must keep overdose-reversal drugs on site, and the state supplies them free. No existing entry covers this.",
+  "file": "src/content/entries/state/ny-schools-and-libraries-must-stock-naloxone.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9506": {
+  "decision": "skip",
+  "reason": "triage: waterway definition technical",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9538": {
+  "decision": "skip",
+  "reason": "triage: land conveyance for mixed-use campus; vague benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9907": {
+  "decision": "promising",
+  "reason": "triage: marshal filing procedure for eviction notices",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-el-alcalde-mamdani-lanza-el-primer-programa-del-pais-que-pone-ab": {
+  "decision": "skip",
+  "reason": "triage: Spanish duplicate of free lawyers for small businesses; businesses not workers",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-el-alcalde-mamdani-propone-eliminar-el-permiso-municipal-para-la": {
+  "decision": "skip",
+  "reason": "triage: proposal only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-celebrates-landmark-law-banning-surveillance-prici": {
+  "decision": "drafted",
+  "reason": "Local Law 176 of 2026 is now law. It bans businesses from using personal data to set individualized prices for New York City shoppers, which directly protects working people's money, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-surveillance-pricing-ban.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-expands-nyc-health-hospitals-street-homeless-ou": {
+  "decision": "drafted",
+  "reason": "The city put $4.7 million into growing NYC Health + Hospitals' street medical outreach from six mobile units to nine, which directly expands health care for people living on the street.",
+  "file": "src/content/entries/local/nyc-street-medical-outreach-units-for-homeless-grow-to-nine.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-launches-first-in-the-nation-program-to-put-free-l": {
+  "decision": "promising",
+  "reason": "triage: free lawyers for small businesses facing eviction; business benefit",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-proposes-eliminating-city-permit-requirements-for": {
+  "decision": "skip",
+  "reason": "triage: proposal only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "richmond-news-22096": {
+  "decision": "skip",
+  "reason": "triage: announcement of next steps, no enacted action",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "richmond-news-22101": {
+  "decision": "skip",
+  "reason": "triage: winter prep announcement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "nyc-rule-dsny-proposed-rules-expanding-containerization-program": {
+  "decision": "skip",
+  "reason": "triage: proposed rule, not enacted",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "us-fr-2026-25479": {
+  "decision": "skip",
+  "reason": "triage: compliance date extension, procedural",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "camden-county-news-camden-county-roadwork-projects-61": {
+  "decision": "skip",
+  "reason": "triage: weekly roadwork notice",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "camden-county-news-merchantville-branch-of-camden-county-library-system-is-closed-today-2": {
+  "decision": "skip",
+  "reason": "triage: closure notice",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "essex-county-news-18491": {
+  "decision": "skip",
+  "reason": "triage: meeting cancellation",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "essex-county-news-18494": {
+  "decision": "skip",
+  "reason": "triage: award for building renovation",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "fl-eo-2026-262": {
+  "decision": "skip",
+  "reason": "triage: emergency order for summit, no worker benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "metro-atlanta-news-which-atlanta-industries-are-pulling-their-weight-part-ii": {
+  "decision": "skip",
+  "reason": "triage: blog post, no action",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "newport-news-news-2606": {
+  "decision": "promising",
+  "reason": "triage: funded raises for school workers",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nj-gov-20261214a": {
+  "decision": "skip",
+  "reason": "triage: statement, no enacted action",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10135": {
+  "decision": "skip",
+  "reason": "triage: guidebook; government process",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10310": {
+  "decision": "promising",
+  "reason": "triage: nursing homes must ensure hospice access",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10312": {
+  "decision": "promising",
+  "reason": "triage: nursing home disclosures to residents and families",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10405": {
+  "decision": "skip",
+  "reason": "triage: residency rule for prosecutors, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10443": {
+  "decision": "promising",
+  "reason": "triage: policyholders can sue for misleading insurer sales",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10478": {
+  "decision": "skip",
+  "reason": "triage: local trustee terms, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1062": {
+  "decision": "skip",
+  "reason": "triage: unclear effect, narrow service contracts",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10633": {
+  "decision": "skip",
+  "reason": "triage: hunting permits, not working-people benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10698": {
+  "decision": "skip",
+  "reason": "triage: cannabis industry enforcement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a11057": {
+  "decision": "skip",
+  "reason": "triage: informational materials only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a11188": {
+  "decision": "skip",
+  "reason": "triage: vessel pilotage fees, shipping industry",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a11389": {
+  "decision": "skip",
+  "reason": "triage: court procedure",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1388": {
+  "decision": "skip",
+  "reason": "triage: overlaps existing coal tar sealant ban entry",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1740": {
+  "decision": "promising",
+  "reason": "triage: free menstrual products in public buildings",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1934": {
+  "decision": "skip",
+  "reason": "triage: liquor license exemption for one county",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a2239": {
+  "decision": "promising",
+  "reason": "triage: covers electronic harassment as offense",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a2332": {
+  "decision": "drafted",
+  "reason": "A signed law (Chapter 423 of 2026) that makes the EBT website and app, which SNAP and cash aid recipients use to freeze or cancel a stolen card, available in New York's 12 most common non-English languages.",
+  "file": "src/content/entries/state/ny-ebt-app-website-12-languages.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a2538": {
+  "decision": "promising",
+  "reason": "triage: bans SNAP fingerprinting",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a3191": {
+  "decision": "skip",
+  "reason": "triage: narrow gun license training tweak",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a3681": {
+  "decision": "skip",
+  "reason": "triage: bingo frequency rules",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a3733": {
+  "decision": "skip",
+  "reason": "triage: loosens records privacy, no worker gain",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a5134": {
+  "decision": "skip",
+  "reason": "triage: advisory council appointments, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a5893": {
+  "decision": "skip",
+  "reason": "triage: agency training procedure",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a6666": {
+  "decision": "promising",
+  "reason": "triage: prison water test results made public",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a688": {
+  "decision": "promising",
+  "reason": "triage: firefighter training on disabled people emergencies",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7376": {
+  "decision": "drafted",
+  "reason": "A signed state law (Chapter 431 of 2026) that protects the tips of app-based food and grocery delivery workers statewide. It differs from NYC's local tipping law, and it took effect immediately.",
+  "file": "src/content/entries/state/ny-delivery-apps-tip-option-when-you-order.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7620": {
+  "decision": "skip",
+  "reason": "triage: agency board size, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7627": {
+  "decision": "skip",
+  "reason": "triage: educational materials only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7875": {
+  "decision": "promising",
+  "reason": "triage: bans toxic flammables in tents",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7894": {
+  "decision": "skip",
+  "reason": "triage: officials' disposition choice for indigent dead",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-54": {
+  "decision": "skip",
+  "reason": "triage: airport contract, no direct worker effect",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-55": {
+  "decision": "skip",
+  "reason": "triage: airport engineering contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-56": {
+  "decision": "skip",
+  "reason": "triage: airport road overlay contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-57": {
+  "decision": "skip",
+  "reason": "triage: airport tree clearing contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-58": {
+  "decision": "skip",
+  "reason": "triage: airport baggage system engineering amendment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-59": {
+  "decision": "skip",
+  "reason": "triage: airport generator replacement, routine",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-60": {
+  "decision": "skip",
+  "reason": "triage: administrative agreement close-out",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-61": {
+  "decision": "skip",
+  "reason": "triage: application for a grant, not enacted",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-62": {
+  "decision": "skip",
+  "reason": "triage: donation for litter removal, minor",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-63": {
+  "decision": "skip",
+  "reason": "triage: general budget adoption, no specific tangible action",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-64": {
+  "decision": "skip",
+  "reason": "triage: railroad license for utility pipe, technical",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-65": {
+  "decision": "skip",
+  "reason": "triage: agreement between governments on a council",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-66": {
+  "decision": "skip",
+  "reason": "triage: meeting room agreement between governments",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-67": {
+  "decision": "skip",
+  "reason": "triage: individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-68": {
+  "decision": "skip",
+  "reason": "triage: individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-69": {
+  "decision": "skip",
+  "reason": "triage: individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-71": {
+  "decision": "skip",
+  "reason": "triage: commemorative marker",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-73": {
+  "decision": "skip",
+  "reason": "triage: honorary street naming",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-8": {
+  "decision": "skip",
+  "reason": "triage: routine alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-9": {
+  "decision": "skip",
+  "reason": "triage: routine alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "us-eo-14442": {
+  "decision": "skip",
+  "reason": "triage: security/immigration restriction order, not a working-people benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "minneapolis-lims-2026-01324-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: single legal settlement",
+  "impact": 1,
+  "date": "2026-12-15"
  }
 }

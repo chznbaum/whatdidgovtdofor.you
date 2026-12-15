@@ -71,9 +71,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the $344,988 grant, June 2 approval and 5–0 vote, credited officials, program purpose, August operating evidence, and no later cancellation or funding rollback through Dec. 14, 2026.
+  notes: Confirmed the $344,988 grant, June 2 approval and 5–0 vote, credited officials, program purpose, and August operating evidence. Found no later cancellation, expiration, court block, or funding rollback through Dec. 15, 2026.
 source_key: fort-lauderdale-26-0084
 ---
 

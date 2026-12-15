@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the grant, unanimous vote, commissioner attribution, planned services, locations, licensing requirement, 2027 target, and party affiliation. Searches through Dec. 14 found no cancellation, funding cut, court block, launch, or other status change.
+  notes: Confirmed the grant, 9–0 vote and attribution in the [official minutes](https://ucnj.org/commissioners/wp-content/uploads/sites/29/2026/06/COB-Minutes-Date-5-28-2026-Meeting-Type-REGULAR.pdf), and verified the planned services, licensing requirement and 2027 target. Searches through Dec. 15 found no later launch, cancellation or funding change.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

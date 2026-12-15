@@ -104,9 +104,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the enacted law, effective date, supply limits, HIV diagnosis count, credits, and all three vote totals. The latest available Pharmacy Board evidence still showed implementation in progress, with no later repeal, court block, or approved training found by December 14.
+  notes: Confirmed the enacted law, supply limits, diagnosis count, sponsor and carrier roles, signature date, and all three vote totals. The latest available Pharmacy Board evidence still supports phasing-in status; no repeal, court block, approved training, or later implementation action was found by December 15.
 source_key: ga-20252026-sb195
 ---
 

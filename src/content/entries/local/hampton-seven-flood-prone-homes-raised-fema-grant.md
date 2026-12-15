@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the action, funding arithmetic, homeowner caveats, attribution, and federal origin. Current [award data](https://govtribe.com/award/federal-grant-award/project-grant-4512drvap00000005) show the parent award active through September 2027, but no newer project-specific completion, cancellation, or rollback; Feb. 3, 2025 remains the latest evidence for subaward 14S.
+  notes: Confirmed the council action, funding arithmetic, conflicting seven/eight-home records, homeowner caveats, attribution, and federal funding origin. The exact subaward remains last updated Feb. 3, 2025, with no project-specific completion, cancellation, or rollback found.
 source_key: hampton-24-0158
 ---
 

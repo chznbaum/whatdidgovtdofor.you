@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-14
+    date: 2026-12-15
   verdict: pass
-  notes: Confirmed the consent order, restitution figures, eligibility dates, automatic payment formula, investigation history, credit, and reported 2026 payments. The latest official record identifies 15,290 covered workers, consistent with “15,000+,” and no later official source confirms every payment is complete.
+  notes: Confirmed the settlement terms, credit, figures, eligibility, payment reports, and current status against the consent order, DCWP records, and FY2026 agency reporting. No later repeal, court block, cancellation, or confirmation that every payment was completed was found through Dec. 15, 2026.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 
