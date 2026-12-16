@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-15
+    date: 2026-12-16
   verdict: pass
-  notes: Confirmed the ordinance, project scope, funding, credited roles, and phased status against Richmond, VDOT, and Commonwealth Transportation Board records; no later cancellation or material reduction was found through Dec. 15, 2026.
+  notes: Confirmed the ordinance, scope, funding, credited roles and phased status against Richmond, VDOT and Commonwealth Transportation Board records. No later cancellation, funding loss or material reduction was found through Dec. 16, 2026.
 source_key: richmond-ord-2024-290
 ---
 

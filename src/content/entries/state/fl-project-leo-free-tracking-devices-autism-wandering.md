@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-15
+    date: 2026-12-16
   verdict: pass
-  notes: Confirmed the active statute, chapter law, funding, eligibility, sponsors, parties, signing and effective dates, and both official roll calls. No later rollout report, repeal, expiration, court block, or funding cut was found through Dec. 15, 2026.
+  notes: Confirmed the chapter law, current statute, $1 million appropriation, sponsors, parties, signing date, and both official roll calls. The September rollout report remains the newest located evidence, and no repeal, funding cut, expiration, or court block was found through Dec. 16, 2026.
 source_key: fl-2026-172
 ---
 

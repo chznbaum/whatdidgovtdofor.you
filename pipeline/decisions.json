@@ -214961,5 +214961,429 @@
   "reason": "triage: single legal settlement",
   "impact": 1,
   "date": "2026-12-15"
+ },
+ "chesterfield-council-2031": {
+  "decision": "skip",
+  "reason": "split into 20 approved actions",
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277": {
+  "decision": "skip",
+  "reason": "split into 17 approved actions",
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-52-15": {
+  "decision": "skip",
+  "reason": "triage: Fence placement stipulation",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-56": {
+  "decision": "skip",
+  "reason": "triage: Site plan amendment",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-slup-8": {
+  "decision": "skip",
+  "reason": "triage: Private business permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-37": {
+  "decision": "skip",
+  "reason": "triage: Private homebuilding rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-38": {
+  "decision": "skip",
+  "reason": "triage: Private business rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-39": {
+  "decision": "skip",
+  "reason": "triage: Private apartment rezoning, no affordability shown",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-46": {
+  "decision": "skip",
+  "reason": "triage: Single-home rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-49": {
+  "decision": "skip",
+  "reason": "triage: Rezoning for private grocery",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-51": {
+  "decision": "skip",
+  "reason": "triage: Rezoning only, no income limits shown",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-1-j": {
+  "decision": "skip",
+  "reason": "triage: Private transport business approval",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-a-1": {
+  "decision": "skip",
+  "reason": "triage: Routine land conveyance",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-a-2": {
+  "decision": "skip",
+  "reason": "triage: Routine land donation",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-a-3": {
+  "decision": "skip",
+  "reason": "triage: Parcel transfer between public bodies",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-b": {
+  "decision": "skip",
+  "reason": "triage: Easement quitclaim",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-3": {
+  "decision": "skip",
+  "reason": "triage: Routine street acceptance request",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-5": {
+  "decision": "skip",
+  "reason": "triage: Unspecified school appropriation, no stated effect",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-6": {
+  "decision": "skip",
+  "reason": "triage: Police interagency agreement",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-7": {
+  "decision": "skip",
+  "reason": "triage: Procedural easement for trail",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-25sn1330": {
+  "decision": "skip",
+  "reason": "triage: Private commercial rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-26sn2080": {
+  "decision": "skip",
+  "reason": "triage: Private subdivision rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-26sn2113": {
+  "decision": "skip",
+  "reason": "triage: Rezoning to agricultural",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-26sn2144": {
+  "decision": "skip",
+  "reason": "triage: Developer zoning amendment",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-adopted-ordinance-amending-county-code-chapter-16-on-street-": {
+  "decision": "skip",
+  "reason": "triage: Addressing rules, technical",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-adopted-ordinance-amending-county-code-chapter-17-1-subdivis": {
+  "decision": "skip",
+  "reason": "triage: Technical subdivision code change",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-amended-county-code-on-street-and-subdivision-naming-and-sub": {
+  "decision": "skip",
+  "reason": "triage: Signs and mailbox rules",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-approved-melinda-rothhaar-s-claim-for-surplus-tax-sale-funds": {
+  "decision": "skip",
+  "reason": "triage: One individual's claim",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-authorized-eminent-domain-for-powhite-parkway-extension-phas": {
+  "decision": "skip",
+  "reason": "triage: Land acquisition step, nothing delivered",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-authorized-underground-utility-easement-agreements-with-virg": {
+  "decision": "skip",
+  "reason": "triage: Procedural utility easements",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-vacated-drainage-and-other-easements-across-lot-13-bexley-ea": {
+  "decision": "skip",
+  "reason": "triage: Single-lot easement vacation",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-news-7710": {
+  "decision": "skip",
+  "reason": "triage: Awards event announcement",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "essex-county-news-18497": {
+  "decision": "skip",
+  "reason": "triage: Routine procurement notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "fl-eo-2026-263": {
+  "decision": "skip",
+  "reason": "triage: Routine emergency order extension",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "henrico-news-183419": {
+  "decision": "skip",
+  "reason": "This is an announcement of intent: neither the county's release nor the Richmonder or WTVR coverage reports any Board of Supervisors vote, appropriation, or bond action for the $720 million in high schools, which \"have not been part of our capital improvement program,\" so it isn't enacted or funded yet.",
+  "impact": 4,
+  "date": "2026-12-16"
+ },
+ "ny-gov-governor-hochul-signs-legislation-protect-and-keep-new-yorkers-their-homes": {
+  "decision": "skip",
+  "reason": "The release's main bill, the Homeowner Protection Program (S.2627-A/A.1625-A), is already covered by ny-2025-s2627, and the other bill, on mortgage-in-default registries, mostly changes how local governments track properties in default, so it has little direct effect on homeowners or renters.",
+  "impact": 3,
+  "date": "2026-12-16"
+ },
+ "ny-gov-governor-hochul-takes-decisive-action-protect-new-yorks-cannabis-industry-signs-anti-inversion": {
+  "decision": "skip",
+  "reason": "triage: Mainly protects the cannabis market",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "richmond-news-22131": {
+  "decision": "skip",
+  "reason": "triage: Council meeting recap",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "richmond-news-22146": {
+  "decision": "skip",
+  "reason": "triage: Commemorative event",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "richmond-news-22151": {
+  "decision": "skip",
+  "reason": "triage: Temporary service pause",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "savannah-news-3445": {
+  "decision": "skip",
+  "reason": "triage: Incident notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "st-louis-county-news-43652d2": {
+  "decision": "skip",
+  "reason": "triage: Whole budget, no concrete action shown",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "suffolk-news-482": {
+  "decision": "skip",
+  "reason": "triage: Public comment period only",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126454": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126456": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126458": {
+  "decision": "skip",
+  "reason": "triage: Ordinance notice, only first reading shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126459": {
+  "decision": "skip",
+  "reason": "triage: Ordinance notice, only first reading shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126460": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126461": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126462": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126464": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126465": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126466": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126467": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126468": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126469": {
+  "decision": "skip",
+  "reason": "triage: Professional service contract notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126470": {
+  "decision": "skip",
+  "reason": "triage: Ordinance notice, only first reading shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126471": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "va-gov-1131149": {
+  "decision": "skip",
+  "reason": "triage: Development grants mostly benefiting businesses and developers",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "va-gov-1131154": {
+  "decision": "promising",
+  "reason": "triage: Bill credits for 4,100 families",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "va-gov-1131160": {
+  "decision": "skip",
+  "reason": "triage: Government coordination hub",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "us-eo-14443": {
+  "decision": "skip",
+  "reason": "triage: Law enforcement coordination, no direct benefit shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "ga-eo-2026-12-08-08": {
+  "decision": "skip",
+  "reason": "triage: Appointment",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-19": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-33": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-36": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-37": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-38": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-49": {
+  "decision": "skip",
+  "reason": "triage: Individual property variance",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-52": {
+  "decision": "skip",
+  "reason": "triage: Individual property variance",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-52-14": {
+  "decision": "skip",
+  "reason": "triage: Procedural reconsideration",
+  "impact": 1,
+  "date": "2026-12-16"
  }
 }

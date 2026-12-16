@@ -7,6 +7,7 @@ action:
   type: budget
   name: Old Oaks Community water supply system construction agreement
   date: 2019-02-05
+  effective: 2020-02-01
 topics:
   - health
   - infrastructure
@@ -65,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-15
-  verdict: pass
-  notes: Confirmed the contract and unanimous vote, Manuel Alvarez’s chairmanship and party, the project’s completion and Aqua Virginia transfer, and the Crozier system’s active status. The figures, credit, status, sources, and wording meet the content guide.
+    date: 2026-12-16
+  verdict: corrected
+  notes: Confirmed the contract, vote, funding, contamination response, credited chair, completion, Aqua Virginia transfer, and active Crozier system. Added the missing delivery date required for delivered entries; the [county report](https://www.goochlandva.us/DocumentCenter/View/6958/DPU-Annual-Report---FY20pdf) places completion and conveyance in February 2020.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

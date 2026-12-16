@@ -104,9 +104,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-15
+    date: 2026-12-16
   verdict: pass
-  notes: Confirmed the enacted law, supply limits, diagnosis count, sponsor and carrier roles, signature date, and all three vote totals. The latest available Pharmacy Board evidence still supports phasing-in status; no repeal, court block, approved training, or later implementation action was found by December 15.
+  notes: Confirmed the enacted authority and limits, diagnosis count, sponsors and legislative roles, signature and effective dates, and all three vote totals. The latest available Pharmacy Board evidence still supports phasing-in status; no later approval, repeal, court block, or cancellation was found.
 source_key: ga-20252026-sb195
 ---
 

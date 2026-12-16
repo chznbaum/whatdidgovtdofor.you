@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-15",
+ "synced": "2026-12-16",
  "congress": 119,
  "members": [
   {
@@ -4719,15 +4719,6 @@
    "url": "https://www.justice.senate.gov"
   },
   {
-   "bioguide": "H001104",
-   "name": "Jon Husted",
-   "party": "R",
-   "chamber": "senate",
-   "state": "OH",
-   "district": null,
-   "url": "https://www.husted.senate.gov"
-  },
-  {
    "bioguide": "M001244",
    "name": "Ashley Moody",
    "party": "R",
@@ -4851,6 +4842,15 @@
    "chamber": "house",
    "state": "OK",
    "district": 1,
+   "url": null
+  },
+  {
+   "bioguide": "B000944",
+   "name": "Sherrod Brown",
+   "party": "D",
+   "chamber": "senate",
+   "state": "OH",
+   "district": null,
    "url": null
   }
  ]

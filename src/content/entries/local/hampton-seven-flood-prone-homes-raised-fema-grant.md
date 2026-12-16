@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-15
+    date: 2026-12-16
   verdict: pass
-  notes: Confirmed the council action, funding arithmetic, conflicting seven/eight-home records, homeowner caveats, attribution, and federal funding origin. The exact subaward remains last updated Feb. 3, 2025, with no project-specific completion, cancellation, or rollback found.
+  notes: Confirmed the council action, funding arithmetic, homeowner caveats, attribution, and federal funding origin. Later 2026 activity under the broader federal award does not update this exact subaward, and no project-specific completion or cancellation was found.
 source_key: hampton-24-0158
 ---
 

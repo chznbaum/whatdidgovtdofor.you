@@ -34,9 +34,6 @@ credit:
   - official: danny-avula
     role: proposed
     note: Patron of the ordinance, which his administration sent to City Council to accept the VDOT money
-  - official: cynthia-newbille
-    role: led
-    note: Presided over the City Council meeting that adopted the ordinance on June 23, 2025
   - official: richmond-city-council
     role: voted-yes
     note: Adopted it 8-0 on the consent agenda on June 23, 2025
@@ -109,9 +106,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-15
-  verdict: pass
-  notes: Confirmed the ordinance, funding arithmetic, four paving projects, credited roles, 8–0 council vote, and construction evidence. No later authoritative source confirmed completion, cancellation, or a funding change.
+    date: 2026-12-16
+  verdict: corrected
+  notes: Confirmed the funding, project scope, ordinance, votes, and latest documented construction status. Removed one credit that did not meet the project’s attribution rules.
 source_key: richmond-ord-2025-141
 ---
 
