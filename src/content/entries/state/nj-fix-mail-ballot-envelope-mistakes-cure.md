@@ -78,9 +78,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-16
+    date: 2026-12-17
   verdict: pass
-  notes: Confirmed the enacted law, sponsors, official roll-call totals, caveated 5,200 figure, and conditional 2027 implementation status. No later certification, repeal, court block, or conflicting status change was found through Dec. 16, 2026.
+  notes: Confirmed the enacted law, sponsors, final roll-call totals, conditional 2027 implementation, and carefully qualified 5,200 figure. No later certification, repeal, court block, or conflicting status change was found through Dec. 17, 2026.
 source_key: nj-pl2025-c322
 ---
 

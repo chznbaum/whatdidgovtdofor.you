@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-16
+    date: 2026-12-17
   verdict: pass
-  notes: Confirmed the chapter law, current statute, $1 million appropriation, sponsors, parties, signing date, and both official roll calls. The September rollout report remains the newest located evidence, and no repeal, funding cut, expiration, or court block was found through Dec. 16, 2026.
+  notes: Confirmed the [chapter law](https://laws.flrules.org/files/Ch_2026-172.pdf), current statute, sponsors, parties, $1 million appropriation, and both official roll calls. The September rollout report remains the newest evidence found; no repeal, funding cut, court block, expiration, or pending 2027 amendment was found through Dec. 17, 2026.
 source_key: fl-2026-172
 ---
 

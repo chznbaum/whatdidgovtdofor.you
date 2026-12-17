@@ -215385,5 +215385,249 @@
   "reason": "triage: Procedural reconsideration",
   "impact": 1,
   "date": "2026-12-16"
+ },
+ "henrico-news-183451": {
+  "decision": "skip",
+  "reason": "split into 3 approved actions",
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417": {
+  "decision": "skip",
+  "reason": "split into 7 approved actions",
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73": {
+  "decision": "skip",
+  "reason": "split into 14 approved actions",
+  "date": "2026-12-17"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-31": {
+  "decision": "skip",
+  "reason": "triage: advisory notice, not enacted action",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "hampton-news-6108": {
+  "decision": "skip",
+  "reason": "triage: event preview",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "nj-eo-057-34": {
+  "decision": "skip",
+  "reason": "triage: creates council; governance, no direct effect",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "nj-gov-20261216b": {
+  "decision": "skip",
+  "reason": "triage: complaint filing, no enacted outcome",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "norfolk-news-10691": {
+  "decision": "skip",
+  "reason": "triage: office closure notice",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "ny-gov-governor-hochul-honors-eleanor-roosevelts-legacy-signing-legislation-redesignate-mid-hudson": {
+  "decision": "skip",
+  "reason": "triage: commemorative renaming",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "savannah-news-3446": {
+  "decision": "skip",
+  "reason": "triage: meeting invitation",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "va-gov-1131177": {
+  "decision": "skip",
+  "reason": "triage: proposed budget amendment, not enacted",
+  "impact": 3,
+  "date": "2026-12-17"
+ },
+ "va-gov-1131193": {
+  "decision": "skip",
+  "reason": "triage: complaint filing, no enacted outcome",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "va-gov-1131198": {
+  "decision": "skip",
+  "reason": "triage: enforcement campaign announcement",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "henrico-news-183451-approved-23-1-million-in-fy-2026-27-budget-amendments": {
+  "decision": "skip",
+  "reason": "triage: mostly capital budget amendments; vague, ballfield",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "henrico-news-183451-approved-ordinance-relocating-maplewood-and-causeway-voting-": {
+  "decision": "skip",
+  "reason": "triage: polling place move, minor",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "henrico-news-183451-authorized-agreement-with-cvta-for-beulah-road-relocation": {
+  "decision": "skip",
+  "reason": "triage: road relocation, funding agreement between governments",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "minneapolis-lims-2026-01410-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: staff report direction",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "minneapolis-lims-2026-01411-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: internal government report",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "minneapolis-lims-2026-01413-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: internal government report",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-o-2026-21": {
+  "decision": "skip",
+  "reason": "triage: rezoning to industrial, no worker benefit",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-o-2026-24": {
+  "decision": "skip",
+  "reason": "triage: rezoning for development",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-o-2026-26": {
+  "decision": "skip",
+  "reason": "triage: zoning technicality",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-67": {
+  "decision": "skip",
+  "reason": "triage: unspecified grant appropriation",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-68": {
+  "decision": "skip",
+  "reason": "triage: unspecified school fund appropriation",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-69": {
+  "decision": "skip",
+  "reason": "triage: government staffing, new business tax",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-70": {
+  "decision": "skip",
+  "reason": "triage: government maintenance contract",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "us-law-119-163": {
+  "decision": "drafted",
+  "reason": "The stopgap funding law carried the Charlotte Woodward Act, which now bars transplant programs from turning people away because of a disability. The funding law itself cut no services for working people, so the entry passes the net-impact test.",
+  "file": "src/content/entries/federal/disability-cant-cost-you-an-organ-transplant.md",
+  "impact": 3,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-169": {
+  "decision": "skip",
+  "reason": "The 2027 payment standards (Business Item 2026-169) are a routine yearly update that makes only the federally required changes in 9 of 177 zip codes (4 raised, 5 lowered); the staff report says 51 voucher renters will pay more and none are named as better off, so there's no clear gain for working people.",
+  "impact": 3,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-178": {
+  "decision": "skip",
+  "reason": "triage: grant procedure, internal",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-187-jt-resolutions-2026-21-through-2026-27": {
+  "decision": "skip",
+  "reason": "triage: budget and levy; net effect unclear, general",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-197-sw": {
+  "decision": "skip",
+  "reason": "triage: internal personnel plan",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-198-sw": {
+  "decision": "skip",
+  "reason": "triage: agency program goals, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-201": {
+  "decision": "skip",
+  "reason": "triage: vendor contract amendment",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-208": {
+  "decision": "skip",
+  "reason": "triage: planning list addition for roundabout",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-209": {
+  "decision": "skip",
+  "reason": "triage: planning list addition",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-210": {
+  "decision": "skip",
+  "reason": "triage: planning list addition",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-211": {
+  "decision": "skip",
+  "reason": "triage: planning list addition",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-212": {
+  "decision": "skip",
+  "reason": "triage: cost adjustments, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-219-sw": {
+  "decision": "skip",
+  "reason": "triage: labor contract for agency staff",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-220": {
+  "decision": "skip",
+  "reason": "triage: cost adjustments, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-231": {
+  "decision": "skip",
+  "reason": "triage: scoring criteria, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
  }
 }

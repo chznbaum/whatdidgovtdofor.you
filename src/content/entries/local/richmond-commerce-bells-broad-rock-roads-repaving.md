@@ -106,9 +106,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-16
-  verdict: corrected
-  notes: Confirmed the funding, project scope, ordinance, votes, and latest documented construction status. Removed one credit that did not meet the project’s attribution rules.
+    date: 2026-12-17
+  verdict: pass
+  notes: Confirmed the funding, project scope, ordinance dates, credits, unanimous CTB approval, 8–0 council vote, and latest documented construction status. No later city source confirms completion of all paving and accessibility work, so “phasing-in” remains supported.
 source_key: richmond-ord-2025-141
 ---
 
