@@ -20,7 +20,7 @@ impact:
     label: wastewater the existing station can pump each day
 status:
   state: phasing-in
-  as_of: 2026-08-04
+  as_of: 2026-12-15
   note: The council transferred the money on Aug. 3, 2026. An Aug. 4 report still described the upgrades as planned; no newer source located reports completion or cancellation.
   source: https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/news/local/major-upgrades-planned-flint-river-pump-station-near-airport/7FXJPUSFBVHDFBGISD3XLCJ4CM/
 credit:
@@ -95,9 +95,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: pass
-  notes: Confirmed the appropriation, project scope and figures, beneficiaries, committee-chair credit, and 13–0 vote. Searches through Dec. 13, 2026 found no completion, cancellation, or funding reversal.
+    date: 2026-12-15
+  verdict: corrected
+  notes: Confirmed the appropriation, project scope, beneficiaries, committee leadership, and complete 13–0 roll call. Updated the status check date after finding no completion, cancellation, or funding reversal through Dec. 15, 2026.
 source_key: atlanta-council-4108-26-o-1413
 ---
 

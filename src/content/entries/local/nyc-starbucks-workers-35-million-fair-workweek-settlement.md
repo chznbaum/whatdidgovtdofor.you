@@ -20,8 +20,8 @@ impact:
     label: paid for each week worked from July 2021 to July 2024, for most workers
 status:
   state: phasing-in
-  as_of: 2026-06-10
-  note: Workers reported receiving initial checks in February 2026 and replacement checks through June 10. No later official record confirms that every payment is complete.
+  as_of: 2026-06-06
+  note: Workers reported receiving initial checks in February 2026 and a late check on June 6. No later official record confirms that every payment is complete.
   source: https://www.reddit.com/r/starbucksbaristas/comments/1sxfwqx/any_nyc_former_employees_having_trouble_getting/
 credit:
   - official: vilda-vera-mayuga
@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: pass
-  notes: Confirmed the consent order, eligibility dates, payment formula, agency credit, and reported 2026 payments. NYC’s FY2026 report gives the more precise count of 15,290 workers, consistent with the entry’s “15,000+” wording; no later official record confirms every payment is complete.
+    date: 2026-12-18
+  verdict: corrected
+  notes: Confirmed the settlement terms, figures, eligibility, action date, credited roles, payment reports, and current status. Reset the prior verification result to pending as required.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 

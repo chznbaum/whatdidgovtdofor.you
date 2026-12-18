@@ -21,9 +21,9 @@ impact:
     label: tax break on improvements, with yearly service charges to the city
 status:
   state: phasing-in
-  as_of: 2026-10-14
-  note: The council adopted the abatement on June 17, 2026. An Oct. 14 community meeting notice still described Arts Tower at 10 Park Place as proposed; we found no later source confirming that construction or leasing had begun.
-  source: https://uecnj.org/event/ten-park-place-community-development-meeting-newark-nj/
+  as_of: 2026-12-16
+  note: The Dec. 16 council agenda showed that a community-benefits agreement still had to be authorized as a condition of the project's Aspire tax credits. The cited sources do not confirm that construction or leasing has begun.
+  source: https://legistar1.granicus.com/Newark/meetings/2026/12/302239_A_Municipal_Council_26-12-16_Meeting_Agenda.pdf
 credit:
   - official: c-lawrence-crump
     role: led
@@ -71,10 +71,10 @@ sources:
     publisher: New Jersey Economic Development Authority
     url: https://www.njeda.gov/njedas-real-estate-incentive-programs-continue-to-bolster-redevelopment-housing-across-nj/
     date: 2025-09-19
-  - title: Ten Park Place community development meeting
-    publisher: Unified Eid Committee of New Jersey
-    url: https://uecnj.org/event/ten-park-place-community-development-meeting-newark-nj/
-    date: 2026-10-14
+  - title: Newark Municipal Council agenda, Dec. 16, 2026
+    publisher: City of Newark Municipal Council (Legistar)
+    url: https://legistar1.granicus.com/Newark/meetings/2026/12/302239_A_Municipal_Council_26-12-16_Meeting_Agenda.pdf
+    date: 2026-12-16
 featured: false
 verification:
   writer:
@@ -84,9 +84,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
+    date: 2026-12-17
   verdict: corrected
-  notes: Confirmed the apartment counts, affordability bands, PILOT terms, NJEDA awards, council leadership, and 8–0 vote. Softened one unsupported statement about leasing.
+  notes: Confirmed the ordinance terms, affordability breakdown, tax-credit financing, council leadership, and 8–0 roll call. Updated the project status with Newark’s Dec. 16, 2026 agenda.
 source_key: newark-26-0781
 ---
 

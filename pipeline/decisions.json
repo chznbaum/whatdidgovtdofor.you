@@ -213118,5 +213118,2643 @@
   "reason": "triage: Plan scope request",
   "impact": 1,
   "date": "2026-12-10"
+ },
+ "hanover-news-1190": {
+  "decision": "skip",
+  "reason": "split into 12 approved actions",
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944": {
+  "decision": "skip",
+  "reason": "split into 11 approved actions",
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204": {
+  "decision": "skip",
+  "reason": "split into 18 approved actions",
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510": {
+  "decision": "skip",
+  "reason": "split into 35 approved actions",
+  "date": "2026-12-14"
+ },
+ "va-gov-1131025": {
+  "decision": "skip",
+  "reason": "triage: Proposed legislation only",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "va-gov-1131030": {
+  "decision": "skip",
+  "reason": "triage: Milestone report, no new action",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-ordinance-26-11": {
+  "decision": "skip",
+  "reason": "triage: Solar land-use rules, no direct effect shown",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-ordinance-26-12": {
+  "decision": "skip",
+  "reason": "triage: Battery storage zoning rule",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-rez2026-00017": {
+  "decision": "skip",
+  "reason": "triage: Private rezoning, no public benefit shown",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-rez2026-00025": {
+  "decision": "skip",
+  "reason": "triage: Private rezoning, no public benefit shown",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-rez2026-00033": {
+  "decision": "skip",
+  "reason": "triage: Private rezoning, no public benefit shown",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-rez2026-00036": {
+  "decision": "skip",
+  "reason": "triage: Business rezoning",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-rez2026-00038": {
+  "decision": "skip",
+  "reason": "triage: Private rezoning, no public benefit shown",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-se2026-00020": {
+  "decision": "skip",
+  "reason": "triage: Individual zoning exception",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-se2026-00027": {
+  "decision": "skip",
+  "reason": "triage: Individual zoning exception",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-se2026-00028": {
+  "decision": "skip",
+  "reason": "triage: Business zoning exception",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-se2026-00030": {
+  "decision": "skip",
+  "reason": "triage: Business zoning exception",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hanover-news-1190-se2026-00031": {
+  "decision": "skip",
+  "reason": "triage: Business zoning exception",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "richmond-news-city-highlights-news": {
+  "decision": "skip",
+  "reason": "triage: News roundup",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "us-eo-14441": {
+  "decision": "skip",
+  "reason": "triage: Internal government succession order",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "us-law-119-156": {
+  "decision": "drafted",
+  "reason": "An enacted law that requires mandatory federal fire-safety standards for e-bike and e-scooter batteries, a direct safety benefit for riders, delivery workers and their neighbors.",
+  "file": "src/content/entries/federal/e-bike-scooter-batteries-federal-fire-safety-standards.md",
+  "impact": 3,
+  "date": "2026-12-14"
+ },
+ "us-law-119-157": {
+  "decision": "promising",
+  "reason": "triage: Stolen refund checks can be replaced by direct deposit",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "us-law-119-158": {
+  "decision": "skip",
+  "reason": "triage: Only requires an agency report",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "us-law-119-159": {
+  "decision": "promising",
+  "reason": "triage: Enacted protection against financial exploitation of older investors",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "us-law-119-160": {
+  "decision": "promising",
+  "reason": "triage: Opens federal contract jobs to workers without degrees",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "us-law-119-161": {
+  "decision": "promising",
+  "reason": "triage: Enacted tax relief for hostages and detainees; very niche",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "richmond-news-ocao-leadership": {
+  "decision": "skip",
+  "reason": "triage: Staff page",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-louis-county-news-433dfc1": {
+  "decision": "skip",
+  "reason": "triage: Holiday support message",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-00184-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Police data reporting, government procedure",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01012-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Technical zoning standard updates, effect unclear",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01126-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Intercity mutual aid contract",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01175-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Business stormwater program, no direct effect shown",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01204-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: License cleanup",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01254-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Bond note reissuance",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01255-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Energy financing for a commercial property",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01260-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Term sheet for land sale, nothing built or funded",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01280-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Routine parking ramp roof bid",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01281-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Demolition contract",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01286-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: City legal research contract",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01288-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Duplicates existing lead pipe replacement entry",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01290-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Duplicates existing lead pipe replacement entry",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01292-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Routine training reimbursement",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01293-2026-12-03": {
+  "decision": "promising",
+  "reason": "triage: Funded opioid prevention curriculum in school clinics",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01294-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Historic landmark designation",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "nyc-rule-amendment-of-rules-relating-to-medical-room-standards-in-schools": {
+  "decision": "skip",
+  "reason": "triage: Administrative health code standards; no clear benefit shown",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "nyc-rule-amendment-of-rules-relating-to-syndromic-surveillance": {
+  "decision": "skip",
+  "reason": "triage: Health data reporting procedure",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "us-fr-2026-25387": {
+  "decision": "drafted",
+  "reason": "A final CFPB rule lets mortgage servicers offer help to homeowners who are behind before their loss-mitigation application is complete, while those homeowners keep the same foreclosure protections and the right to a full review; the CFPB estimates about 14,000 foreclosures avoided a year.",
+  "file": "src/content/entries/federal/us-mortgage-help-before-application-complete.md",
+  "impact": 3,
+  "date": "2026-12-14"
+ },
+ "camden-county-news-52-recruits-to-graduate-camden-county-college-police-academy": {
+  "decision": "skip",
+  "reason": "triage: Graduation event",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "chesapeake-news-811": {
+  "decision": "skip",
+  "reason": "triage: Holiday event",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hampton-news-6107": {
+  "decision": "skip",
+  "reason": "triage: Event cancellation",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "metro-atlanta-news-from-policy-to-possibility-panel-explores-housing-reforms": {
+  "decision": "skip",
+  "reason": "triage: Panel discussion",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "newport-news-news-2605": {
+  "decision": "skip",
+  "reason": "triage: Ribbon cutting for employee clinic",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "nj-gov-20261211a": {
+  "decision": "skip",
+  "reason": "triage: Hotel deal still awaiting vote",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "nyc-mayor-2026-12-fast-buses-mayor-mamdani-completes-long-delayed-fordham-road-of": {
+  "decision": "skip",
+  "reason": "triage: Duplicates existing Fordham Road bus lane entry",
+  "impact": 3,
+  "date": "2026-12-14"
+ },
+ "savannah-news-3442": {
+  "decision": "skip",
+  "reason": "triage: Routine hours change",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "savannah-news-3443": {
+  "decision": "skip",
+  "reason": "triage: Coaches meeting",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-louis-county-news-435b7b0": {
+  "decision": "skip",
+  "reason": "triage: Staff awards",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-louis-county-news-435f875": {
+  "decision": "skip",
+  "reason": "triage: Minor records search option",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "us-fr-2026-25229": {
+  "decision": "skip",
+  "reason": "triage: Effective date of food labeling standard",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "us-fr-2026-25273": {
+  "decision": "skip",
+  "reason": "triage: Makes existing dialysis provider rules permanent; mostly reimbursement",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "va-gov-1131052": {
+  "decision": "skip",
+  "reason": "triage: Company expansion announcement",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "va-gov-1131059": {
+  "decision": "skip",
+  "reason": "triage: Appointment",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "camden-county-news-commissioners-to-host-public-meetings-about-camden-county-link-trail-2": {
+  "decision": "skip",
+  "reason": "triage: Public meetings on proposed trail",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "chesterfield-news-7705": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "hampton-news-6106": {
+  "decision": "skip",
+  "reason": "triage: Library plan, not yet funded",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "mn-eo-26-13": {
+  "decision": "skip",
+  "reason": "triage: No direct tangible benefit evident from title",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "norfolk-news-10676": {
+  "decision": "skip",
+  "reason": "triage: Tide gate test closure",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "norfolk-news-10677": {
+  "decision": "skip",
+  "reason": "triage: Festival hours",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "norfolk-news-10679": {
+  "decision": "skip",
+  "reason": "triage: Government award",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-unveils-transformational-redesign-of-manhattan-s-i": {
+  "decision": "skip",
+  "reason": "triage: Design unveiling, not enacted action",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "nyc-mayor-2026-12-trash-gone-in-a-flash-sanitation-foundation-launches-free-tatto": {
+  "decision": "skip",
+  "reason": "triage: Promotional event",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "richmond-news-22081": {
+  "decision": "skip",
+  "reason": "triage: Shelter info; shelters already covered",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "st-louis-county-news-435ddd7": {
+  "decision": "skip",
+  "reason": "triage: Public comment request",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-louis-county-news-new-product-the-resource-guide-is-now-available": {
+  "decision": "skip",
+  "reason": "triage: Guide publication",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-540": {
+  "decision": "skip",
+  "reason": "triage: Supply procurement contract",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-541": {
+  "decision": "skip",
+  "reason": "triage: Routine chemical purchase",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-542": {
+  "decision": "skip",
+  "reason": "triage: Routine sewer maintenance allocation",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-543": {
+  "decision": "skip",
+  "reason": "triage: Internal building services contracts",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-544": {
+  "decision": "promising",
+  "reason": "triage: $1.8M HIV/AIDS housing help appropriated",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-545": {
+  "decision": "skip",
+  "reason": "triage: Armored car service",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-546": {
+  "decision": "skip",
+  "reason": "triage: Small chamber business program services",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-547": {
+  "decision": "skip",
+  "reason": "triage: Private hangar license",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-548": {
+  "decision": "skip",
+  "reason": "triage: Private hangar license",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-549": {
+  "decision": "skip",
+  "reason": "triage: Site access agreement; no defined improvement",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-550": {
+  "decision": "skip",
+  "reason": "triage: Survey and design work only",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-551": {
+  "decision": "skip",
+  "reason": "triage: Planning task order",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-552": {
+  "decision": "skip",
+  "reason": "triage: City building repair",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-555": {
+  "decision": "skip",
+  "reason": "triage: Election certification, procedural",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-556": {
+  "decision": "skip",
+  "reason": "triage: Lawsuit settlement, one party",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-557": {
+  "decision": "skip",
+  "reason": "triage: Research MOU",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-558": {
+  "decision": "skip",
+  "reason": "triage: Plan accepted, nothing enacted",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-559": {
+  "decision": "promising",
+  "reason": "triage: Funded wellness, tech center and garden; check who benefits",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-560": {
+  "decision": "skip",
+  "reason": "This is a construction price for replacing an aging reclaimed-water main, the treated-wastewater line that supplies lawn irrigation, so it mainly renews the utility's own pipes and doesn't clearly touch people's daily lives; the city has also committed only $14.1M of the $20.9M, and the only description I could find of what this 'northeast section' covers comes from third-party bid listings, not a city source.",
+  "impact": 3,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-561": {
+  "decision": "skip",
+  "reason": "triage: Internal technology purchasing",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-562": {
+  "decision": "skip",
+  "reason": "triage: Auto race agreement",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-563": {
+  "decision": "skip",
+  "reason": "triage: Race day scheduling",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-564": {
+  "decision": "skip",
+  "reason": "triage: Internal fiscal policy",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-565": {
+  "decision": "drafted",
+  "reason": "On Dec. 10 the council authorized up to $600 million in bonds that 74% of St. Petersburg voters had approved, to storm-proof the city's drainage, sewage and drinking water systems; the bonds are paid from a property tax capped at about $96 per $100,000 instead of rate hikes alone, so it passes the net-impact test.",
+  "file": "src/content/entries/local/st-petersburg-600-million-storm-resilience-water-sewer-bonds.md",
+  "impact": 4,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-566": {
+  "decision": "skip",
+  "reason": "triage: Council meeting rules",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-567": {
+  "decision": "skip",
+  "reason": "triage: Lot clearing assessment",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-568": {
+  "decision": "skip",
+  "reason": "triage: Lot clearing assessment",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-569": {
+  "decision": "skip",
+  "reason": "triage: Lot clearing assessment",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-570": {
+  "decision": "skip",
+  "reason": "triage: Fee collection method, a charge",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-2026-571": {
+  "decision": "skip",
+  "reason": "triage: Program guidance document",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-cra-resolution-2026-11": {
+  "decision": "skip",
+  "reason": "triage: Museum addition plan finding",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-ordinance-652-h": {
+  "decision": "skip",
+  "reason": "triage: Routine capital schedule update",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-ordinance-662-h": {
+  "decision": "skip",
+  "reason": "triage: Permit fee changes",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-ordinance-663-h": {
+  "decision": "skip",
+  "reason": "triage: Repeals programs; not a gain",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "st-petersburg-council-2026-12-10-numbered-action-taken-agenda-pdf-t-202612111717510-ordinance-664-h": {
+  "decision": "skip",
+  "reason": "triage: Museum lease amendment",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-cm26-27797": {
+  "decision": "skip",
+  "reason": "triage: Motion correction, procedural",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-cm26-27848": {
+  "decision": "skip",
+  "reason": "triage: Staff report request",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-e2026-48": {
+  "decision": "skip",
+  "reason": "triage: Research request only",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-resolution-no-2026-1055": {
+  "decision": "skip",
+  "reason": "triage: Performance report approval",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-rez-26-110": {
+  "decision": "skip",
+  "reason": "triage: Rezoning, first reading only",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-rez-26-121": {
+  "decision": "skip",
+  "reason": "triage: Single-lot rezoning, first reading",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-rez-26-122": {
+  "decision": "skip",
+  "reason": "triage: Single-lot rezoning, first reading",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-rez-26-84": {
+  "decision": "skip",
+  "reason": "triage: Rezoning, first reading only",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-ta-cpa-26-12-ta-cpa-26-13-ta-cpa-26-15": {
+  "decision": "skip",
+  "reason": "triage: Hearing scheduling",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-ta-cpa-26-14": {
+  "decision": "skip",
+  "reason": "triage: Hearing scheduling",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "tampa-council-2944-ta-cpa-26-14-ta-cpa-26-16": {
+  "decision": "skip",
+  "reason": "triage: Hearing scheduling",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "union-county-news-126447": {
+  "decision": "skip",
+  "reason": "triage: Holiday event",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "union-county-news-126449": {
+  "decision": "skip",
+  "reason": "triage: Holiday event, Spanish duplicate",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "us-law-119-162": {
+  "decision": "skip",
+  "reason": "triage: Boxing industry framework; no clear worker gain shown",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "va-gov-1131019": {
+  "decision": "skip",
+  "reason": "triage: Legislative proposal, not enacted",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01295-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: One claimant's settlement",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01296-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Street vacation, procedural",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01297-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Administrative vendor contract",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01298-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Individual comp settlement",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01300-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Only a grant application",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01301-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: TIF district bookkeeping",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01302-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Interagency easement",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01305-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Construction change order",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01308-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Only a grant application",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01309-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Land use map amendment",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01310-2026-12-03": {
+  "decision": "promising",
+  "reason": "triage: $1.9M tax credits for Clare 5 housing; confirm final approval",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01312-2026-12-03": {
+  "decision": "drafted",
+  "reason": "Minneapolis put up to $875,000 in federal Emergency Solutions Grant money, plus a $150,000 city match for street outreach, into homelessness services. Funding services for people who are homeless or about to lose housing directly helps working people, and the existing Minneapolis entries only cover accepting the HUD money as a whole.",
+  "file": "src/content/entries/local/minneapolis-emergency-solutions-grant-homeless-outreach-2026.md",
+  "impact": 3,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01313-2026-12-03": {
+  "decision": "drafted",
+  "reason": "The Minneapolis City Council voted 13-0 and the mayor signed $15.42 million in Affordable Housing Trust Fund loans for seven affordable rental projects, money that goes straight to housing lower-income renters.",
+  "file": "src/content/entries/local/minneapolis-15-million-affordable-housing-trust-fund-seven-projects.md",
+  "impact": 3,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01314-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Loan apportionment paperwork",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01315-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Only a grant application",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01316-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Engineering change order",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01317-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Construction change order",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01318-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Business loan write-off",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01319-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Court liaison pass-through, administrative",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "minneapolis-lims-2026-01331-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: Fire chiefs' contract, terms not shown",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "richmond-news-ocao-correspondence-library": {
+  "decision": "skip",
+  "reason": "triage: Correspondence page, not an action",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-002610": {
+  "decision": "promising",
+  "reason": "triage: Approved neighborhood drainage repair",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-adopted-a-resolution-adopting-all-budget-amendments-in-the-d": {
+  "decision": "skip",
+  "reason": "triage: Procedural budget resolution",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-adopted-a-resolution-enacting-the-budget-amendments-set-out-": {
+  "decision": "skip",
+  "reason": "triage: Procedural budget resolution",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-adopted-the-county-s-updated-local-emergency-operations-plan": {
+  "decision": "skip",
+  "reason": "triage: Plan update",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-ann-14": {
+  "decision": "skip",
+  "reason": "triage: Annexation non-objection",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-ann-15": {
+  "decision": "skip",
+  "reason": "triage: Annexation non-objection",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-ann-16": {
+  "decision": "skip",
+  "reason": "triage: Annexation non-objection",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-appropriated-listed-standard-reserve-items-monthly-as-needed": {
+  "decision": "skip",
+  "reason": "triage: Internal appropriations",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-approved-470-275-70-for-one-year-of-neumo-support-for-the-ma": {
+  "decision": "skip",
+  "reason": "triage: Court software support",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-approved-a-computer-purchasing-agreement-of-up-to-14-6-milli": {
+  "decision": "skip",
+  "reason": "triage: Government computers",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-approved-replacing-up-to-324-county-computers-for-799-776-77": {
+  "decision": "skip",
+  "reason": "triage: Government computers",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-authorized-applying-for-a-fy28-community-services-block-gran": {
+  "decision": "skip",
+  "reason": "triage: Only a grant application",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-authorized-applying-for-and-accepting-up-to-197-637-in-feder": {
+  "decision": "skip",
+  "reason": "triage: Grant application, not yet awarded",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-authorized-approval-of-25-million-in-housing-authority-bonds": {
+  "decision": "promising",
+  "reason": "triage: Bonds to rehab 150 senior rentals; check income limits",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-authorized-buying-a-362-937-rescue-chassis-from-frazer-for-e": {
+  "decision": "skip",
+  "reason": "triage: Routine vehicle purchase",
+  "impact": 2,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-authorized-buying-up-to-604-659-20-in-road-right-of-way-main": {
+  "decision": "skip",
+  "reason": "triage: Maintenance equipment purchase",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-ratified-fy2027-standard-reserves-and-carried-unspent-fy2026": {
+  "decision": "skip",
+  "reason": "triage: Budget carryforward",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "cobb-county-council-1204-sw1994": {
+  "decision": "skip",
+  "reason": "triage: Design contract amendment only",
+  "impact": 1,
+  "date": "2026-12-14"
+ },
+ "savannah-council-actionminutes-2026-12-10": {
+  "decision": "skip",
+  "reason": "split into 52 approved actions",
+  "date": "2026-12-15"
+ },
+ "richmond-news-22106": {
+  "decision": "skip",
+  "reason": "triage: audit progress report, government itself",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "richmond-news-22116": {
+  "decision": "skip",
+  "reason": "triage: system maintenance notice",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "st-louis-county-news-fdl-8": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "union-county-news-126452": {
+  "decision": "skip",
+  "reason": "triage: one-off event announcement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "va-gov-1131111": {
+  "decision": "skip",
+  "reason": "triage: task force and plans, not enacted action",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "va-gov-1131120": {
+  "decision": "skip",
+  "reason": "triage: small business grants, modest and narrow; low direct worker effect",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "camden-county-news-commissioners-corrections-officers-and-santa-delivered-presents-to-students-at-larc-norcross-school": {
+  "decision": "skip",
+  "reason": "triage: toy giveaway event",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "fl-eo-2026-261": {
+  "decision": "skip",
+  "reason": "triage: summit emergency declaration, no summary",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-26-004645-za": {
+  "decision": "skip",
+  "reason": "triage: routine rezoning for economic authority",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-26-005346-za": {
+  "decision": "skip",
+  "reason": "triage: wine sales permit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-26-005779-za": {
+  "decision": "skip",
+  "reason": "triage: temporary data center ban extension, unclear effect",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-10": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-11": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-12": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-13": {
+  "decision": "skip",
+  "reason": "triage: alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-29": {
+  "decision": "skip",
+  "reason": "triage: routine revenue ordinance, no detail",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-30": {
+  "decision": "skip",
+  "reason": "triage: routine procurement of carts",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-31": {
+  "decision": "skip",
+  "reason": "triage: equipment rental procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-32": {
+  "decision": "skip",
+  "reason": "triage: contract renewal, unclear service",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-33": {
+  "decision": "skip",
+  "reason": "triage: HR vendor contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-34": {
+  "decision": "skip",
+  "reason": "triage: design modification only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-35": {
+  "decision": "skip",
+  "reason": "triage: restroom renovation, minor",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-36": {
+  "decision": "skip",
+  "reason": "triage: pump equipment purchase, procurement",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-37": {
+  "decision": "skip",
+  "reason": "triage: surveillance camera contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-38": {
+  "decision": "skip",
+  "reason": "triage: software renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-39": {
+  "decision": "skip",
+  "reason": "triage: software renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-40": {
+  "decision": "skip",
+  "reason": "triage: software renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-41": {
+  "decision": "skip",
+  "reason": "triage: police office roof",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-42": {
+  "decision": "skip",
+  "reason": "triage: fire gear procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-43": {
+  "decision": "skip",
+  "reason": "triage: fleet lease, government internal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-44": {
+  "decision": "skip",
+  "reason": "triage: police vehicle purchase",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-45": {
+  "decision": "skip",
+  "reason": "triage: dump truck purchase",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-46": {
+  "decision": "skip",
+  "reason": "triage: fire truck procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-47": {
+  "decision": "skip",
+  "reason": "triage: shop lifts procurement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-48": {
+  "decision": "skip",
+  "reason": "triage: tire contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-49": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-50": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-51": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-52": {
+  "decision": "skip",
+  "reason": "triage: airport equipment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-53": {
+  "decision": "skip",
+  "reason": "triage: airport license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8130": {
+  "decision": "skip",
+  "reason": "triage: procedural, electronic delivery tickets",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8410": {
+  "decision": "skip",
+  "reason": "triage: agency reporting, government itself",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8680": {
+  "decision": "skip",
+  "reason": "triage: notice before ending fluoridation; minor, procedural",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a8713": {
+  "decision": "skip",
+  "reason": "triage: duplicates existing dating-app ban entry (us-law-119-129 style); minor records rule",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9113": {
+  "decision": "skip",
+  "reason": "triage: electronic self-exclusion requests; small procedural",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9140": {
+  "decision": "skip",
+  "reason": "triage: liability protection for providers, not workers",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9195": {
+  "decision": "promising",
+  "reason": "triage: religious items on doors; narrow right",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9209": {
+  "decision": "promising",
+  "reason": "triage: lights required on e-bikes sold; safety",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9259": {
+  "decision": "promising",
+  "reason": "triage: charter bus seat belt briefings; safety",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9334": {
+  "decision": "skip",
+  "reason": "triage: property transfer between governments",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9381": {
+  "decision": "skip",
+  "reason": "triage: helps rental companies repossess",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a9600": {
+  "decision": "promising",
+  "reason": "triage: eating disorder definition; coverage effect unclear",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s10077": {
+  "decision": "skip",
+  "reason": "triage: local fence ad lease",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s2627": {
+  "decision": "drafted",
+  "reason": "Signed as Chapter 461 on Dec. 14, 2026, S2627A writes New York's free foreclosure and deed-theft help program into state law, so it is no longer only a yearly budget item; the governor's approval memo (No. 23) could not be found, so a verifier should check whether a chapter amendment changes any details.",
+  "file": "src/content/entries/state/ny-free-foreclosure-deed-theft-help-now-law.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s372": {
+  "decision": "drafted",
+  "reason": "Signed Dec. 14, 2026 (Chapter 459) and in effect immediately, the law gives every New York worker offered severance in exchange for giving up legal claims 21 days to decide, 7 days to change their mind, and notice that they can see a lawyer, all at no cost to services.",
+  "file": "src/content/entries/state/ny-severance-offers-21-days-to-decide.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s5003": {
+  "decision": "skip",
+  "reason": "triage: bridge rededication",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s5183": {
+  "decision": "skip",
+  "reason": "triage: ballot envelope wording, procedural",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s5257": {
+  "decision": "promising",
+  "reason": "triage: background checks for youth businesses; child safety",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s6020": {
+  "decision": "skip",
+  "reason": "triage: certification cure time for business enterprises",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s7158": {
+  "decision": "skip",
+  "reason": "triage: tower lease renewal",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s7933": {
+  "decision": "skip",
+  "reason": "triage: raises fees on mortgagees; between businesses/government",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8044": {
+  "decision": "skip",
+  "reason": "triage: guidance to libraries, no direct effect",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8401": {
+  "decision": "skip",
+  "reason": "triage: dentist licensing pathways",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8440": {
+  "decision": "skip",
+  "reason": "triage: bridge dedication",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8544": {
+  "decision": "skip",
+  "reason": "triage: shields medication abortion prescribers; duplicates existing NY shield entries",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s8609": {
+  "decision": "promising",
+  "reason": "triage: raises victim age in sex-buyer law; criminal law",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s900": {
+  "decision": "skip",
+  "reason": "triage: municipal bond bidding procedure",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9062": {
+  "decision": "skip",
+  "reason": "triage: waterway definition technical",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9272": {
+  "decision": "drafted",
+  "reason": "Signed into law Dec. 14, 2026 (Chapter 474): New York schools, public libraries, BOCES, charter schools and private schools must keep overdose-reversal drugs on site, and the state supplies them free. No existing entry covers this.",
+  "file": "src/content/entries/state/ny-schools-and-libraries-must-stock-naloxone.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9506": {
+  "decision": "skip",
+  "reason": "triage: waterway definition technical",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9538": {
+  "decision": "skip",
+  "reason": "triage: land conveyance for mixed-use campus; vague benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-s9907": {
+  "decision": "promising",
+  "reason": "triage: marshal filing procedure for eviction notices",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-el-alcalde-mamdani-lanza-el-primer-programa-del-pais-que-pone-ab": {
+  "decision": "skip",
+  "reason": "triage: Spanish duplicate of free lawyers for small businesses; businesses not workers",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-el-alcalde-mamdani-propone-eliminar-el-permiso-municipal-para-la": {
+  "decision": "skip",
+  "reason": "triage: proposal only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-celebrates-landmark-law-banning-surveillance-prici": {
+  "decision": "drafted",
+  "reason": "Local Law 176 of 2026 is now law. It bans businesses from using personal data to set individualized prices for New York City shoppers, which directly protects working people's money, and no existing entry covers it.",
+  "file": "src/content/entries/local/nyc-surveillance-pricing-ban.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-expands-nyc-health-hospitals-street-homeless-ou": {
+  "decision": "drafted",
+  "reason": "The city put $4.7 million into growing NYC Health + Hospitals' street medical outreach from six mobile units to nine, which directly expands health care for people living on the street.",
+  "file": "src/content/entries/local/nyc-street-medical-outreach-units-for-homeless-grow-to-nine.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-launches-first-in-the-nation-program-to-put-free-l": {
+  "decision": "promising",
+  "reason": "triage: free lawyers for small businesses facing eviction; business benefit",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nyc-mayor-2026-12-mayor-mamdani-proposes-eliminating-city-permit-requirements-for": {
+  "decision": "skip",
+  "reason": "triage: proposal only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "richmond-news-22096": {
+  "decision": "skip",
+  "reason": "triage: announcement of next steps, no enacted action",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "richmond-news-22101": {
+  "decision": "skip",
+  "reason": "triage: winter prep announcement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "nyc-rule-dsny-proposed-rules-expanding-containerization-program": {
+  "decision": "skip",
+  "reason": "triage: proposed rule, not enacted",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "us-fr-2026-25479": {
+  "decision": "skip",
+  "reason": "triage: compliance date extension, procedural",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "camden-county-news-camden-county-roadwork-projects-61": {
+  "decision": "skip",
+  "reason": "triage: weekly roadwork notice",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "camden-county-news-merchantville-branch-of-camden-county-library-system-is-closed-today-2": {
+  "decision": "skip",
+  "reason": "triage: closure notice",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "essex-county-news-18491": {
+  "decision": "skip",
+  "reason": "triage: meeting cancellation",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "essex-county-news-18494": {
+  "decision": "skip",
+  "reason": "triage: award for building renovation",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "fl-eo-2026-262": {
+  "decision": "skip",
+  "reason": "triage: emergency order for summit, no worker benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "metro-atlanta-news-which-atlanta-industries-are-pulling-their-weight-part-ii": {
+  "decision": "skip",
+  "reason": "triage: blog post, no action",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "newport-news-news-2606": {
+  "decision": "promising",
+  "reason": "triage: funded raises for school workers",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "nj-gov-20261214a": {
+  "decision": "skip",
+  "reason": "triage: statement, no enacted action",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10135": {
+  "decision": "skip",
+  "reason": "triage: guidebook; government process",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10310": {
+  "decision": "promising",
+  "reason": "triage: nursing homes must ensure hospice access",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10312": {
+  "decision": "promising",
+  "reason": "triage: nursing home disclosures to residents and families",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10405": {
+  "decision": "skip",
+  "reason": "triage: residency rule for prosecutors, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10443": {
+  "decision": "promising",
+  "reason": "triage: policyholders can sue for misleading insurer sales",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10478": {
+  "decision": "skip",
+  "reason": "triage: local trustee terms, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1062": {
+  "decision": "skip",
+  "reason": "triage: unclear effect, narrow service contracts",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10633": {
+  "decision": "skip",
+  "reason": "triage: hunting permits, not working-people benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a10698": {
+  "decision": "skip",
+  "reason": "triage: cannabis industry enforcement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a11057": {
+  "decision": "skip",
+  "reason": "triage: informational materials only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a11188": {
+  "decision": "skip",
+  "reason": "triage: vessel pilotage fees, shipping industry",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a11389": {
+  "decision": "skip",
+  "reason": "triage: court procedure",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1388": {
+  "decision": "skip",
+  "reason": "triage: overlaps existing coal tar sealant ban entry",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1740": {
+  "decision": "promising",
+  "reason": "triage: free menstrual products in public buildings",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a1934": {
+  "decision": "skip",
+  "reason": "triage: liquor license exemption for one county",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a2239": {
+  "decision": "promising",
+  "reason": "triage: covers electronic harassment as offense",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a2332": {
+  "decision": "drafted",
+  "reason": "A signed law (Chapter 423 of 2026) that makes the EBT website and app, which SNAP and cash aid recipients use to freeze or cancel a stolen card, available in New York's 12 most common non-English languages.",
+  "file": "src/content/entries/state/ny-ebt-app-website-12-languages.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a2538": {
+  "decision": "promising",
+  "reason": "triage: bans SNAP fingerprinting",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a3191": {
+  "decision": "skip",
+  "reason": "triage: narrow gun license training tweak",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a3681": {
+  "decision": "skip",
+  "reason": "triage: bingo frequency rules",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a3733": {
+  "decision": "skip",
+  "reason": "triage: loosens records privacy, no worker gain",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a5134": {
+  "decision": "skip",
+  "reason": "triage: advisory council appointments, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a5893": {
+  "decision": "skip",
+  "reason": "triage: agency training procedure",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a6666": {
+  "decision": "promising",
+  "reason": "triage: prison water test results made public",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a688": {
+  "decision": "promising",
+  "reason": "triage: firefighter training on disabled people emergencies",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7376": {
+  "decision": "drafted",
+  "reason": "A signed state law (Chapter 431 of 2026) that protects the tips of app-based food and grocery delivery workers statewide. It differs from NYC's local tipping law, and it took effect immediately.",
+  "file": "src/content/entries/state/ny-delivery-apps-tip-option-when-you-order.md",
+  "impact": 3,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7620": {
+  "decision": "skip",
+  "reason": "triage: agency board size, government-only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7627": {
+  "decision": "skip",
+  "reason": "triage: educational materials only",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7875": {
+  "decision": "promising",
+  "reason": "triage: bans toxic flammables in tents",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "ny-2025-a7894": {
+  "decision": "skip",
+  "reason": "triage: officials' disposition choice for indigent dead",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-54": {
+  "decision": "skip",
+  "reason": "triage: airport contract, no direct worker effect",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-55": {
+  "decision": "skip",
+  "reason": "triage: airport engineering contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-56": {
+  "decision": "skip",
+  "reason": "triage: airport road overlay contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-57": {
+  "decision": "skip",
+  "reason": "triage: airport tree clearing contract",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-58": {
+  "decision": "skip",
+  "reason": "triage: airport baggage system engineering amendment",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-59": {
+  "decision": "skip",
+  "reason": "triage: airport generator replacement, routine",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-60": {
+  "decision": "skip",
+  "reason": "triage: administrative agreement close-out",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-61": {
+  "decision": "skip",
+  "reason": "triage: application for a grant, not enacted",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-62": {
+  "decision": "skip",
+  "reason": "triage: donation for litter removal, minor",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-63": {
+  "decision": "skip",
+  "reason": "triage: general budget adoption, no specific tangible action",
+  "impact": 2,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-64": {
+  "decision": "skip",
+  "reason": "triage: railroad license for utility pipe, technical",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-65": {
+  "decision": "skip",
+  "reason": "triage: agreement between governments on a council",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-66": {
+  "decision": "skip",
+  "reason": "triage: meeting room agreement between governments",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-67": {
+  "decision": "skip",
+  "reason": "triage: individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-68": {
+  "decision": "skip",
+  "reason": "triage: individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-69": {
+  "decision": "skip",
+  "reason": "triage: individual claim settlement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-71": {
+  "decision": "skip",
+  "reason": "triage: commemorative marker",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-73": {
+  "decision": "skip",
+  "reason": "triage: honorary street naming",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-8": {
+  "decision": "skip",
+  "reason": "triage: routine alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "savannah-council-actionminutes-2026-12-10-item-9": {
+  "decision": "skip",
+  "reason": "triage: routine alcohol license",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "us-eo-14442": {
+  "decision": "skip",
+  "reason": "triage: security/immigration restriction order, not a working-people benefit",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "minneapolis-lims-2026-01324-2026-12-03": {
+  "decision": "skip",
+  "reason": "triage: single legal settlement",
+  "impact": 1,
+  "date": "2026-12-15"
+ },
+ "chesterfield-council-2031": {
+  "decision": "skip",
+  "reason": "split into 20 approved actions",
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277": {
+  "decision": "skip",
+  "reason": "split into 17 approved actions",
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-52-15": {
+  "decision": "skip",
+  "reason": "triage: Fence placement stipulation",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-56": {
+  "decision": "skip",
+  "reason": "triage: Site plan amendment",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-slup-8": {
+  "decision": "skip",
+  "reason": "triage: Private business permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-37": {
+  "decision": "skip",
+  "reason": "triage: Private homebuilding rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-38": {
+  "decision": "skip",
+  "reason": "triage: Private business rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-39": {
+  "decision": "skip",
+  "reason": "triage: Private apartment rezoning, no affordability shown",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-46": {
+  "decision": "skip",
+  "reason": "triage: Single-home rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-49": {
+  "decision": "skip",
+  "reason": "triage: Rezoning for private grocery",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-z-51": {
+  "decision": "skip",
+  "reason": "triage: Rezoning only, no income limits shown",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-1-j": {
+  "decision": "skip",
+  "reason": "triage: Private transport business approval",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-a-1": {
+  "decision": "skip",
+  "reason": "triage: Routine land conveyance",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-a-2": {
+  "decision": "skip",
+  "reason": "triage: Routine land donation",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-a-3": {
+  "decision": "skip",
+  "reason": "triage: Parcel transfer between public bodies",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-2-b": {
+  "decision": "skip",
+  "reason": "triage: Easement quitclaim",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-3": {
+  "decision": "skip",
+  "reason": "triage: Routine street acceptance request",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-5": {
+  "decision": "skip",
+  "reason": "triage: Unspecified school appropriation, no stated effect",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-6": {
+  "decision": "skip",
+  "reason": "triage: Police interagency agreement",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-14-b-7": {
+  "decision": "skip",
+  "reason": "triage: Procedural easement for trail",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-25sn1330": {
+  "decision": "skip",
+  "reason": "triage: Private commercial rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-26sn2080": {
+  "decision": "skip",
+  "reason": "triage: Private subdivision rezoning",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-26sn2113": {
+  "decision": "skip",
+  "reason": "triage: Rezoning to agricultural",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-26sn2144": {
+  "decision": "skip",
+  "reason": "triage: Developer zoning amendment",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-adopted-ordinance-amending-county-code-chapter-16-on-street-": {
+  "decision": "skip",
+  "reason": "triage: Addressing rules, technical",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-adopted-ordinance-amending-county-code-chapter-17-1-subdivis": {
+  "decision": "skip",
+  "reason": "triage: Technical subdivision code change",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-amended-county-code-on-street-and-subdivision-naming-and-sub": {
+  "decision": "skip",
+  "reason": "triage: Signs and mailbox rules",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-approved-melinda-rothhaar-s-claim-for-surplus-tax-sale-funds": {
+  "decision": "skip",
+  "reason": "triage: One individual's claim",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-authorized-eminent-domain-for-powhite-parkway-extension-phas": {
+  "decision": "skip",
+  "reason": "triage: Land acquisition step, nothing delivered",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-authorized-underground-utility-easement-agreements-with-virg": {
+  "decision": "skip",
+  "reason": "triage: Procedural utility easements",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-council-2031-vacated-drainage-and-other-easements-across-lot-13-bexley-ea": {
+  "decision": "skip",
+  "reason": "triage: Single-lot easement vacation",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "chesterfield-news-7710": {
+  "decision": "skip",
+  "reason": "triage: Awards event announcement",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "essex-county-news-18497": {
+  "decision": "skip",
+  "reason": "triage: Routine procurement notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "fl-eo-2026-263": {
+  "decision": "skip",
+  "reason": "triage: Routine emergency order extension",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "henrico-news-183419": {
+  "decision": "skip",
+  "reason": "This is an announcement of intent: neither the county's release nor the Richmonder or WTVR coverage reports any Board of Supervisors vote, appropriation, or bond action for the $720 million in high schools, which \"have not been part of our capital improvement program,\" so it isn't enacted or funded yet.",
+  "impact": 4,
+  "date": "2026-12-16"
+ },
+ "ny-gov-governor-hochul-signs-legislation-protect-and-keep-new-yorkers-their-homes": {
+  "decision": "skip",
+  "reason": "The release's main bill, the Homeowner Protection Program (S.2627-A/A.1625-A), is already covered by ny-2025-s2627, and the other bill, on mortgage-in-default registries, mostly changes how local governments track properties in default, so it has little direct effect on homeowners or renters.",
+  "impact": 3,
+  "date": "2026-12-16"
+ },
+ "ny-gov-governor-hochul-takes-decisive-action-protect-new-yorks-cannabis-industry-signs-anti-inversion": {
+  "decision": "skip",
+  "reason": "triage: Mainly protects the cannabis market",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "richmond-news-22131": {
+  "decision": "skip",
+  "reason": "triage: Council meeting recap",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "richmond-news-22146": {
+  "decision": "skip",
+  "reason": "triage: Commemorative event",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "richmond-news-22151": {
+  "decision": "skip",
+  "reason": "triage: Temporary service pause",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "savannah-news-3445": {
+  "decision": "skip",
+  "reason": "triage: Incident notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "st-louis-county-news-43652d2": {
+  "decision": "skip",
+  "reason": "triage: Whole budget, no concrete action shown",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "suffolk-news-482": {
+  "decision": "skip",
+  "reason": "triage: Public comment period only",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126454": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126456": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126458": {
+  "decision": "skip",
+  "reason": "triage: Ordinance notice, only first reading shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126459": {
+  "decision": "skip",
+  "reason": "triage: Ordinance notice, only first reading shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126460": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126461": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126462": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126464": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126465": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126466": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126467": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126468": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126469": {
+  "decision": "skip",
+  "reason": "triage: Professional service contract notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126470": {
+  "decision": "skip",
+  "reason": "triage: Ordinance notice, only first reading shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "union-county-news-126471": {
+  "decision": "skip",
+  "reason": "triage: Contract award notice",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "va-gov-1131149": {
+  "decision": "skip",
+  "reason": "triage: Development grants mostly benefiting businesses and developers",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "va-gov-1131154": {
+  "decision": "promising",
+  "reason": "triage: Bill credits for 4,100 families",
+  "impact": 2,
+  "date": "2026-12-16"
+ },
+ "va-gov-1131160": {
+  "decision": "skip",
+  "reason": "triage: Government coordination hub",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "us-eo-14443": {
+  "decision": "skip",
+  "reason": "triage: Law enforcement coordination, no direct benefit shown",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "ga-eo-2026-12-08-08": {
+  "decision": "skip",
+  "reason": "triage: Appointment",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-19": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-33": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-36": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-37": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-lup-38": {
+  "decision": "skip",
+  "reason": "triage: Individual land-use permit",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-49": {
+  "decision": "skip",
+  "reason": "triage: Individual property variance",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-52": {
+  "decision": "skip",
+  "reason": "triage: Individual property variance",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "cobb-county-zoning-1277-o-b-52-14": {
+  "decision": "skip",
+  "reason": "triage: Procedural reconsideration",
+  "impact": 1,
+  "date": "2026-12-16"
+ },
+ "henrico-news-183451": {
+  "decision": "skip",
+  "reason": "split into 3 approved actions",
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417": {
+  "decision": "skip",
+  "reason": "split into 7 approved actions",
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73": {
+  "decision": "skip",
+  "reason": "split into 14 approved actions",
+  "date": "2026-12-17"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-31": {
+  "decision": "skip",
+  "reason": "triage: advisory notice, not enacted action",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "hampton-news-6108": {
+  "decision": "skip",
+  "reason": "triage: event preview",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "nj-eo-057-34": {
+  "decision": "skip",
+  "reason": "triage: creates council; governance, no direct effect",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "nj-gov-20261216b": {
+  "decision": "skip",
+  "reason": "triage: complaint filing, no enacted outcome",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "norfolk-news-10691": {
+  "decision": "skip",
+  "reason": "triage: office closure notice",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "ny-gov-governor-hochul-honors-eleanor-roosevelts-legacy-signing-legislation-redesignate-mid-hudson": {
+  "decision": "skip",
+  "reason": "triage: commemorative renaming",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "savannah-news-3446": {
+  "decision": "skip",
+  "reason": "triage: meeting invitation",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "va-gov-1131177": {
+  "decision": "skip",
+  "reason": "triage: proposed budget amendment, not enacted",
+  "impact": 3,
+  "date": "2026-12-17"
+ },
+ "va-gov-1131193": {
+  "decision": "skip",
+  "reason": "triage: complaint filing, no enacted outcome",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "va-gov-1131198": {
+  "decision": "skip",
+  "reason": "triage: enforcement campaign announcement",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "henrico-news-183451-approved-23-1-million-in-fy-2026-27-budget-amendments": {
+  "decision": "skip",
+  "reason": "triage: mostly capital budget amendments; vague, ballfield",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "henrico-news-183451-approved-ordinance-relocating-maplewood-and-causeway-voting-": {
+  "decision": "skip",
+  "reason": "triage: polling place move, minor",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "henrico-news-183451-authorized-agreement-with-cvta-for-beulah-road-relocation": {
+  "decision": "skip",
+  "reason": "triage: road relocation, funding agreement between governments",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "minneapolis-lims-2026-01410-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: staff report direction",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "minneapolis-lims-2026-01411-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: internal government report",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "minneapolis-lims-2026-01413-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: internal government report",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-o-2026-21": {
+  "decision": "skip",
+  "reason": "triage: rezoning to industrial, no worker benefit",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-o-2026-24": {
+  "decision": "skip",
+  "reason": "triage: rezoning for development",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-o-2026-26": {
+  "decision": "skip",
+  "reason": "triage: zoning technicality",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-67": {
+  "decision": "skip",
+  "reason": "triage: unspecified grant appropriation",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-68": {
+  "decision": "skip",
+  "reason": "triage: unspecified school fund appropriation",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-69": {
+  "decision": "skip",
+  "reason": "triage: government staffing, new business tax",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "powhatan-news-417-r-2026-70": {
+  "decision": "skip",
+  "reason": "triage: government maintenance contract",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "us-law-119-163": {
+  "decision": "drafted",
+  "reason": "The stopgap funding law carried the Charlotte Woodward Act, which now bars transplant programs from turning people away because of a disability. The funding law itself cut no services for working people, so the entry passes the net-impact test.",
+  "file": "src/content/entries/federal/disability-cant-cost-you-an-organ-transplant.md",
+  "impact": 3,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-169": {
+  "decision": "skip",
+  "reason": "The 2027 payment standards (Business Item 2026-169) are a routine yearly update that makes only the federally required changes in 9 of 177 zip codes (4 raised, 5 lowered); the staff report says 51 voucher renters will pay more and none are named as better off, so there's no clear gain for working people.",
+  "impact": 3,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-178": {
+  "decision": "skip",
+  "reason": "triage: grant procedure, internal",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-187-jt-resolutions-2026-21-through-2026-27": {
+  "decision": "skip",
+  "reason": "triage: budget and levy; net effect unclear, general",
+  "impact": 2,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-197-sw": {
+  "decision": "skip",
+  "reason": "triage: internal personnel plan",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-198-sw": {
+  "decision": "skip",
+  "reason": "triage: agency program goals, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-201": {
+  "decision": "skip",
+  "reason": "triage: vendor contract amendment",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-208": {
+  "decision": "skip",
+  "reason": "triage: planning list addition for roundabout",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-209": {
+  "decision": "skip",
+  "reason": "triage: planning list addition",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-210": {
+  "decision": "skip",
+  "reason": "triage: planning list addition",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-211": {
+  "decision": "skip",
+  "reason": "triage: planning list addition",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-212": {
+  "decision": "skip",
+  "reason": "triage: cost adjustments, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-219-sw": {
+  "decision": "skip",
+  "reason": "triage: labor contract for agency staff",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-220": {
+  "decision": "skip",
+  "reason": "triage: cost adjustments, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "twin-cities-council-8cd85438-6e6f-46ee-b4a5-32163a7d1e73-2026-231": {
+  "decision": "skip",
+  "reason": "triage: scoring criteria, procedural",
+  "impact": 1,
+  "date": "2026-12-17"
+ },
+ "camden-county-news-kresson-road-project-updates": {
+  "decision": "skip",
+  "reason": "triage: Construction traffic complaint, not an action",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "us-fr-2026-25784": {
+  "decision": "skip",
+  "reason": "triage: Procedural state plan approval for interstate ozone transport",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "hampton-news-6109": {
+  "decision": "skip",
+  "reason": "triage: Award for a community event",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "henrico-news-183470": {
+  "decision": "skip",
+  "reason": "triage: Seasonal tree recycling, routine service",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01304-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Denied a project designation; no action",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01363-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Committee work plan, procedural",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01392-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Directs research only",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01407-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Directs research only",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "mn-eo-26-14": {
+  "decision": "skip",
+  "reason": "triage: Building naming, commemorative",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "nj-gov-20261217a": {
+  "decision": "skip",
+  "reason": "triage: Framework announcement, no enacted action",
+  "impact": 2,
+  "date": "2026-12-18"
+ },
+ "ny-2025-s5998": {
+  "decision": "drafted",
+  "reason": "Kyra's Law (Chapter 480 of 2026) was signed Dec. 17, 2026. It gives children in New York custody and visitation cases concrete protections when a parent or the child's lawyer makes credible abuse claims: a prompt hearing, a presumption against unsupervised access for a dangerous parent, a lawyer for the child, and trained judges.",
+  "file": "src/content/entries/state/ny-custody-courts-child-safety-first-kyras-law.md",
+  "impact": 3,
+  "date": "2026-12-18"
+ },
+ "ny-gov-governor-hochul-signs-kyras-law-strengthening-child-safety-protections-new-york": {
+  "decision": "skip",
+  "reason": "triage: Same action as Kyra's Law bill; signing release, duplicate of ny-2025-s5998",
+  "impact": 3,
+  "date": "2026-12-18"
+ },
+ "richmond-news-22181": {
+  "decision": "skip",
+  "reason": "triage: Holiday closures notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-43682c1": {
+  "decision": "skip",
+  "reason": "triage: Health guidance, no enacted action",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-436c194": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-436c1b2": {
+  "decision": "skip",
+  "reason": "triage: Hearing notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-test-campaign-finance-report": {
+  "decision": "skip",
+  "reason": "triage: Test post, routine",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "union-county-news-126489": {
+  "decision": "skip",
+  "reason": "triage: Reorganization meeting notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "va-gov-1131290": {
+  "decision": "skip",
+  "reason": "triage: Budget proposal only, not enacted",
+  "impact": 4,
+  "date": "2026-12-18"
+ },
+ "ny-2025-a1541": {
+  "decision": "skip",
+  "reason": "triage: Review board with reporting, mainly government oversight",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "va-gov-1131288": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration after rockslide, not a tangible benefit",
+  "impact": 1,
+  "date": "2026-12-18"
  }
 }

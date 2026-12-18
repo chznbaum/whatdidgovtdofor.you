@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
+    date: 2026-12-18
   verdict: pass
-  notes: Confirmed the ordinance, up-to-200 scope, $3.534 million federal/state allocation with no city match, credited roles, and phased status. No later cancellation, funding loss, or material scope reduction was found through Dec. 13, 2026.
+  notes: Confirmed the ordinance, scope, funding, credited roles and phased rollout against Richmond, VDOT and Commonwealth Transportation Board records. No cancellation, repeal or funding loss was found through Dec. 18, 2026.
 source_key: richmond-ord-2024-290
 ---
 

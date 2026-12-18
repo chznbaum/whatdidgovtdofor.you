@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: corrected
-  notes: Confirmed the law, funding, sponsors, roll calls, eligibility rules, and current statute. Narrowed one operational claim that was supported only for Jacksonville, not every participating sheriff’s office statewide.
+    date: 2026-12-18
+  verdict: pass
+  notes: Confirmed the chapter law, current statute, sponsor and co-introducer roles, parties, appropriation, and both official roll calls. The September rollout report remains the newest detailed status evidence found, with no later repeal, block, funding cut, or amendment found through Dec. 18, 2026.
 source_key: fl-2026-172
 ---
 

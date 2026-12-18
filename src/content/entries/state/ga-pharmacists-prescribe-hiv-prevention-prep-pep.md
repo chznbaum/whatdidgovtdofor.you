@@ -104,9 +104,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
+    date: 2026-12-18
   verdict: pass
-  notes: Confirmed the enacted law, dates, credits, vote totals, supply limits, and 2,485 diagnoses. The latest available Pharmacy Board record still showed implementation in progress on October 14, with no later repeal or court block found.
+  notes: Confirmed the enacted authority and limits, sponsors, signature and effective dates, HIV diagnosis count, and all three votes. The latest posted [Pharmacy Board minutes](https://gbp.georgia.gov/document/document/october-14-2026-pharmacy-board-meeting-open-session-minutespdf/download) still support the phasing-in status.
 source_key: ga-20252026-sb195
 ---
 

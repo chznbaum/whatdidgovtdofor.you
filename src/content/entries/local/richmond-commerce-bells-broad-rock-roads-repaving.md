@@ -85,6 +85,10 @@ sources:
     publisher: Richmond City Council (Legistar)
     url: https://webapi.legistar.com/v1/richmondva/eventitems/240471/votes
     date: 2025-06-23
+  - title: Richmond City Council formal meeting minutes, June 23, 2025
+    publisher: Richmond City Council
+    url: https://richmondva.legistar.com/View.ashx?M=E1&ID=1135772&GUID=E14CC3BF-7D0F-45AF-B298-67D2BAB44858
+    date: 2025-06-23
   - title: City of Richmond bid results, SGR Paving Project UPC 125367–125370
     publisher: Lakewave
     url: https://lakewave.ai/bid-results/va/agency/city-of-richmond/
@@ -102,9 +106,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
+    date: 2026-12-18
   verdict: pass
-  notes: Confirmed the ordinance, funding arithmetic, four project locations, CTB approval, credited roles, 8-0 council vote, and latest official paving evidence. No later authoritative source confirmed completion, cancellation, or a funding change.
+  notes: Confirmed the funding and project scope, the four VDOT allocations and arithmetic, both mayors’ patronage, the unanimous transportation board approval, and the 8–0 council vote. A search through Dec. 18, 2026 found no later official source confirming completion of all four stretches and the accessibility work, so “phasing-in” remains the latest supported status.
 source_key: richmond-ord-2025-141
 ---
 

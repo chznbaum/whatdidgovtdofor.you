@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: corrected
-  notes: Confirmed the project, funding, contamination, completion, chair, and 5–0 vote. Removed individually named voters because the official record reports only “all ayes,” not a member-by-member roll call.
+    date: 2026-12-18
+  verdict: pass
+  notes: Confirmed the contract, funding, contamination figures, completion, transfer, 5–0 vote, credited chair and current Crozier system status.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

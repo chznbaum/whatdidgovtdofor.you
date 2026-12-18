@@ -19,8 +19,8 @@ impact:
     label: soccer pitch in the June 11 design-and-construction authorization
 status:
   state: phasing-in
-  as_of: 2026-06-11
-  note: The May allocation was followed by a June 11 authorization for a design-and-construction contract for one soccer pitch. That is the latest evidence located; it does not confirm that the pitch opened.
+  as_of: 2026-12-14
+  note: The May allocation was followed by a June 11 authorization for a design-and-construction contract for one soccer pitch. Searches through Dec. 14 found no reliable later evidence that the permanent pitch opened or was cancelled, defunded, repealed, or blocked.
   source: https://miami.democracy.cc/agenda/june/11/2026/2004147/PH.4
 credit:
   - official: miguel-angel-gabela
@@ -73,9 +73,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-13
-  verdict: pass
-  notes: Confirmed the two resolutions, $500,000 limit, one-pitch construction authorization, unanimous vote, credits, beneficiaries, and project history. Searches through Dec. 13 found no reliable later evidence that the permanent pitch opened, was cancelled, defunded, repealed, or blocked.
+    date: 2026-12-14
+  verdict: corrected
+  notes: Confirmed the funding resolution, later one-pitch construction authorization, unanimous vote, credits, and beneficiaries. Updated the status check through Dec. 14; no reliable evidence shows that the permanent pitch opened or was cancelled, defunded, repealed, or blocked.
 source_key: miami-council-3574-r-26-0235
 ---
 
