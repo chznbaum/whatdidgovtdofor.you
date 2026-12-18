@@ -215629,5 +215629,132 @@
   "reason": "triage: scoring criteria, procedural",
   "impact": 1,
   "date": "2026-12-17"
+ },
+ "camden-county-news-kresson-road-project-updates": {
+  "decision": "skip",
+  "reason": "triage: Construction traffic complaint, not an action",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "us-fr-2026-25784": {
+  "decision": "skip",
+  "reason": "triage: Procedural state plan approval for interstate ozone transport",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "hampton-news-6109": {
+  "decision": "skip",
+  "reason": "triage: Award for a community event",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "henrico-news-183470": {
+  "decision": "skip",
+  "reason": "triage: Seasonal tree recycling, routine service",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01304-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Denied a project designation; no action",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01363-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Committee work plan, procedural",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01392-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Directs research only",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "minneapolis-lims-2026-01407-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Directs research only",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "mn-eo-26-14": {
+  "decision": "skip",
+  "reason": "triage: Building naming, commemorative",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "nj-gov-20261217a": {
+  "decision": "skip",
+  "reason": "triage: Framework announcement, no enacted action",
+  "impact": 2,
+  "date": "2026-12-18"
+ },
+ "ny-2025-s5998": {
+  "decision": "drafted",
+  "reason": "Kyra's Law (Chapter 480 of 2026) was signed Dec. 17, 2026. It gives children in New York custody and visitation cases concrete protections when a parent or the child's lawyer makes credible abuse claims: a prompt hearing, a presumption against unsupervised access for a dangerous parent, a lawyer for the child, and trained judges.",
+  "file": "src/content/entries/state/ny-custody-courts-child-safety-first-kyras-law.md",
+  "impact": 3,
+  "date": "2026-12-18"
+ },
+ "ny-gov-governor-hochul-signs-kyras-law-strengthening-child-safety-protections-new-york": {
+  "decision": "skip",
+  "reason": "triage: Same action as Kyra's Law bill; signing release, duplicate of ny-2025-s5998",
+  "impact": 3,
+  "date": "2026-12-18"
+ },
+ "richmond-news-22181": {
+  "decision": "skip",
+  "reason": "triage: Holiday closures notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-43682c1": {
+  "decision": "skip",
+  "reason": "triage: Health guidance, no enacted action",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-436c194": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-436c1b2": {
+  "decision": "skip",
+  "reason": "triage: Hearing notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "st-louis-county-news-test-campaign-finance-report": {
+  "decision": "skip",
+  "reason": "triage: Test post, routine",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "union-county-news-126489": {
+  "decision": "skip",
+  "reason": "triage: Reorganization meeting notice",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "va-gov-1131290": {
+  "decision": "skip",
+  "reason": "triage: Budget proposal only, not enacted",
+  "impact": 4,
+  "date": "2026-12-18"
+ },
+ "ny-2025-a1541": {
+  "decision": "skip",
+  "reason": "triage: Review board with reporting, mainly government oversight",
+  "impact": 1,
+  "date": "2026-12-18"
+ },
+ "va-gov-1131288": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration after rockslide, not a tangible benefit",
+  "impact": 1,
+  "date": "2026-12-18"
  }
 }

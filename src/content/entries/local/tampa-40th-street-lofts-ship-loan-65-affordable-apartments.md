@@ -30,27 +30,6 @@ credit:
     note: Chaired the City Council that approved the loan on June 18, 2026
   - official: tampa-city-council
     role: voted-yes
-votes:
-  - chamber: Tampa City Council
-    date: 2026-06-18
-    yes: 7
-    no: 0
-    members:
-      - official: charlie-miranda
-        vote: yes
-      - official: guido-maniscalco
-        vote: yes
-      - official: lynn-hurtak
-        vote: yes
-      - official: naya-young
-        vote: yes
-      - official: luis-viera
-        vote: yes
-      - official: bill-carlson
-        vote: yes
-      - official: alan-clendenin
-        vote: yes
-    source: https://tampagov.hylandcloud.com/251agendaonline/Documents/ViewAgenda?meetingId=2654&type=minutes&doctype=2
 sources:
   - title: City Council Regular Meeting minutes, June 18, 2026 (Item 30, Resolution 2026-504)
     publisher: City of Tampa
@@ -76,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-29
+    date: 2026-12-18
   verdict: corrected
-  notes: Confirmed the council action, unanimous 7–0 vote, officials, project size, address, income limits, and current financing stage. Clarified the loan’s conditions and the narrower two-unit, 30-year city affordability requirement.
+  notes: Confirmed the loan terms, affordability limits, council action, credit, and latest documented project status. Removed the unsupported individual vote roster.
 source_key: tampa-council-2654-resolution-2026-504
 ---
 

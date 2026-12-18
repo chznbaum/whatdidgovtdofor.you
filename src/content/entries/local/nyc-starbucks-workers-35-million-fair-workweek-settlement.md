@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-17
+    date: 2026-12-18
   verdict: corrected
-  notes: Confirmed the settlement terms, eligibility, figures, action date, credit, and continuing obligations. Corrected the latest supported payment date and left the verification pending.
+  notes: Confirmed the settlement terms, figures, eligibility, action date, credited roles, payment reports, and current status. Reset the prior verification result to pending as required.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 

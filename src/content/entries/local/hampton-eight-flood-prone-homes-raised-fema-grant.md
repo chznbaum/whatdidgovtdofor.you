@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-17
+    date: 2026-12-18
   verdict: pass
-  notes: Confirmed the eight-home scope, funding split, homeowner process, council vote and roster, credit order, and cautiously dated status. No project-specific completion, extension, cancellation, or rollback was publicly documented.
+  notes: Confirmed the eight-home scope, funding split, homeowner process, 7–0 vote, roster, and credit order against Hampton’s records. No project-specific completion, extension, cancellation, or rollback was publicly documented.
 source_key: hampton-24-0053
 ---
 

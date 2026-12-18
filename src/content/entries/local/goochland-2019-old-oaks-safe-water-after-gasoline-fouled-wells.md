@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-17
-  verdict: corrected
-  notes: Confirmed the project, funding, vote, credited chair, completion, transfer, and active Crozier system. Removed an unsupported exact delivery day; the county reports only February 2020.
+    date: 2026-12-18
+  verdict: pass
+  notes: Confirmed the contract, funding, contamination figures, completion, transfer, 5–0 vote, credited chair and current Crozier system status.
 source_key: goochland-council-iqm2-1227-3063
 ---
 
