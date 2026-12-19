@@ -31,9 +31,15 @@ credit:
   - official: mark-newton
     role: sponsored
     note: Carried the bill in the House
+  - official: kim-schofield
+    role: championed
+    note: Recognized on the House floor as having been out front on the issue
   - official: karla-drenner
     role: championed
     note: Urged House colleagues to pass it on the floor
+  - official: robert-dawson
+    role: championed
+    note: Spoke in support on the House floor and urged unanimous passage
   - official: kay-kirkpatrick
     role: cosponsored
   - official: ben-watson
@@ -67,6 +73,10 @@ sources:
   - title: SB 195 bill history and votes
     publisher: FastDemocracy
     url: https://fastdemocracy.com/bill-search/ga/2025_26/bills/GAB00029585
+  - title: House floor session, February 12, 2026
+    publisher: Georgia Commons
+    url: https://georgiacommons.org/state/legislative/meetings/2026-02-12/house-floor
+    date: 2026-02-12
   - title: Georgia lawmakers move to allow pharmacists to prescribe HIV prevention drugs
     publisher: Healthbeat
     url: https://www.healthbeat.org/atlanta/2026/02/20/georgia-pharmacies-hiv-prevention-prep-pep
@@ -104,9 +114,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-18
-  verdict: pass
-  notes: Confirmed the enacted authority and limits, sponsors, signature and effective dates, HIV diagnosis count, and all three votes. The latest posted [Pharmacy Board minutes](https://gbp.georgia.gov/document/document/october-14-2026-pharmacy-board-meeting-open-session-minutespdf/download) still support the phasing-in status.
+    date: 2026-12-19
+  verdict: corrected
+  notes: Confirmed the enacted text, dates, impact figures, roll calls, source URLs, and implementation status. Added two House members whose documented work was missing from the credit.
 source_key: ga-20252026-sb195
 ---
 
@@ -114,4 +124,4 @@ PrEP greatly lowers your chance of getting HIV and comes as a daily pill or a sh
 
 For PrEP, you'll need to show a negative HIV test from the past week or take one at the pharmacy. With your consent, the pharmacist will tell your regular doctor. If you don't have one or don't consent to notification, they'll give you a list of clinics or other providers for follow-up care. Georgia has one of the country's highest rates of new HIV diagnoses, and pharmacies are often easier to reach than clinics, especially in rural areas.
 
-Sen. Chuck Hufstetler, a Rome Republican, wrote the bill. The Senate passed it 55–0 in 2025, but it stalled in the House. Rep. Mark Newton carried it there in 2026, and Rep. Karla Drenner, a Democrat, urged colleagues to back it. It passed the House 155–7, and the Senate agreed to the House's changes 45–0. Gov. Brian Kemp signed it on May 5, 2026, and it took effect July 1. Pharmacists can't start until the state pharmacy board approves training, which it must do by Jan. 1, 2027.
+Sen. Chuck Hufstetler wrote the bill. The Senate passed it 55–0 in 2025, but it stalled in the House. Rep. Mark Newton carried it in 2026. Rep. Robert Dawson credited Rep. Kim Schofield with leading on the issue; Dawson and Rep. Karla Drenner urged passage. The House passed it 155–7, and the Senate agreed to its changes 45–0. Gov. Brian Kemp signed it May 5, 2026, and it took effect July 1. Pharmacists can't start until the pharmacy board approves training, due by Jan. 1, 2027.

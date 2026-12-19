@@ -215756,5 +215756,391 @@
   "reason": "triage: Emergency declaration after rockslide, not a tangible benefit",
   "impact": 1,
   "date": "2026-12-18"
+ },
+ "miami-council-3737": {
+  "decision": "skip",
+  "reason": "split into 37 approved actions",
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14525-pz-10-20046": {
+  "decision": "skip",
+  "reason": "triage: zoning for co-living near colleges; unclear tangible effect",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-pz-11-20181": {
+  "decision": "skip",
+  "reason": "triage: first reading only; height rules",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0557-na-1-20322": {
+  "decision": "skip",
+  "reason": "triage: grant applications only, not awarded",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0558-ca-1-20093": {
+  "decision": "skip",
+  "reason": "triage: police DUI overtime grant; enforcement, small",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0559-ca-2-20124": {
+  "decision": "skip",
+  "reason": "triage: police enforcement grant, small",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0560-ca-3-20176": {
+  "decision": "skip",
+  "reason": "triage: employee parking; government itself",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0561-ca-4-20102": {
+  "decision": "skip",
+  "reason": "triage: routine deeds",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0562-ca-5-20220": {
+  "decision": "skip",
+  "reason": "triage: routine quit claim deed",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0563-ca-6-19919": {
+  "decision": "skip",
+  "reason": "triage: legal settlement",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0564-ca-7-20206": {
+  "decision": "skip",
+  "reason": "triage: legal settlement",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0565-ph-1-20111": {
+  "decision": "skip",
+  "reason": "triage: similar Section 8 funds entry exists; small addition",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0566-ph-2-20190": {
+  "decision": "promising",
+  "reason": "triage: free tree trimming and home maintenance via nonprofit, up to $150,000",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0567-re-2-19352": {
+  "decision": "skip",
+  "reason": "triage: utility connection for fire station; procedural",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0568-re-3-20238": {
+  "decision": "promising",
+  "reason": "triage: park land purchase funded by park impact fees",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0569-re-4-20254": {
+  "decision": "skip",
+  "reason": "triage: directs staff to seek funding; intent only",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0570-re-5-20169": {
+  "decision": "skip",
+  "reason": "triage: film noise waiver",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0571-re-6-20248": {
+  "decision": "skip",
+  "reason": "triage: advisory committee only",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0572-re-7-20255": {
+  "decision": "skip",
+  "reason": "triage: urges legislature; no enacted action",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0573-re-10-20202": {
+  "decision": "skip",
+  "reason": "triage: event noise waiver",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0574-re-11-20247": {
+  "decision": "skip",
+  "reason": "triage: study directive only",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0575-re-13-20105": {
+  "decision": "skip",
+  "reason": "triage: honorary street naming",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0576-na-2-20323": {
+  "decision": "skip",
+  "reason": "triage: restaurant event noise waiver",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-r-26-0585-re-15-20268": {
+  "decision": "skip",
+  "reason": "triage: litigation settlement; government itself",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "nyc-rule-ceqr-fee-update-rulemaking": {
+  "decision": "skip",
+  "reason": "triage: Application fees for developers; procedural",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "us-fr-2026-25902": {
+  "decision": "skip",
+  "reason": "triage: Arms export rule; no working-people effect",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "us-fr-2026-25903": {
+  "decision": "skip",
+  "reason": "triage: Space export deregulation; business-focused",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "us-fr-2026-25904": {
+  "decision": "skip",
+  "reason": "triage: Grazing rule for ranchers; benefit unclear",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "camden-county-news-winslow-roundabout-opens-today": {
+  "decision": "skip",
+  "reason": "triage: Roundabout opened; duplicates Winslow roundabout entry",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "ga-eo-2026-12-18-01": {
+  "decision": "skip",
+  "reason": "triage: Property transfer between agencies; government-internal",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "hampton-news-6110": {
+  "decision": "skip",
+  "reason": "triage: Holiday schedule notice",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "henrico-news-183497": {
+  "decision": "skip",
+  "reason": "triage: Event announcement of free club sessions, not enacted action",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "nj-gov-20261218a": {
+  "decision": "skip",
+  "reason": "triage: Report on overdose decline, not an action",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "nj-gov-20261218b": {
+  "decision": "skip",
+  "reason": "triage: Mentoring for contractors; business-focused, small effect",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "nj-gov-20261218c": {
+  "decision": "skip",
+  "reason": "triage: SBA loans for businesses; loans, not direct worker gain",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "nj-pl2026-c116": {
+  "decision": "skip",
+  "reason": "triage: Business mentoring programs; duplicate of signing",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "ny-gov-governor-hochul-signs-legislation-protecting-access-abortion-care": {
+  "decision": "drafted",
+  "reason": "Enacted law (Chapter 471 of 2026, S8544/A9217) that protects patients and providers using abortion pills under New York law if the FDA withdraws approval; it is distinct from the existing entries on insurance coverage, pharmacy labels and shield laws.",
+  "file": "src/content/entries/state/ny-abortion-pills-stay-legal-if-fda-pulls-approval.md",
+  "impact": 3,
+  "date": "2026-12-19"
+ },
+ "ny-gov-governor-hochul-signs-legislation-providing-protections-health-care-providers": {
+  "decision": "skip",
+  "reason": "triage: Liability protections for providers; no direct worker benefit",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "richmond-news-22196": {
+  "decision": "drafted",
+  "reason": "Richmond's council accepted a $32.8 million state grant on Dec. 14, 2026 to rebuild the filters at the water plant that failed in January 2025, which directly affects the safety and reliability of drinking water for the region's ratepayers.",
+  "file": "src/content/entries/local/richmond-water-plant-filters-state-grant.md",
+  "impact": 3,
+  "date": "2026-12-19"
+ },
+ "savannah-news-3447": {
+  "decision": "skip",
+  "reason": "triage: Pledged ferry enhancements; unclear enactment, small",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "va-gov-1131357": {
+  "decision": "skip",
+  "reason": "triage: Job announcement for defense tech firm",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "va-gov-1131382": {
+  "decision": "skip",
+  "reason": "triage: Proposal only, not enacted",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "minneapolis-lims-2026-01365-2026-12-17": {
+  "decision": "promising",
+  "reason": "triage: Funded doula contracts for community families",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "minneapolis-lims-2026-01366-2026-12-17": {
+  "decision": "drafted",
+  "reason": "The council and mayor extended Minneapolis's renter legal services contract with Mid-Minnesota Legal Aid through June 30, 2027, which keeps free legal help going for low-income renters facing eviction.",
+  "file": "src/content/entries/local/minneapolis-renter-eviction-legal-aid-through-june-2027.md",
+  "impact": 3,
+  "date": "2026-12-19"
+ },
+ "minneapolis-lims-2026-01367-2026-12-17": {
+  "decision": "promising",
+  "reason": "triage: Funded immigration legal services contracts",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "minneapolis-lims-2026-01379-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Government telecom contract",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "minneapolis-lims-2026-01391-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Engineering contract amendment; procedural",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "nj-pl2026-c113": {
+  "decision": "skip",
+  "reason": "triage: Cannabis regulation, vague effect",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "nj-pl2026-c115": {
+  "decision": "skip",
+  "reason": "P.L.2026, c.115 narrows public safety workers' overtime rights retroactively to 2019: it applies the federal 7(k) partial exemption, so overtime starts only after 171 hours (police) or 212 hours (fire) in 28 days instead of after 40 hours a week, and it shuts down pending back-pay claims. That makes it a loss for workers, not a win.",
+  "impact": 3,
+  "date": "2026-12-19"
+ },
+ "us-law-119-164": {
+  "decision": "skip",
+  "reason": "triage: Records disclosure; no tangible effect",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-fr-2-19784": {
+  "decision": "skip",
+  "reason": "triage: Procurement memo procedure; first reading",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-fr-3-20242": {
+  "decision": "skip",
+  "reason": "triage: First reading only",
+  "impact": 2,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-fr-7-20201": {
+  "decision": "skip",
+  "reason": "triage: First reading moratorium; hurts vendors",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-fr-8-20203": {
+  "decision": "skip",
+  "reason": "triage: Renaming subdivision; symbolic",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14515-sr-1-20156": {
+  "decision": "skip",
+  "reason": "triage: Street width tweak; minor",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14516-sr-2-20134": {
+  "decision": "skip",
+  "reason": "triage: Noise pilot for business district; minor",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14517-pz-2-19609": {
+  "decision": "skip",
+  "reason": "triage: Design District plan amendment; developer-focused",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14518-pz-3-19838": {
+  "decision": "skip",
+  "reason": "triage: Developer agreement amendment",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14519-pz-4-19910": {
+  "decision": "skip",
+  "reason": "triage: Land use change for one parcel",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14520-pz-5-19911": {
+  "decision": "skip",
+  "reason": "triage: Rezoning for developer parcels",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14521-pz-6-20052": {
+  "decision": "skip",
+  "reason": "triage: Land use change, no clear worker benefit",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14522-pz-7-20053": {
+  "decision": "skip",
+  "reason": "triage: Rezoning, no clear worker benefit",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14523-pz-8-19887": {
+  "decision": "skip",
+  "reason": "triage: Advertising signage pilot on fences",
+  "impact": 1,
+  "date": "2026-12-19"
+ },
+ "miami-council-3737-ordinance-14524-pz-9-20045": {
+  "decision": "skip",
+  "reason": "triage: Parking standards technical update",
+  "impact": 1,
+  "date": "2026-12-19"
  }
 }

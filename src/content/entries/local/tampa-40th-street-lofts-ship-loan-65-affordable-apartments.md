@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-18
-  verdict: corrected
-  notes: Confirmed the loan terms, affordability limits, council action, credit, and latest documented project status. Removed the unsupported individual vote roster.
+    date: 2026-12-19
+  verdict: pass
+  notes: Confirmed the loan terms, affordability limits, council action and credit. The entry accurately discloses the unresolved 9% versus 4% tax-credit mismatch and reflects the latest documented project status.
 source_key: tampa-council-2654-resolution-2026-504
 ---
 
