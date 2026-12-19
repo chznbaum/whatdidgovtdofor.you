@@ -106,9 +106,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-18
+    date: 2026-12-19
   verdict: pass
-  notes: Confirmed the funding and project scope, the four VDOT allocations and arithmetic, both mayors’ patronage, the unanimous transportation board approval, and the 8–0 council vote. A search through Dec. 18, 2026 found no later official source confirming completion of all four stretches and the accessibility work, so “phasing-in” remains the latest supported status.
+  notes: Confirmed the ordinance, four-project funding arithmetic, project scope, credits and cited 8–0 roll call. No later official source confirms completion, so the September 2025 phasing-in status remains the latest supported state.
 source_key: richmond-ord-2025-141
 ---
 

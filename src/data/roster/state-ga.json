@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-18",
+ "synced": "2026-12-19",
  "state": "ga",
  "members": [
   {
@@ -641,14 +641,6 @@
    "chamber": "upper",
    "district": "47",
    "url": "https://www.legis.ga.gov/members/senate/751"
-  },
-  {
-   "openstates": "ocd-person/a0bfdc0d-4110-4cd2-b83c-834bba4300f5",
-   "name": "Freddie Sims",
-   "party": "D",
-   "chamber": "upper",
-   "district": "12",
-   "url": "https://www.legis.ga.gov/members/senate/209"
   },
   {
    "openstates": "ocd-person/dc99efc3-076b-4d00-b4b0-66a0507a4057",

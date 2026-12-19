@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-18
+    date: 2026-12-19
   verdict: pass
-  notes: Confirmed the contract, funding, contamination figures, completion, transfer, 5–0 vote, credited chair and current Crozier system status.
+  notes: Confirmed the contract, funding, contamination figures, completion and transfer, 5–0 vote, Alvarez’s chairmanship and party, and the Crozier system’s current active status. The action qualifies and the credit order follows the guide.
 source_key: goochland-council-iqm2-1227-3063
 ---
 
