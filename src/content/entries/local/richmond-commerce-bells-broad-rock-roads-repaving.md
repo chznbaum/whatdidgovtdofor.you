@@ -34,6 +34,9 @@ credit:
   - official: danny-avula
     role: proposed
     note: Patron of the ordinance, which his administration sent to City Council to accept the VDOT money
+  - official: cynthia-newbille
+    role: led
+    note: Presided over the City Council meeting that adopted the ordinance on June 23, 2025
   - official: richmond-city-council
     role: voted-yes
     note: Adopted it 8-0 on the consent agenda on June 23, 2025
@@ -106,9 +109,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
-  verdict: pass
-  notes: Confirmed the ordinance, four-project funding arithmetic, project scope, credits and cited 8–0 roll call. No later official source confirms completion, so the September 2025 phasing-in status remains the latest supported state.
+    date: 2026-12-20
+  verdict: corrected
+  notes: Confirmed the ordinance, amount, scope, eight-member vote, and latest supported status. Added Council President Cynthia Newbille because she presided over the adopting meeting and must precede the credited council body.
 source_key: richmond-ord-2025-141
 ---
 

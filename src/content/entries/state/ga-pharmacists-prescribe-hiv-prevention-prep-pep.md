@@ -114,9 +114,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
-  verdict: corrected
-  notes: Confirmed the enacted text, dates, impact figures, roll calls, source URLs, and implementation status. Added two House members whose documented work was missing from the credit.
+    date: 2026-12-20
+  verdict: pass
+  notes: Confirmed the enacted text, dates, impact figures, credits, and all three vote totals. The Pharmacy Board’s October 14 minutes still described implementation as work in progress, supporting the phasing-in status.
 source_key: ga-20252026-sb195
 ---
 

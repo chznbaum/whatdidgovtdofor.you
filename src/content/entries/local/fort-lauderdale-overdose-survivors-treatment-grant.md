@@ -17,8 +17,8 @@ impact:
     label: state grant for Fort Lauderdale Fire Rescue's overdose follow-up program
 status:
   state: in-effect
-  as_of: 2026-08-18
-  note: The most recent confirmation is Fire Rescue's report to the City Commission on Aug. 18, 2026, where staff said the program was running.
+  as_of: 2026-09-25
+  note: Broward Health reported on Sept. 25, 2026, that Fort Lauderdale Fire Rescue's Mobile Integrated Health and CORE programs were operating and connecting people with treatment, medications and other resources.
 credit:
   - official: dean-trantalis
     role: led
@@ -55,14 +55,18 @@ sources:
     publisher: City of Fort Lauderdale (Legistar)
     url: https://webapi.legistar.com/v1/fortlauderdale/eventitems/45999/votes
     date: 2026-06-02
-  - title: Presentation on the Florida Department of Health's Harm Reduction Overdose Program, Mobile Integrated Health (item 26-0747), minutes
+  - title: Presentation on the Florida Department of Health's Harm Reduction Overdose Program, Mobile Integrated Health (item 26-0747), meeting record
     publisher: City of Fort Lauderdale (Legistar)
     url: https://webapi.legistar.com/v1/fortlauderdale/events/2146/eventitems?AgendaNote=1&MinutesNote=1&$filter=EventItemMatterId%20eq%2021737
     date: 2026-08-18
-  - title: City Commission Conference Meeting, Aug. 18, 2026, full transcript
-    publisher: ScribeHawk
-    url: https://scribehawk.com/civic/fl/fort-lauderdale/city-commission-conference-meeting-on-2026-08-18-1-05-pm-aug-18-2026-2369
+  - title: Fort Lauderdale City Commission Conference Meeting, Aug. 18, 2026
+    publisher: Open Publica
+    url: https://www.openpublica.com/meetings/fortlauderdale-florida-city-commission-2026-08-18-6a85e27afef2c30b1d31e916
     date: 2026-08-18
+  - title: Broward Health and Fort Lauderdale Fire Rescue Welcome New Ambulance to FLFR Fleet
+    publisher: Broward Health
+    url: https://www.browardhealth.org/news/bh-and-ftl-fire-rescue-welcome-new-ambulance
+    date: 2026-09-25
 verification:
   writer:
     model: claude-opus-5-5
@@ -71,9 +75,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
-  verdict: pass
-  notes: Confirmed the grant amount, June 2 approval and 5–0 vote, program purpose, credits, and continued operation. Found no later cancellation, expiration, funding cut, or court block through Dec. 19, 2026.
+    date: 2026-12-20
+  verdict: corrected
+  notes: Confirmed the grant, purpose, unanimous vote, credits, and continued operation. Updated the latest status evidence and repaired two August meeting citations.
 source_key: fort-lauderdale-26-0084
 ---
 

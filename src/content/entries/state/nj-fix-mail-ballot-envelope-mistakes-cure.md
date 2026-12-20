@@ -78,9 +78,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
+    date: 2026-12-20
   verdict: pass
-  notes: Confirmed the enacted text, sponsor roles, final 24–15 and 49–26 votes, and the 5,200 rounded figure. No later certification, repeal, court block, or conflicting status change was found through Dec. 19, 2026.
+  notes: Confirmed the enacted text, sponsor roles, parties, vote totals, 5,200 estimate, and certification-triggered effective date. No later certification, repeal, court block, or conflicting status change was found through Dec. 20, 2026.
 source_key: nj-pl2025-c322
 ---
 

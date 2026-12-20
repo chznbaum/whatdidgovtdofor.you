@@ -57,9 +57,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
+    date: 2026-12-20
   verdict: pass
-  notes: Confirmed the council action, funding arithmetic, homeowner caveats, attribution, and federal funding origin. No project-specific completion or cancellation surfaced through Dec. 19, 2026.
+  notes: Confirmed the council action, funding arithmetic, attribution, homeowner caveats, and federal funding origin. A current search found no project-specific completion or cancellation, so the status remains supportable.
 source_key: hampton-24-0158
 ---
 

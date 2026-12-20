@@ -1,32 +1,32 @@
 ---
-title: Three delivery apps paid 49,000 NYC workers more than $4.6 million
-dek: Uber Eats, Fantuan and HungryPanda repaid delivery workers they had paid below the city's minimum pay rate, plus damages. Uber was also required to reinstate wrongly deactivated workers, a group the city said could number up to 10,000.
+title: 49,000 NYC delivery workers won more than $4.6 million after being underpaid
+dek: Uber Eats and HungryPanda paid restitution and damages for minimum-pay violations. Fantuan's $468,900 worker-relief schedule runs through February 2027; Uber also had to reinstate workers it wrongly deactivated.
 level: local
 jurisdiction: nyc
 action:
   type: settlement
   name: DCWP settlements with Uber Eats, Fantuan and HungryPanda over the delivery worker minimum pay rate
-  date: 2026-01-30
+  date: 2026-01-23
 topics:
   - work
   - rights
-who_benefits: More than 49,000 app delivery workers in New York City who were underpaid, plus as many as 10,000 Uber Eats workers wrongly deactivated between December 2023 and September 2024.
+who_benefits: More than 49,000 app delivery workers in New York City who were underpaid; among them, as many as 10,000 Uber Eats workers also qualified for reinstatement after being wrongly deactivated between December 2023 and September 2024.
 impact:
   - figure: $5.2 million
-    label: restitution, damages and penalties the three apps paid
+    label: worker relief, penalties and fees required by the three settlements
   - figure: 49,000+
-    label: delivery workers who received back pay and damages
+    label: underpaid delivery workers covered by the settlements
   - figure: 10,000
-    label: Uber workers the reinstatement requirement could affect, at most
+    label: maximum Uber workers covered by the reinstatement requirement
 status:
-  state: delivered
-  as_of: 2026-10-21
-  note: An October 2026 DCWP report says all three companies paid the restitution and penalties. It says Uber was required to reinstate affected workers but does not report how many were reinstated.
-  source: https://www.nyc.gov/assets/dca/downloads/pdf/media/NYC-Delivery-Workers-MPR-Update-October-2026.pdf
+  state: phasing-in
+  as_of: 2026-12-20
+  note: DCWP's October report describes all three companies' restitution in the past tense, but Fantuan's executed consent order schedules two remaining $39,075 worker-relief installments for January 19 and February 19, 2027 and says distribution begins after full funding. DCWP has not reported how many Uber workers were reinstated.
+  source: https://www.nyc.gov/assets/dca/downloads/pdf/consumers/fantuan_consent_order_final_fully_executed_20260123.pdf
 credit:
   - official: sam-levine
     role: issued
-    note: Commissioner of the Department of Consumer and Worker Protection, which investigated the apps and secured the settlements
+    note: Commissioner of the Department of Consumer and Worker Protection, which investigated the apps and issued the settlements
   - official: nyc-dcwp
     role: implemented
     note: Found the violations through the apps' monthly pay reports and outreach to workers
@@ -39,6 +39,10 @@ sources:
     publisher: NYC Department of Consumer and Worker Protection
     url: https://www.nyc.gov/site/dca/news/012-26/mayor-mamdani-5-million-settlement-reinstatement-as-many-10-000-wrongfully
     date: 2026-01-30
+  - title: Fantuan consent order
+    publisher: NYC Department of Consumer and Worker Protection
+    url: https://www.nyc.gov/assets/dca/downloads/pdf/consumers/fantuan_consent_order_final_fully_executed_20260123.pdf
+    date: 2026-01-23
   - title: "NYC Delivery Workers: An Update on the Minimum Pay Rate"
     publisher: NYC Department of Consumer and Worker Protection
     url: https://www.nyc.gov/assets/dca/downloads/pdf/media/NYC-Delivery-Workers-MPR-Update-October-2026.pdf
@@ -59,14 +63,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-24
+    date: 2026-12-20
   verdict: corrected
-  notes: Confirmed the settlement amounts, worker counts, attribution, and payment status. Updated the entry because an October 2026 DCWP report says the companies paid the restitution and penalties, while the number of completed Uber reinstatements remains unreported.
+  notes: Confirmed the settlement amounts, affected-worker counts, attribution, and Sam Levine’s role. Corrected the execution date, overlapping beneficiary count, exact combined amount, and status because Fantuan’s executed payment schedule continues into February 2027.
 source_key: nyc-mayor-2026-01-mayor-mamdani-announces-5-million-settlement-reinstatement-of
 ---
 
-If you delivered food through Uber Eats, Fantuan or HungryPanda in New York City in late 2023 or 2024, you may have received money from these settlements. City investigators found that all three paid some workers less than the city's minimum pay rate for app delivery workers. Together the apps paid $5,195,000 in restitution, damages and penalties for violations affecting more than 49,000 workers.
+If you delivered food through Uber Eats, Fantuan or HungryPanda in New York City in late 2023 or 2024, you may be covered by one of these settlements. City investigators found that all three paid some workers less than the city's minimum pay rate for app delivery workers. Together, the signed orders require $5,196,000 in worker relief, penalties and settlement-administration fees, including about $4.69 million for workers affected by the violations.
 
-Uber Eats paid $3.15 million to more than 48,000 workers who weren't paid the minimum for time spent on trips that were canceled between December 2023 and September 2024. Streetsblog reported individual amounts from $8.79 to $276.15. HungryPanda paid more than $1 million to over 1,000 workers, and Fantuan paid more than $468,000 to 285 workers. Uber was also required to reinstate workers it wrongly deactivated in that period, which the city said could affect as many as 10,000 people. The Nation reported that Uber's automated rules had cut workers off even when cancellations weren't their fault.
+Uber Eats paid $3.15 million to more than 48,000 workers who weren't paid the minimum for time spent on trips that were canceled between December 2023 and September 2024. Streetsblog reported individual amounts from $8.79 to $276.15. HungryPanda paid more than $1 million to over 1,000 workers. Fantuan agreed to pay $468,900 in worker relief; its signed order schedules installments through February 19, 2027 and says distributions begin after the fund is fully paid. Uber was also required to reinstate workers it wrongly deactivated, which the city said could affect as many as 10,000 people. The city has not reported how many were reinstated.
 
 The Department of Consumer and Worker Protection, led by Commissioner Sam Levine, caught the violations using the monthly pay reports the apps must file and by talking directly with workers. Mayor Zohran Mamdani announced the settlements with Levine on January 30, 2026.

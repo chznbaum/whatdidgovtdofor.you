@@ -35,6 +35,17 @@ votes:
     date: 2019-02-05
     yes: 5
     no: 0
+    members:
+      - official: susan-lascolette
+        vote: yes
+      - official: manuel-alvarez
+        vote: yes
+      - official: robert-minnick
+        vote: yes
+      - official: ken-peterson
+        vote: yes
+      - official: john-lumpkins
+        vote: yes
     source: https://goochlandcountyva.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1227
 sources:
   - title: Board of Supervisors Regular Meeting, Feb. 5, 2019
@@ -65,9 +76,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
-  verdict: pass
-  notes: Confirmed the contract, funding, contamination figures, completion and transfer, 5–0 vote, Alvarez’s chairmanship and party, and the Crozier system’s current active status. The action qualifies and the credit order follows the guide.
+    date: 2026-12-20
+  verdict: corrected
+  notes: Confirmed the project, funding, contamination figures, completion, transfer, credit, and current status. Added the five named yes-voters from the official minutes.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

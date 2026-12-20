@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
+    date: 2026-12-20
   verdict: pass
-  notes: Confirmed the loan terms, affordability limits, council action and credit. The entry accurately discloses the unresolved 9% versus 4% tax-credit mismatch and reflects the latest documented project status.
+  notes: Confirmed the loan terms, affordability restrictions, council vote and credit against the agreement, minutes and meeting transcript. Later state financing records still support the entry’s phasing-in status and disclosed 9%/4% tax-credit mismatch.
 source_key: tampa-council-2654-resolution-2026-504
 ---
 
