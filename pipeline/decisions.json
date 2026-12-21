@@ -216851,5 +216851,29 @@
   "reason": "triage: AI data disclosure, little direct effect",
   "impact": 1,
   "date": "2026-12-20"
+ },
+ "ny-gov-ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency": {
+  "decision": "skip",
+  "reason": "triage: AI transparency rules; little direct effect shown",
+  "impact": 2,
+  "date": "2026-12-21"
+ },
+ "ny-gov-governor-hochul-signs-legislation-advance-maternal-health": {
+  "decision": "skip",
+  "reason": "Three of the four bills in this package already have entries (ny-2025-a4677 lactation consultants, ny-2025-s6983 bias training, ny-2025-a6561 image-guided breast biopsies), and the fourth (S7544B/A1541B, Ch. 479 of 2026) only sets up state board review of cesarean births with a report and recommendations, with no direct duty on hospitals or benefit to patients.",
+  "impact": 3,
+  "date": "2026-12-21"
+ },
+ "ny-gov-governor-hochul-signs-legislation-combat-online-crime-and-hold-social-media-companies": {
+  "decision": "skip",
+  "reason": "triage: Mainly speeds law enforcement investigations",
+  "impact": 2,
+  "date": "2026-12-21"
+ },
+ "va-gov-1131409": {
+  "decision": "skip",
+  "reason": "triage: Routine road reopening announcement",
+  "impact": 2,
+  "date": "2026-12-21"
  }
 }

@@ -109,9 +109,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-20
-  verdict: corrected
-  notes: Confirmed the ordinance, amount, scope, eight-member vote, and latest supported status. Added Council President Cynthia Newbille because she presided over the adopting meeting and must precede the credited council body.
+    date: 2026-12-21
+  verdict: pass
+  notes: Confirmed the ordinance, funding and project scope, CTB approval, council roll call, credits, and latest supported construction status. No later source confirms completion of all four segments and accessibility work.
 source_key: richmond-ord-2025-141
 ---
 

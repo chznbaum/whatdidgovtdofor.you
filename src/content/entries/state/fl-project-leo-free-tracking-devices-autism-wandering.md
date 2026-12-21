@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-20
+    date: 2026-12-21
   verdict: pass
-  notes: Confirmed the law, funding, sponsor credits, parties, and both unanimous roll calls against Florida’s official records. The statute remains in force, with no later status change or rollout report found through Dec. 20, 2026.
+  notes: Confirmed the enacted law, funding, eligibility, sponsor credits, parties, dates, and both unanimous roll calls against Florida’s official records. The statute remains in force; no later rollout report or rollback was found through Dec. 21, 2026.
 source_key: fl-2026-172
 ---
 

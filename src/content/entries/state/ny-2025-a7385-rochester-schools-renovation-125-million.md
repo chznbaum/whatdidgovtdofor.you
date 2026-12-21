@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-20
+    date: 2026-12-21
   verdict: pass
-  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, six-school scope, impact figures, and both final-passage votes against the [official bill record](https://www.nysenate.gov/legislation/bills/2025/A7385) and cited reporting. Current project records still support phasing-in status; no repeal, cancellation, court block, or funding withdrawal was found as of 2026-12-20.
+  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, six-school scope, impact figures, and both final-passage votes against official records and cited reporting. Late-2026 project records and targeted searches found no repeal, cancellation, court block, or funding withdrawal; phasing-in remains accurate.
 source_key: ny-2025-a7385
 ---
 

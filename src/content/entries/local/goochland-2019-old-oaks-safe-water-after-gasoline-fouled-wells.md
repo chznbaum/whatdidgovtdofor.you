@@ -76,9 +76,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-20
-  verdict: corrected
-  notes: Confirmed the project, funding, contamination figures, completion, transfer, credit, and current status. Added the five named yes-voters from the official minutes.
+    date: 2026-12-21
+  verdict: pass
+  notes: Confirmed the contract, funding, contamination figures, completion, transfer, credit, named 5–0 roll call, and current active-system status. The action qualifies and follows the content guide.
 source_key: goochland-council-iqm2-1227-3063
 ---
 
