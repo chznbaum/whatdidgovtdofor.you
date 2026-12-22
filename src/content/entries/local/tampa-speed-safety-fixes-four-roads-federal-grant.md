@@ -63,9 +63,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-21
+    date: 2026-12-22
   verdict: pass
-  notes: Confirmed the grant amount and match, four final corridors, pilot scope, corridor substitution, unanimous council approval, credits, and active phasing-in status. No later cancellation, repeal, funding cut, or court block was found.
+  notes: Confirmed the funding, match, four corridors, planned treatments, corridor substitution, unanimous approval, credits, and phasing-in status. No later cancellation, funding cut, court block, or other material change was found.
 source_key: tampa-council-2925-resolution-no-2026-770
 ---
 

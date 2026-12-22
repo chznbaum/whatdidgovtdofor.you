@@ -75,9 +75,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-21
+    date: 2026-12-22
   verdict: pass
-  notes: Confirmed the grant amount and purpose, June 2 approval and 5–0 roll call, credits, program operation, and all substantive claims. Found no later repeal, cancellation, funding cut, expiration, or court block through Dec. 21, 2026.
+  notes: Confirmed the grant amount and purpose, June 2 approval and 5–0 vote, credits, program operation, and current status. Found no later cancellation, expiration, funding cut, or court block through Dec. 22, 2026.
 source_key: fort-lauderdale-26-0084
 ---
 

@@ -35,17 +35,6 @@ votes:
     date: 2019-02-05
     yes: 5
     no: 0
-    members:
-      - official: susan-lascolette
-        vote: yes
-      - official: manuel-alvarez
-        vote: yes
-      - official: robert-minnick
-        vote: yes
-      - official: ken-peterson
-        vote: yes
-      - official: john-lumpkins
-        vote: yes
     source: https://goochlandcountyva.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1227
 sources:
   - title: Board of Supervisors Regular Meeting, Feb. 5, 2019
@@ -76,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-21
-  verdict: pass
-  notes: Confirmed the contract, funding, contamination figures, completion, transfer, credit, named 5–0 roll call, and current active-system status. The action qualifies and follows the content guide.
+    date: 2026-12-22
+  verdict: corrected
+  notes: Confirmed the contract, funding, contamination figures, completion, transfer, credit, party, and 5–0 result. Removed individual vote attributions that the official record does not name.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

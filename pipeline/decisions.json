@@ -216875,5 +216875,464 @@
   "reason": "triage: Routine road reopening announcement",
   "impact": 2,
   "date": "2026-12-21"
+ },
+ "tampa-council-2945": {
+  "decision": "skip",
+  "reason": "split into 50 approved actions",
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1067": {
+  "decision": "skip",
+  "reason": "triage: wastewater plant capital budget, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1068": {
+  "decision": "skip",
+  "reason": "triage: equipment purchase",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1069": {
+  "decision": "skip",
+  "reason": "triage: change order, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1070": {
+  "decision": "skip",
+  "reason": "triage: final change order, administrative",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1071": {
+  "decision": "skip",
+  "reason": "triage: study contract, not direct effect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1072": {
+  "decision": "skip",
+  "reason": "triage: legal software subscription, government itself",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1073": {
+  "decision": "skip",
+  "reason": "triage: internal budget transfer",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1074": {
+  "decision": "skip",
+  "reason": "triage: easement release, administrative",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1075": {
+  "decision": "skip",
+  "reason": "triage: vague housing initiatives budget transfer, no specifics",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1076": {
+  "decision": "promising",
+  "reason": "triage: funds rapid housing for unsheltered people, up to $100k",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1077": {
+  "decision": "promising",
+  "reason": "triage: $491k rapid rehousing for homeless families",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1078": {
+  "decision": "promising",
+  "reason": "triage: $394k street outreach for homeless residents",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1079": {
+  "decision": "skip",
+  "reason": "triage: developer subdivision security, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1080": {
+  "decision": "skip",
+  "reason": "triage: grant extension, historic restoration",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1081": {
+  "decision": "skip",
+  "reason": "triage: admin fee between governments",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1082": {
+  "decision": "skip",
+  "reason": "triage: consistency certification, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1083": {
+  "decision": "drafted",
+  "reason": "Tampa City Council approved up to $1 million more in city housing funds for the Salvation Army's homeless services for FY2027, a funded service with a direct effect on homeless residents that no existing entry covers.",
+  "file": "src/content/entries/local/tampa-salvation-army-homeless-services-fy2027.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1084": {
+  "decision": "skip",
+  "reason": "triage: railroad crossing agreement amendment, unclear benefit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1085": {
+  "decision": "skip",
+  "reason": "triage: grant amendment, historic building",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1086": {
+  "decision": "skip",
+  "reason": "triage: grant modification, timing only",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1087": {
+  "decision": "skip",
+  "reason": "triage: grant modification, timing only",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1088": {
+  "decision": "skip",
+  "reason": "triage: hearing scheduling for owner tax break",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1089": {
+  "decision": "skip",
+  "reason": "triage: design-build contract for plant pumping, indirect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1090": {
+  "decision": "skip",
+  "reason": "triage: rate adoption raises costs, no benefit shown",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1091": {
+  "decision": "skip",
+  "reason": "triage: rate adoption raises costs, no benefit shown",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1092": {
+  "decision": "skip",
+  "reason": "triage: fee schedule, cost to customers",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1093": {
+  "decision": "skip",
+  "reason": "triage: internal budget transfer",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1094": {
+  "decision": "skip",
+  "reason": "triage: agreement between government and sports authority",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1095": {
+  "decision": "skip",
+  "reason": "triage: agreement between government and sports authority",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-annie-harla": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-01": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-02": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-03": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-04": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-05": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "us-fr-2026-26017": {
+  "decision": "skip",
+  "reason": "triage: Delays a rescission; no benefit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-32": {
+  "decision": "skip",
+  "reason": "triage: Advisory notice, not enacted action",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "camden-county-news-camden-county-roadwork-projects-62": {
+  "decision": "skip",
+  "reason": "triage: Routine roadwork notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "essex-county-news-18506": {
+  "decision": "skip",
+  "reason": "triage: Public hearing notice only",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "hampton-news-blog-aspx": {
+  "decision": "skip",
+  "reason": "triage: Government employee bonus, internal",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "nj-gov-20261221a": {
+  "decision": "skip",
+  "reason": "triage: Federal scholarship tax credit; mainly private school donors, unclear funding",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "nj-gov-20261221b": {
+  "decision": "skip",
+  "reason": "triage: Penalty on a company; no direct benefit to workers",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ny-gov-governor-hochul-signs-bills-protect-energy-customers-and-hold-utilities-more-accountable": {
+  "decision": "drafted",
+  "reason": "Of the seven bills Hochul signed, the extreme-cold shutoff ban (S.120) and the HEAP-payment bill (A.10160) are already on the site; the 24/7 staffed outage line (Ch. 498 of 2026) is a concrete new protection for utility and internet customers that isn't covered yet.",
+  "file": "src/content/entries/state/ny-utilities-staffed-24-7-outage-line.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "ny-gov-governor-hochul-signs-legislation-strengthen-tenant-protections-and-expand-supply-affordable": {
+  "decision": "drafted",
+  "reason": "Of the three bills in the release, the manufactured-home rent bill (S228-A) is already on the site and the tax-credit transfer bill is a financing mechanism, but S.1461, now Chapter 557 of 2026, directly gives rent-regulated tenants 90 days instead of 60 to contest MCI rent increases and took effect when signed.",
+  "file": "src/content/entries/state/ny-mci-rent-hike-90-day-response.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "ny-gov-protecting-vulnerable-new-yorkers-governor-hochul-signs-legislation-strengthen-public-safety": {
+  "decision": "drafted",
+  "reason": "This package has four bills. The CREEP Act and the lethality-assessment bill already have entries (ny-2025-s3394, ny-2025-s2280). The Survivors First Act (Chapter 566 of 2026) is new and has a direct money effect: starting April 18, 2027, crowdfunding and private donations can't reduce a crime victim's state compensation, and the state no longer reduces or denies aid based on the victim's own conduct.",
+  "file": "src/content/entries/state/ny-crime-victim-aid-not-cut-for-crowdfunding.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "richmond-news-22211": {
+  "decision": "skip",
+  "reason": "triage: Report, not an action",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "richmond-news-22221": {
+  "decision": "skip",
+  "reason": "triage: Safety tips",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-fdl-9": {
+  "decision": "skip",
+  "reason": "triage: Empty item",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-st-louis-county-board-meeting": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-st-louis-county-board-meeting-1": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-st-louis-county-board-meeting-2": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "va-gov-1131423": {
+  "decision": "skip",
+  "reason": "triage: Economic development grants, indirect effect",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "va-gov-1131424": {
+  "decision": "skip",
+  "reason": "triage: Small planning grants, indirect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "fl-eo-2026-264": {
+  "decision": "skip",
+  "reason": "triage: No summary; unclear effect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-14": {
+  "decision": "skip",
+  "reason": "triage: First reading only; boating rules",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-12": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-13": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-14": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-15": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-16": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-ordinance-no-2026-121": {
+  "decision": "skip",
+  "reason": "triage: Government procedure",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-ordinance-no-2026-132": {
+  "decision": "skip",
+  "reason": "triage: Government oversight, only a charter ballot item",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-ordinance-no-2026-139": {
+  "decision": "skip",
+  "reason": "triage: Government procedure",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1056": {
+  "decision": "skip",
+  "reason": "triage: Agreement between agencies",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1057": {
+  "decision": "skip",
+  "reason": "triage: Routine subscription contract",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1058": {
+  "decision": "skip",
+  "reason": "triage: Consulting contract",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1059": {
+  "decision": "skip",
+  "reason": "triage: Technical correction",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1060": {
+  "decision": "skip",
+  "reason": "triage: Lien assessments on owners",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1061": {
+  "decision": "skip",
+  "reason": "triage: Routine demolition contract",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1062": {
+  "decision": "skip",
+  "reason": "triage: Easement between governments",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1063": {
+  "decision": "skip",
+  "reason": "triage: Small internal training scholarships",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1064": {
+  "decision": "skip",
+  "reason": "triage: Routine equipment purchase",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1065": {
+  "decision": "skip",
+  "reason": "triage: Routine equipment purchase",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1066": {
+  "decision": "skip",
+  "reason": "triage: Plant building modification contract",
+  "impact": 1,
+  "date": "2026-12-22"
  }
 }

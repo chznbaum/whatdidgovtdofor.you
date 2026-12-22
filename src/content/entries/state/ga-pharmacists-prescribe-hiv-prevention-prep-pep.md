@@ -114,9 +114,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-21
+    date: 2026-12-22
   verdict: pass
-  notes: Confirmed the enacted text, dates, diagnosis count, credits, and all three vote totals. The Pharmacy Board’s latest posted minutes still describe implementation as work in progress.
+  notes: Confirmed the enacted text, dates, impact figures, credited roles, and all three vote totals. The Pharmacy Board’s latest posted minutes still show implementation in progress.
 source_key: ga-20252026-sb195
 ---
 

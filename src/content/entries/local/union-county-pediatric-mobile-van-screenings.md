@@ -66,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-21
+    date: 2026-12-22
   verdict: pass
-  notes: Confirmed the grant amount, resolution, sponsor, 9-0 vote, planned services, licensing requirement, 2027 target, party, and continuing status against the official minutes and cited sources. No later cancellation, repeal, funding loss, or launch of the separate Union County van was found.
+  notes: Confirmed the grant, sponsor, 9-0 vote, planned services, licensing requirement and 2027 target. No later cancellation, funding loss or launch was found as of December 22, 2026.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

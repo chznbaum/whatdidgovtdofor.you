@@ -54,9 +54,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-21
+    date: 2026-12-22
   verdict: pass
-  notes: Confirmed the June 12 award and unanimous approval, the $469,380 bid, project scope and SPLOST funding. September construction activity is documented, and searches through Dec. 21 found no completion, cancellation, funding cut or contract change.
+  notes: Confirmed the award, amount, date, scope, unanimous board action, SPLOST funding, credit and September construction activity. Searches through Dec. 22 found no completion, cancellation, funding cut or contract change.
 source_key: chatham-county-council-1908-agenda-item-11-17-i
 ---
 

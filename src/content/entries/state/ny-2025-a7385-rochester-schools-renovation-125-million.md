@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-21
+    date: 2026-12-22
   verdict: pass
-  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, six-school scope, impact figures, and both final-passage votes against official records and cited reporting. Late-2026 project records and targeted searches found no repeal, cancellation, court block, or funding withdrawal; phasing-in remains accurate.
+  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, six-school scope, impact figures, and both final-passage votes. Targeted searches found no later repeal, cancellation, court block, or funding withdrawal; the June 2026 phasing-in status remains the newest confirmed project update.
 source_key: ny-2025-a7385
 ---
 
