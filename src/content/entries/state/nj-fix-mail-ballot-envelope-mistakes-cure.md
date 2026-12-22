@@ -1,6 +1,6 @@
 ---
 title: New Jersey voters can fix mail ballot envelope mistakes starting in 2027
-dek: Starting in 2027, identifiable New Jersey mail-in voters with a missing inner envelope, incomplete certificate or unsealed envelope will get a replacement ballot if time allows, or can vote provisionally after a cure letter. Previously only signature problems could be fixed.
+dek: Starting in 2027, identifiable New Jersey mail-in voters with certain envelope or certificate errors will get a replacement ballot if time allows, or can vote provisionally after a cure letter. Signature problems already had a separate cure process.
 level: state
 jurisdiction: nj
 action:
@@ -17,7 +17,7 @@ impact:
     label: 2025 general-election rejections in categories including envelope errors
 status:
   state: phasing-in
-  as_of: 2026-10-12
+  as_of: 2026-12-21
   note: Signed into law, but it takes effect only after the Secretary of State certifies that the statewide voter system and county boards are ready. In October 2026 the Division of Elections said it couldn't put the changes in place for the 2026 election and that they will start in 2027.
   source: https://newjerseyglobe.com/state-government/state-explains-why-naked-ballot-cure-law-must-wait-until-2027/
 credit:
@@ -78,13 +78,13 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
-  verdict: pass
-  notes: Confirmed the enacted text, sponsor roles, final 24–15 and 49–26 votes, and the 5,200 rounded figure. No later certification, repeal, court block, or conflicting status change was found through Dec. 19, 2026.
+    date: 2026-12-21
+  verdict: corrected
+  notes: Confirmed the law, sponsors, roll calls, 5,200 estimate, implementation delay, and absence of a later repeal, court block, or certification. Clarified that signature defects use the existing cure-form process rather than the new replacement-ballot process.
 source_key: nj-pl2025-c322
 ---
 
-If you vote by mail in New Jersey, envelope mistakes can get your ballot thrown out. Leaving out the inner envelope, skipping the certificate, or not sealing the envelope have all been grounds for rejection, and until now only signature problems could be fixed. This law changes that. If your county can identify you from pre-printed information and there's still time, it must send a new mail-in ballot. Ballots can't be rejected for problems you didn't cause, like a torn envelope or weak glue.
+If you vote by mail in New Jersey, envelope mistakes can get your ballot thrown out. Leaving out the inner envelope, leaving required certificate information blank beyond the signature, or not sealing an envelope have all been grounds for rejection. Missing or mismatched signatures already had a cure-form process; this law adds a replacement-ballot process for the other defects. If your county can identify you from pre-printed information and there's still time, it must send a new mail-in ballot. Ballots can't be rejected for problems you didn't cause, like a torn envelope or weak glue.
 
 You don't have to apply. If the county can identify your name and address from pre-printed information and has time, it must send a cure letter and replacement ballot. Return the new ballot under the usual deadlines. If you receive a cure letter before Election Day, you can instead vote provisionally during early voting or on Election Day.
 

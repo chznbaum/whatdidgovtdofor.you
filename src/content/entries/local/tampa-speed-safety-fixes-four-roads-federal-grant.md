@@ -63,9 +63,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-15
-  verdict: corrected
-  notes: Confirmed the award, matching funds, council vote, credits and current status. Corrected the final corridor list and clarified that the grant funds pilot treatments whose exact designs have not yet been selected.
+    date: 2026-12-22
+  verdict: pass
+  notes: Confirmed the funding, match, four corridors, planned treatments, corridor substitution, unanimous approval, credits, and phasing-in status. No later cancellation, funding cut, court block, or other material change was found.
 source_key: tampa-council-2925-resolution-no-2026-770
 ---
 

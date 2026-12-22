@@ -35,25 +35,6 @@ votes:
     date: 2026-05-28
     yes: 9
     no: 0
-    members:
-      - official: joseph-bodek
-        vote: yes
-      - official: rebecca-williams
-        vote: yes
-      - official: james-baker
-        vote: yes
-      - official: michele-delisfort
-        vote: yes
-      - official: lourdes-leon
-        vote: yes
-      - official: alexander-mirabella
-        vote: yes
-      - official: kimberly-palmieri-mouded
-        vote: yes
-      - official: stanley-neron
-        vote: yes
-      - official: joseph-signorello-iii
-        vote: yes
     source: https://ucnj.org/commissioners/wp-content/uploads/sites/29/2026/06/COB-Minutes-Date-5-28-2026-Meeting-Type-REGULAR.pdf
 sources:
   - title: Board of County Commissioners regular meeting minutes, May 28, 2026 (Resolution 2026-365)
@@ -85,9 +66,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-19
-  verdict: corrected
-  notes: Confirmed the grant, services, attribution, party, licensing requirement, 2027 target and lack of a later cancellation or launch. Added the named commissioners to the unanimous roll call.
+    date: 2026-12-22
+  verdict: pass
+  notes: Confirmed the grant, sponsor, 9-0 vote, planned services, licensing requirement and 2027 target. No later cancellation, funding loss or launch was found as of December 22, 2026.
 source_key: union-county-council-cob-minutes-date-5-28-2026-meeting-type-regular-2026-365
 ---
 

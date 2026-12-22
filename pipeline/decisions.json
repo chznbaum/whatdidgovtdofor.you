@@ -216142,5 +216142,1197 @@
   "reason": "triage: Parking standards technical update",
   "impact": 1,
   "date": "2026-12-19"
+ },
+ "ny-2025-s3394": {
+  "decision": "drafted",
+  "reason": "The bill was signed on Dec. 19, 2026, as Chapter 563. It creates a new civil anti-stalking order that people stalked by strangers, acquaintances or online harassers can get without an arrest first.",
+  "file": "src/content/entries/state/ny-anti-stalking-orders-for-non-family-stalking.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s4042": {
+  "decision": "promising",
+  "reason": "triage: Adult changing tables in public venues",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s428": {
+  "decision": "promising",
+  "reason": "triage: High-sodium warnings on chain menus",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s4424": {
+  "decision": "drafted",
+  "reason": "Signed Dec. 19, 2026 (Chapter 565) and effective immediately, it voids contract clauses that make workers give up rights under New York's Labor Law and Human Rights Law, a direct protection for workers with no offsetting cost.",
+  "file": "src/content/entries/state/ny-job-cant-make-you-sign-away-labor-rights.md",
+  "impact": 4,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s4584": {
+  "decision": "skip",
+  "reason": "triage: Agency publicity and reporting",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s4602": {
+  "decision": "drafted",
+  "reason": "Signed into law on Dec. 19, 2026 as Chapter 567, and effective immediately. When voting at a polling place is halted for more than an hour, election boards must now extend voting to make up the lost time, which directly protects voters' ability to cast a ballot.",
+  "file": "src/content/entries/state/ny-polls-disrupted-over-an-hour-must-extend-voting.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s4667": {
+  "decision": "drafted",
+  "reason": "Signed law (Ch. 568 of 2026) ends a cut to the pensions of Tier 3 NYC sanitation workers: their pension was reduced by half their Social Security benefit once they reached 62, and the law removes that reduction.",
+  "file": "src/content/entries/state/ny-sanitation-workers-pensions-not-cut-for-social-security-at-62.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s4706": {
+  "decision": "drafted",
+  "reason": "A signed law that removes a pension cut tied to Social Security for about 3,800 current and former NYC correction officers, paid for through the city's pension contributions rather than by cutting services.",
+  "file": "src/content/entries/state/ny-nyc-correction-officers-keep-full-pension-at-62.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s5598": {
+  "decision": "drafted",
+  "reason": "S5598B was signed Dec. 19, 2026 as Chapter 570. It gives New Yorkers with private student loans, and their cosigners, concrete protections that no existing entry covers: a path to cosigner release, release when the borrower dies, limits on calling in a loan, and proof requirements for debt collectors.",
+  "file": "src/content/entries/state/ny-private-student-loan-cosigner-release-after-12-payments.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s614": {
+  "decision": "drafted",
+  "reason": "Signed into law Dec. 19, 2026 (Chapter 555), it requires New York prisons and jails to enroll eligible people in Medicaid before release, so their health coverage doesn't lapse when they get out. No existing entry covers it.",
+  "file": "src/content/entries/state/ny-prisons-jails-must-enroll-eligible-people-in-medicaid.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s6230": {
+  "decision": "promising",
+  "reason": "triage: Adult camp staff can give children medicine",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s6365": {
+  "decision": "skip",
+  "reason": "triage: Minor change to release information",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s6954": {
+  "decision": "promising",
+  "reason": "triage: AI-made content must carry provenance data",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s6983": {
+  "decision": "drafted",
+  "reason": "Signed into law Dec. 19, 2026 (Chapter 574), it requires New York hospital staff who care for patients through pregnancy, birth and the postpartum period to complete bias training every year, and it requires public maternal-harm data broken out by race, which protects people giving birth.",
+  "file": "src/content/entries/state/ny-maternity-staff-yearly-implicit-bias-training.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s7316": {
+  "decision": "skip",
+  "reason": "triage: Forfeiture penalty for convicted volunteers",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s7411": {
+  "decision": "skip",
+  "reason": "triage: Benefit for one named person",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s7612": {
+  "decision": "skip",
+  "reason": "triage: Best-practices toolkit only",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s7618": {
+  "decision": "drafted",
+  "reason": "S7618-B was signed Dec. 19, 2026 as Chapter 578. It gives New York shoppers standard food date labels that separate safety dates from quality dates and drops consumer-facing \"sell by\" dates. The aim is to stop people throwing out good food, and there's no cost to working people.",
+  "file": "src/content/entries/state/ny-food-date-labels-use-by-best-if-used-by-no-sell-by.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s78": {
+  "decision": "promising",
+  "reason": "triage: Students get written tuition liability policy",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s8026": {
+  "decision": "drafted",
+  "reason": "Signed Dec. 19, 2026 as Chapter 579 of 2026, this law requires New York shelters and other temporary housing to provide residents with high-speed Wi-Fi, and the state reimburses the cost through ConnectAll. That gives people a tangible service, and no existing entry covers it.",
+  "file": "src/content/entries/state/ny-shelters-must-provide-residents-high-speed-wifi.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s8122": {
+  "decision": "promising",
+  "reason": "triage: Members can borrow from pension contributions",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s8357": {
+  "decision": "skip",
+  "reason": "triage: Government banking procedure",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s8378": {
+  "decision": "promising",
+  "reason": "triage: Old armory leased to YMCA for programs",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s8837": {
+  "decision": "promising",
+  "reason": "triage: Disability coverage option for probation officers",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s8869": {
+  "decision": "drafted",
+  "reason": "Gov. Hochul signed S8869 on Dec. 19, 2026 (Chapter 584). It requires state-regulated health plans to pay pharmacists who give out hormonal birth control under the state standing order, at no less than the Medicaid rate. That changes how people get birth control at the pharmacy, and the 2023 dispensing law already on the site doesn't cover it.",
+  "file": "src/content/entries/state/ny-health-plans-pay-pharmacists-for-birth-control-services.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s8938": {
+  "decision": "skip",
+  "reason": "triage: Local government funding designation",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9128": {
+  "decision": "skip",
+  "reason": "triage: Benefit for one named officer",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9190": {
+  "decision": "skip",
+  "reason": "triage: Optional plan for a handful of officers",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9212": {
+  "decision": "promising",
+  "reason": "triage: Death benefits for Orange County deputies",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9356": {
+  "decision": "promising",
+  "reason": "triage: 25-year retirement for water supply police",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9571": {
+  "decision": "skip",
+  "reason": "triage: Tax credit transfer mechanics",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9617": {
+  "decision": "skip",
+  "reason": "triage: Aid to local governments, indirect effect",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9761": {
+  "decision": "skip",
+  "reason": "triage: State contracting procedure",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s9834": {
+  "decision": "skip",
+  "reason": "triage: Technical donor registry data rule",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6652": {
+  "decision": "skip",
+  "reason": "triage: Licensee education credit carryover",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6741": {
+  "decision": "promising",
+  "reason": "triage: Sample ballots online before early voting",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6804": {
+  "decision": "skip",
+  "reason": "triage: Court record access procedure",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a7301": {
+  "decision": "skip",
+  "reason": "triage: Awareness posters in salons only",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a755": {
+  "decision": "skip",
+  "reason": "triage: Study and report only",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a7594": {
+  "decision": "drafted",
+  "reason": "The bill was signed Dec. 19, 2026 as Chapter 512. Starting in 2028, it bans the sale of playground surfacing with added PFAS, PAHs or lead, a direct children's health protection that no existing entry covers.",
+  "file": "src/content/entries/state/ny-playground-surfacing-pfas-lead-ban.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a7840": {
+  "decision": "skip",
+  "reason": "triage: Narrow adoption registry procedure",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a79": {
+  "decision": "promising",
+  "reason": "triage: Safer body armor for NYC responders",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8022": {
+  "decision": "promising",
+  "reason": "triage: Platforms must answer warrants in 72 hours",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8091": {
+  "decision": "skip",
+  "reason": "triage: Government food purchasing rules",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8151": {
+  "decision": "skip",
+  "reason": "triage: Minor rate-notice disclosure detail",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8248": {
+  "decision": "skip",
+  "reason": "triage: Agency information access",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8305": {
+  "decision": "skip",
+  "reason": "triage: Evidence rule in divorce cases",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8470": {
+  "decision": "skip",
+  "reason": "triage: Authority board size",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a852": {
+  "decision": "skip",
+  "reason": "triage: Bike serial numbers in ads; minor",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8638": {
+  "decision": "skip",
+  "reason": "triage: Lets gym fee cap rise",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8675": {
+  "decision": "skip",
+  "reason": "triage: Scrap metal sales rules",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8810": {
+  "decision": "promising",
+  "reason": "triage: Longer death benefits for workers' children",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8849": {
+  "decision": "skip",
+  "reason": "triage: Health records data interoperability",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8874": {
+  "decision": "skip",
+  "reason": "triage: Relief for one individual",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a8904": {
+  "decision": "skip",
+  "reason": "triage: Commemorative cultural district",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9026": {
+  "decision": "drafted",
+  "reason": "This is an enacted consumer-safety law with direct effect: Gov. Hochul signed it Dec. 19, 2026 (Chapter 526). It requires monthly testing of baby food and infant formula for toxic metals, bars sales above state limits, and makes results public through QR codes, at no cost to working families.",
+  "file": "src/content/entries/state/ny-baby-food-formula-toxic-metal-testing.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9144": {
+  "decision": "skip",
+  "reason": "triage: Mediation recording procedure",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9162": {
+  "decision": "promising",
+  "reason": "triage: 25-year retirement option for dispatchers; check local opt-in",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9240": {
+  "decision": "skip",
+  "reason": "triage: Exemption notice mailing",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9245": {
+  "decision": "drafted",
+  "reason": "Signed law (Chapter 530 of 2026) that requires New York child day care providers to keep epinephrine on site and to have trained staff present whenever children are in care, a direct safety protection for children with severe allergies.",
+  "file": "src/content/entries/state/ny-day-cares-must-stock-epinephrine-trained-staff.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9350": {
+  "decision": "promising",
+  "reason": "triage: Job leave for Civil Air Patrol; niche",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9404": {
+  "decision": "drafted",
+  "reason": "The bill was signed into law (Chapter 532 of 2026). From June 2027 it voids loans created by unrequested mailed loan checks, which protects people from debt they never chose at no cost to public services.",
+  "file": "src/content/entries/state/ny-unrequested-mailed-loan-checks-void.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9570": {
+  "decision": "skip",
+  "reason": "triage: Niche clergy tax exemption",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a9588": {
+  "decision": "promising",
+  "reason": "triage: Bans mortgage payment-frequency fees",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s10626": {
+  "decision": "skip",
+  "reason": "triage: Court district administration",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s120": {
+  "decision": "drafted",
+  "reason": "Signed law (Chapter 552 of 2026, effective immediately) that bars utilities from shutting off residential heat, electricity or water around forecasts of extreme heat or cold, a direct health and safety protection for households behind on bills.",
+  "file": "src/content/entries/state/ny-no-utility-shutoffs-extreme-heat-cold.md",
+  "impact": 4,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s1280": {
+  "decision": "promising",
+  "reason": "triage: Health warning labels on gas stoves",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s1461": {
+  "decision": "promising",
+  "reason": "triage: Tenants get longer to answer rent increases",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s2236": {
+  "decision": "drafted",
+  "reason": "Signed as Chapter 558 of 2026. The law makes bonuses and other pay that the employer doesn't keep at its sole discretion count as wages, so New York's wage theft remedies cover them. It costs public services nothing.",
+  "file": "src/content/entries/state/ny-promised-bonuses-count-as-wages.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s2264": {
+  "decision": "promising",
+  "reason": "triage: Binding arbitration for transit subsidiary workers",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s228": {
+  "decision": "drafted",
+  "reason": "The bill was signed Dec. 19, 2026 as Chapter 553 and took effect immediately. It gives manufactured home park residents a direct right to a written reason and supporting records for any lot rent increase above 3%, and it limits which costs can justify such an increase.",
+  "file": "src/content/entries/state/ny-mobile-home-park-rent-hikes-over-3-percent-need-written-reason.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s2280": {
+  "decision": "drafted",
+  "reason": "The bill was signed Dec. 19, 2026 as Chapter 560. It makes New York police screen domestic violence victims for risk of being killed and refer them to help, which directly affects victims' safety.",
+  "file": "src/content/entries/state/ny-police-must-screen-abuse-victims-for-lethal-danger.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s2667": {
+  "decision": "promising",
+  "reason": "triage: Limits restraints on pregnant people in custody",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-s3249": {
+  "decision": "skip",
+  "reason": "triage: Adds driver ed providers; minor",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10030": {
+  "decision": "drafted",
+  "reason": "A signed state law (Chapter 535 of 2026) that requires large group health plans to cover speech therapy for stuttering, which directly lowers what patients pay for care.",
+  "file": "src/content/entries/state/ny-large-group-plans-cover-stuttering-speech-therapy.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10137": {
+  "decision": "skip",
+  "reason": "triage: Narrow business licensing change",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10160": {
+  "decision": "drafted",
+  "reason": "Signed into law Dec. 19, 2026 (Chapter 537), effective immediately: New York gas and electric utilities must accept and credit HEAP and emergency aid payments, which protects aid recipients from shutoffs and lets them get service restored. No existing entry covers this.",
+  "file": "src/content/entries/state/ny-utilities-must-accept-heap-emergency-aid-payments.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10250": {
+  "decision": "promising",
+  "reason": "triage: Added pension benefit, Nassau fire marshals",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10279": {
+  "decision": "promising",
+  "reason": "triage: Protects widowed people from insurance bias",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10329": {
+  "decision": "promising",
+  "reason": "triage: Sports bettors get monthly statements",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10351": {
+  "decision": "promising",
+  "reason": "triage: Paid mission leave, very small group",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10359": {
+  "decision": "promising",
+  "reason": "triage: Death benefits for Orange County correction staff",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10562": {
+  "decision": "promising",
+  "reason": "triage: Tax break for fallen officers' spouses; check local option and funding",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10611": {
+  "decision": "skip",
+  "reason": "triage: Eases insurer advertising rules",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10833": {
+  "decision": "promising",
+  "reason": "triage: Heart disease presumption for Nassau police medics",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10885": {
+  "decision": "promising",
+  "reason": "triage: Benefits for fallen firefighters' spouses; check scope",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a10987": {
+  "decision": "skip",
+  "reason": "triage: Agent exam administration",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a11030": {
+  "decision": "promising",
+  "reason": "triage: Five days' notice before planned utility interruption",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a11146": {
+  "decision": "promising",
+  "reason": "triage: Unclaimed remains checked against missing persons",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a11388": {
+  "decision": "skip",
+  "reason": "triage: Protects judges; government-focused",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a1673": {
+  "decision": "skip",
+  "reason": "triage: Minor enforcement penalty tweak",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a1838": {
+  "decision": "promising",
+  "reason": "triage: Easier to buy self-defense spray",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a1931": {
+  "decision": "drafted",
+  "reason": "Chapter 487 of 2026 (A1931) was signed Dec. 19, 2026. It makes permanent New York Medicaid's coverage of medically necessary crowns, root canals, implants and replacement dentures, which a court settlement won for adults and which would otherwise run out in January 2028.",
+  "file": "src/content/entries/state/ny-medicaid-crowns-root-canals-implants-law.md",
+  "impact": 5,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a2400": {
+  "decision": "skip",
+  "reason": "triage: Rate-review procedure, no direct effect",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a2726": {
+  "decision": "promising",
+  "reason": "triage: Foster agency clinics can serve whole families",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a3029": {
+  "decision": "skip",
+  "reason": "triage: Building material standards, little direct effect",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a3126": {
+  "decision": "promising",
+  "reason": "triage: Complainants get copy of code order",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a3223": {
+  "decision": "promising",
+  "reason": "triage: Veterans fish free in state parks",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a3228": {
+  "decision": "skip",
+  "reason": "triage: Lets pawnbrokers send notices electronically",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a3254": {
+  "decision": "promising",
+  "reason": "triage: Vaccine requirement protects campers",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a3318": {
+  "decision": "promising",
+  "reason": "triage: Consumer arbitration disclosure and conflict ban",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a4603": {
+  "decision": "drafted",
+  "reason": "A signed law (Chapter 496 of 2026) that requires New York's state prisons and local jails to keep in-person visits, offer evening or weekend hours, and stop counting video calls as visits, a concrete right for incarcerated people and their families.",
+  "file": "src/content/entries/state/ny-prisons-jails-cant-replace-in-person-visits-with-video.md",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a4677": {
+  "decision": "drafted",
+  "reason": "A signed New York law (Chapter 497 of 2026) requires state-regulated health insurance to cover outpatient lactation consultant services starting in 2028, a direct health benefit for new parents.",
+  "file": "src/content/entries/state/ny-health-plans-cover-lactation-consultants-2028.md",
+  "impact": 4,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a4713": {
+  "decision": "promising",
+  "reason": "triage: 24/7 toll-free outage line",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a5115": {
+  "decision": "skip",
+  "reason": "triage: Paperwork on home care wage compliance",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a5404": {
+  "decision": "skip",
+  "reason": "triage: Technical change to property loan program",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a5710": {
+  "decision": "promising",
+  "reason": "triage: Volunteer drivers keep car insurance",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a582": {
+  "decision": "promising",
+  "reason": "triage: Elder abuse training for senior services",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a5894": {
+  "decision": "promising",
+  "reason": "triage: More mental health providers for injured workers",
+  "impact": 2,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6347": {
+  "decision": "skip",
+  "reason": "triage: Government IT security procedure",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6465": {
+  "decision": "skip",
+  "reason": "Despite its title, A6465 lets disability insurers cut benefits by an estimated SSDI amount when a claimant doesn't apply for or appeal SSDI, which DFS guidance has long barred, and the sponsors defended it as keeping premiums down, so it moves costs onto disabled workers and fails the net-impact test.",
+  "impact": 3,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6559": {
+  "decision": "skip",
+  "reason": "triage: Informational document, no new rights shown",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6561": {
+  "decision": "drafted",
+  "reason": "Signed into law Dec. 19, 2026 (Chapter 506), it makes state-regulated health plans cover doctor-recommended image-guided breast biopsies with no deductible or coinsurance starting Jan. 1, 2027. That directly lowers what patients pay for breast cancer diagnosis.",
+  "file": "src/content/entries/state/ny-image-guided-breast-biopsy-coverage.md",
+  "impact": 4,
+  "date": "2026-12-20"
+ },
+ "ny-2025-a6578": {
+  "decision": "skip",
+  "reason": "triage: AI data disclosure, little direct effect",
+  "impact": 1,
+  "date": "2026-12-20"
+ },
+ "ny-gov-ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency": {
+  "decision": "skip",
+  "reason": "triage: AI transparency rules; little direct effect shown",
+  "impact": 2,
+  "date": "2026-12-21"
+ },
+ "ny-gov-governor-hochul-signs-legislation-advance-maternal-health": {
+  "decision": "skip",
+  "reason": "Three of the four bills in this package already have entries (ny-2025-a4677 lactation consultants, ny-2025-s6983 bias training, ny-2025-a6561 image-guided breast biopsies), and the fourth (S7544B/A1541B, Ch. 479 of 2026) only sets up state board review of cesarean births with a report and recommendations, with no direct duty on hospitals or benefit to patients.",
+  "impact": 3,
+  "date": "2026-12-21"
+ },
+ "ny-gov-governor-hochul-signs-legislation-combat-online-crime-and-hold-social-media-companies": {
+  "decision": "skip",
+  "reason": "triage: Mainly speeds law enforcement investigations",
+  "impact": 2,
+  "date": "2026-12-21"
+ },
+ "va-gov-1131409": {
+  "decision": "skip",
+  "reason": "triage: Routine road reopening announcement",
+  "impact": 2,
+  "date": "2026-12-21"
+ },
+ "tampa-council-2945": {
+  "decision": "skip",
+  "reason": "split into 50 approved actions",
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1067": {
+  "decision": "skip",
+  "reason": "triage: wastewater plant capital budget, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1068": {
+  "decision": "skip",
+  "reason": "triage: equipment purchase",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1069": {
+  "decision": "skip",
+  "reason": "triage: change order, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1070": {
+  "decision": "skip",
+  "reason": "triage: final change order, administrative",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1071": {
+  "decision": "skip",
+  "reason": "triage: study contract, not direct effect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1072": {
+  "decision": "skip",
+  "reason": "triage: legal software subscription, government itself",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1073": {
+  "decision": "skip",
+  "reason": "triage: internal budget transfer",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1074": {
+  "decision": "skip",
+  "reason": "triage: easement release, administrative",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1075": {
+  "decision": "skip",
+  "reason": "triage: vague housing initiatives budget transfer, no specifics",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1076": {
+  "decision": "promising",
+  "reason": "triage: funds rapid housing for unsheltered people, up to $100k",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1077": {
+  "decision": "promising",
+  "reason": "triage: $491k rapid rehousing for homeless families",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1078": {
+  "decision": "promising",
+  "reason": "triage: $394k street outreach for homeless residents",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1079": {
+  "decision": "skip",
+  "reason": "triage: developer subdivision security, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1080": {
+  "decision": "skip",
+  "reason": "triage: grant extension, historic restoration",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1081": {
+  "decision": "skip",
+  "reason": "triage: admin fee between governments",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1082": {
+  "decision": "skip",
+  "reason": "triage: consistency certification, procedural",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1083": {
+  "decision": "drafted",
+  "reason": "Tampa City Council approved up to $1 million more in city housing funds for the Salvation Army's homeless services for FY2027, a funded service with a direct effect on homeless residents that no existing entry covers.",
+  "file": "src/content/entries/local/tampa-salvation-army-homeless-services-fy2027.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1084": {
+  "decision": "skip",
+  "reason": "triage: railroad crossing agreement amendment, unclear benefit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1085": {
+  "decision": "skip",
+  "reason": "triage: grant amendment, historic building",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1086": {
+  "decision": "skip",
+  "reason": "triage: grant modification, timing only",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1087": {
+  "decision": "skip",
+  "reason": "triage: grant modification, timing only",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1088": {
+  "decision": "skip",
+  "reason": "triage: hearing scheduling for owner tax break",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1089": {
+  "decision": "skip",
+  "reason": "triage: design-build contract for plant pumping, indirect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1090": {
+  "decision": "skip",
+  "reason": "triage: rate adoption raises costs, no benefit shown",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1091": {
+  "decision": "skip",
+  "reason": "triage: rate adoption raises costs, no benefit shown",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1092": {
+  "decision": "skip",
+  "reason": "triage: fee schedule, cost to customers",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1093": {
+  "decision": "skip",
+  "reason": "triage: internal budget transfer",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1094": {
+  "decision": "skip",
+  "reason": "triage: agreement between government and sports authority",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1095": {
+  "decision": "skip",
+  "reason": "triage: agreement between government and sports authority",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-annie-harla": {
+  "decision": "skip",
+  "reason": "triage: no content",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-01": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-02": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-03": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-04": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ga-eo-2026-12-11-05": {
+  "decision": "skip",
+  "reason": "triage: demolition authorization, government property",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "us-fr-2026-26017": {
+  "decision": "skip",
+  "reason": "triage: Delays a rescission; no benefit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-32": {
+  "decision": "skip",
+  "reason": "triage: Advisory notice, not enacted action",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "camden-county-news-camden-county-roadwork-projects-62": {
+  "decision": "skip",
+  "reason": "triage: Routine roadwork notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "essex-county-news-18506": {
+  "decision": "skip",
+  "reason": "triage: Public hearing notice only",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "hampton-news-blog-aspx": {
+  "decision": "skip",
+  "reason": "triage: Government employee bonus, internal",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "nj-gov-20261221a": {
+  "decision": "skip",
+  "reason": "triage: Federal scholarship tax credit; mainly private school donors, unclear funding",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "nj-gov-20261221b": {
+  "decision": "skip",
+  "reason": "triage: Penalty on a company; no direct benefit to workers",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "ny-gov-governor-hochul-signs-bills-protect-energy-customers-and-hold-utilities-more-accountable": {
+  "decision": "drafted",
+  "reason": "Of the seven bills Hochul signed, the extreme-cold shutoff ban (S.120) and the HEAP-payment bill (A.10160) are already on the site; the 24/7 staffed outage line (Ch. 498 of 2026) is a concrete new protection for utility and internet customers that isn't covered yet.",
+  "file": "src/content/entries/state/ny-utilities-staffed-24-7-outage-line.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "ny-gov-governor-hochul-signs-legislation-strengthen-tenant-protections-and-expand-supply-affordable": {
+  "decision": "drafted",
+  "reason": "Of the three bills in the release, the manufactured-home rent bill (S228-A) is already on the site and the tax-credit transfer bill is a financing mechanism, but S.1461, now Chapter 557 of 2026, directly gives rent-regulated tenants 90 days instead of 60 to contest MCI rent increases and took effect when signed.",
+  "file": "src/content/entries/state/ny-mci-rent-hike-90-day-response.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "ny-gov-protecting-vulnerable-new-yorkers-governor-hochul-signs-legislation-strengthen-public-safety": {
+  "decision": "drafted",
+  "reason": "This package has four bills. The CREEP Act and the lethality-assessment bill already have entries (ny-2025-s3394, ny-2025-s2280). The Survivors First Act (Chapter 566 of 2026) is new and has a direct money effect: starting April 18, 2027, crowdfunding and private donations can't reduce a crime victim's state compensation, and the state no longer reduces or denies aid based on the victim's own conduct.",
+  "file": "src/content/entries/state/ny-crime-victim-aid-not-cut-for-crowdfunding.md",
+  "impact": 3,
+  "date": "2026-12-22"
+ },
+ "richmond-news-22211": {
+  "decision": "skip",
+  "reason": "triage: Report, not an action",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "richmond-news-22221": {
+  "decision": "skip",
+  "reason": "triage: Safety tips",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-fdl-9": {
+  "decision": "skip",
+  "reason": "triage: Empty item",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-st-louis-county-board-meeting": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-st-louis-county-board-meeting-1": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "st-louis-county-news-st-louis-county-board-meeting-2": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "va-gov-1131423": {
+  "decision": "skip",
+  "reason": "triage: Economic development grants, indirect effect",
+  "impact": 2,
+  "date": "2026-12-22"
+ },
+ "va-gov-1131424": {
+  "decision": "skip",
+  "reason": "triage: Small planning grants, indirect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "fl-eo-2026-264": {
+  "decision": "skip",
+  "reason": "triage: No summary; unclear effect",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-14": {
+  "decision": "skip",
+  "reason": "triage: First reading only; boating rules",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-12": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-13": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-14": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-15": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-e2026-8-ch-28-16": {
+  "decision": "skip",
+  "reason": "triage: Event permit",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-ordinance-no-2026-121": {
+  "decision": "skip",
+  "reason": "triage: Government procedure",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-ordinance-no-2026-132": {
+  "decision": "skip",
+  "reason": "triage: Government oversight, only a charter ballot item",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-ordinance-no-2026-139": {
+  "decision": "skip",
+  "reason": "triage: Government procedure",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1056": {
+  "decision": "skip",
+  "reason": "triage: Agreement between agencies",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1057": {
+  "decision": "skip",
+  "reason": "triage: Routine subscription contract",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1058": {
+  "decision": "skip",
+  "reason": "triage: Consulting contract",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1059": {
+  "decision": "skip",
+  "reason": "triage: Technical correction",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1060": {
+  "decision": "skip",
+  "reason": "triage: Lien assessments on owners",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1061": {
+  "decision": "skip",
+  "reason": "triage: Routine demolition contract",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1062": {
+  "decision": "skip",
+  "reason": "triage: Easement between governments",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1063": {
+  "decision": "skip",
+  "reason": "triage: Small internal training scholarships",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1064": {
+  "decision": "skip",
+  "reason": "triage: Routine equipment purchase",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1065": {
+  "decision": "skip",
+  "reason": "triage: Routine equipment purchase",
+  "impact": 1,
+  "date": "2026-12-22"
+ },
+ "tampa-council-2945-resolution-no-2026-1066": {
+  "decision": "skip",
+  "reason": "triage: Plant building modification contract",
+  "impact": 1,
+  "date": "2026-12-22"
  }
 }
