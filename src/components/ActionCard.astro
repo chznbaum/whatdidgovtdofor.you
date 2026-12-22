@@ -72,8 +72,19 @@ const H = heading;
   .duo :global(.face:nth-child(1)) {
     left: -26%;
   }
+  /* The second face stops at the tile's right edge instead of running 30% past it: an absolutely positioned box past
+     that edge widens the page's scrollable area even though the clip-path hides it. Its box is the visible 70% of the
+     drawing, and the drawing keeps its full size, cropped on the right, so the tile looks the same. */
   .duo :global(.face:nth-child(2)) {
     left: 30%;
+    right: 0;
+    width: auto;
+    aspect-ratio: 0.7;
+  }
+  .duo :global(.face:nth-child(2) .ink) {
+    height: 100%;
+    object-fit: cover;
+    object-position: left bottom;
   }
   .art :global(.card-credit) {
     margin-top: 0.15rem;
