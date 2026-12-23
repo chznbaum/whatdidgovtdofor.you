@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-22",
+ "synced": "2026-12-23",
  "state": "ny",
  "members": [
   {
@@ -73,14 +73,6 @@
    "chamber": "lower",
    "district": "133",
    "url": "https://nyassembly.gov/mem/Andrea-K-Bailey"
-  },
-  {
-   "openstates": "ocd-person/5f3e7bcf-9e43-423b-946b-982cc6ecc154",
-   "name": "Andrea Stewart-Cousins",
-   "party": "D",
-   "chamber": "upper",
-   "district": "35",
-   "url": "https://www.nysenate.gov/senators-committees"
   },
   {
    "openstates": "ocd-person/ae1f415b-958c-4a4c-805b-626e6eca5fe3",
@@ -505,6 +497,14 @@
    "chamber": "lower",
    "district": "54",
    "url": "https://assembly.state.ny.us/mem/?sh=email"
+  },
+  {
+   "openstates": "ocd-person/623b2cee-ca8c-4a75-85ba-3bc67ee4303c",
+   "name": "Frank Jereis",
+   "party": "D",
+   "chamber": "lower",
+   "district": "90",
+   "url": "https://nyassembly.gov/mem/Frank-Jereis"
   },
   {
    "openstates": "ocd-person/0a053bbf-e97b-44aa-a38f-83ad7f9682ac",
@@ -1201,14 +1201,6 @@
    "chamber": "lower",
    "district": "58",
    "url": "https://assembly.state.ny.us/mem/Monique-Chandler-Waterman"
-  },
-  {
-   "openstates": "ocd-person/12dbcb73-95de-4067-8e68-7d7af51eac55",
-   "name": "Nader Sayegh",
-   "party": "D",
-   "chamber": "lower",
-   "district": "90",
-   "url": "https://assembly.state.ny.us/mem/?sh=email"
   },
   {
    "openstates": "ocd-person/2a38ba4b-176e-479f-8083-2ff50aef693e",

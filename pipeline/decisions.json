@@ -217334,5 +217334,107 @@
   "reason": "triage: Plant building modification contract",
   "impact": 1,
   "date": "2026-12-22"
+ },
+ "essex-county-news-18509": {
+  "decision": "skip",
+  "reason": "triage: procurement notice, routine",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "hampton-news-6111": {
+  "decision": "skip",
+  "reason": "triage: museum exhibit event",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "minneapolis-lims-2026-00942-2026-12-22": {
+  "decision": "skip",
+  "reason": "triage: city budget passage; no specifics, how paid unclear",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "minneapolis-lims-2026-01416-2026-12-22": {
+  "decision": "skip",
+  "reason": "triage: non-binding resolution urging spending",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c117": {
+  "decision": "skip",
+  "reason": "triage: contractor status clarification, favors employers, unclear benefit",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c118": {
+  "decision": "skip",
+  "reason": "triage: pilot residential mental health treatment authorized; narrow",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c119": {
+  "decision": "skip",
+  "reason": "triage: procedural property valuation in distressed towns",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c120": {
+  "decision": "skip",
+  "reason": "triage: municipal notice to insurers; no direct worker benefit",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c121": {
+  "decision": "skip",
+  "reason": "triage: casino property tax break extension, benefits business",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "st-louis-county-news-43740df": {
+  "decision": "skip",
+  "reason": "triage: police bust, no action",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131486": {
+  "decision": "skip",
+  "reason": "triage: plan announced, not enacted; praise release",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131487": {
+  "decision": "skip",
+  "reason": "triage: Main Street designations, technical help to businesses",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131506": {
+  "decision": "promising",
+  "reason": "triage: $5M loan repayment awards to 204 health workers, funded and awarded",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131507": {
+  "decision": "skip",
+  "reason": "triage: request for disaster declaration, not granted",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "fl-eo-2026-266": {
+  "decision": "skip",
+  "reason": "triage: emergency order extension, routine",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "fl-eo-2026-267": {
+  "decision": "skip",
+  "reason": "triage: emergency order extension, routine",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "fl-eo-2026-268": {
+  "decision": "skip",
+  "reason": "triage: emergency order extension, routine",
+  "impact": 1,
+  "date": "2026-12-23"
  }
 }

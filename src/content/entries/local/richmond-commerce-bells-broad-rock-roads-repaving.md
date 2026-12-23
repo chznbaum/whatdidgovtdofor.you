@@ -109,9 +109,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
+    date: 2026-12-23
   verdict: pass
-  notes: Confirmed the ordinance, VDOT allocations, project scope, credits and 8–0 council vote. No later official source confirms completion or cancellation through Dec. 22, 2026, so the supported status remains phasing-in.
+  notes: Confirmed the ordinance, funding and scope, project agreements, CTB approval, 8–0 council vote, credits, and current status through Dec. 23, 2026. No later official source confirms completion or cancellation, so phasing-in remains the latest supported status.
 source_key: richmond-ord-2025-141
 ---
 

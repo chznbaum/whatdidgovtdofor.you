@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
-  verdict: corrected
-  notes: Confirmed the contract, funding, contamination figures, completion, transfer, credit, party, and 5–0 result. Removed individual vote attributions that the official record does not name.
+    date: 2026-12-23
+  verdict: pass
+  notes: Confirmed the contract, funding, contamination figures, completion and conveyance, credit, party, 5–0 result, and active water-system status against official records and the latest EPA data.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

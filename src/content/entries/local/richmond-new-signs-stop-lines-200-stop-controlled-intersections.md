@@ -77,9 +77,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
+    date: 2026-12-23
   verdict: pass
-  notes: Confirmed the ordinance, project scope, funding, credited roles, and phased rollout against Richmond, VDOT, and Commonwealth Transportation Board records. No cancellation, funding withdrawal, or material error was found through Dec. 22, 2026.
+  notes: Confirmed the ordinance and patron, the $3,534,388 federal/state allocation with no city match, the commission and board roles, and the 2026 phased rollout against [Richmond](https://www.rva.gov/press-releases-and-announcements/news/city-richmond-continues-commitment-vision-zero), [VDOT](https://syip.virginiadot.org/reports/305/FY25-FINAL.pdf#page=500), and [CTB](https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2023/feb/res/15.pdf) records. No cancellation, funding withdrawal, or material factual error was found through Dec. 23, 2026.
 source_key: richmond-ord-2024-290
 ---
 

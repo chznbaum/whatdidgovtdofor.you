@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-22",
+ "synced": "2026-12-23",
  "congress": 119,
  "members": [
   {
@@ -2253,15 +2253,6 @@
    "url": "https://norman.house.gov"
   },
   {
-   "bioguide": "G000585",
-   "name": "Jimmy Gomez",
-   "party": "D",
-   "chamber": "house",
-   "state": "CA",
-   "district": 34,
-   "url": "https://gomez.house.gov"
-  },
-  {
    "bioguide": "C001114",
    "name": "John R. Curtis",
    "party": "R",
@@ -2935,15 +2926,6 @@
    "state": "CA",
    "district": 51,
    "url": "https://sarajacobs.house.gov"
-  },
-  {
-   "bioguide": "B000825",
-   "name": "Lauren Boebert",
-   "party": "R",
-   "chamber": "house",
-   "state": "CO",
-   "district": 4,
-   "url": "https://boebert.house.gov"
   },
   {
    "bioguide": "C001039",

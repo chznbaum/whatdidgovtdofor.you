@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
+    date: 2026-12-23
   verdict: pass
-  notes: Confirmed the loan terms, affordability restrictions, unanimous council approval, attribution, and action details against the city agreement, official record, and Florida Housing records. The latest located records still support the phasing-in status and accurately disclosed 9%/4% tax-credit mismatch.
+  notes: Confirmed the loan terms, affordability restrictions, unanimous consent vote, and attribution against the [city agreement](https://docs.meetings.tampamonitor.com/2026-06-18/meeting-2654/24872/40th-st-lofts-ship-agreement.pdf), official record, and [meeting transcript](https://apps.tampagov.net/cttv_cc_webapp/Agenda.aspx?pkey=2686). The latest located records support phasing-in, and the entry accurately discloses the agreement’s 9% condition versus Florida Housing’s 4% financing.
 source_key: tampa-council-2654-resolution-2026-504
 ---
 
