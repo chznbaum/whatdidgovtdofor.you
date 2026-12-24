@@ -27,8 +27,8 @@ credit:
     role: proposed
     note: Mayor; patron of the ordinance
   - official: bobby-vincent-jr
-    role: secured-funding
-    note: Led the Public Works department that secured the competitive safety funding
+    role: proposed
+    note: Led the Public Works department when it pursued the Highway Safety Improvement Program grant
   - official: louise-lockett-gordon
     role: led
     note: Chaired the commission that supported the city's application for this project
@@ -41,6 +41,9 @@ credit:
   - official: commonwealth-transportation-board
     role: voted-yes
     note: Unanimously added the fully funded project to Virginia's Six-Year Improvement Program
+  - official: kristen-nye
+    role: led
+    note: Led the council as its president when it adopted the ordinance on Dec. 9, 2024
   - official: richmond-city-council
     role: voted-yes
     note: Adopted the ordinance on Dec. 9, 2024
@@ -49,6 +52,10 @@ sources:
     publisher: Richmond City Council (Legistar)
     url: https://richmondva.legistar.com/gateway.aspx?M=L&ID=37929
     date: 2024-12-09
+  - title: History of the City of Richmond, Virginia — City Council, 1948–present
+    publisher: Richmond Office of the City Clerk
+    url: https://rva.gov/sites/default/files/2025-08/CityCouncilList1948_Present_HistorySheet%20Revised2025.pdf
+    date: 2025-01-02
   - title: City awarded $8,859,934 Virginia Highway Safety Improvement Program grant
     publisher: City of Richmond Department of Public Works
     url: https://rva.gov/press-releases-and-announcements-public-works/news/city-awarded-8859934-virginia-highway-safety
@@ -77,9 +84,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-23
-  verdict: pass
-  notes: Confirmed the ordinance and patron, the $3,534,388 federal/state allocation with no city match, the commission and board roles, and the 2026 phased rollout against [Richmond](https://www.rva.gov/press-releases-and-announcements/news/city-richmond-continues-commitment-vision-zero), [VDOT](https://syip.virginiadot.org/reports/305/FY25-FINAL.pdf#page=500), and [CTB](https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2023/feb/res/15.pdf) records. No cancellation, funding withdrawal, or material factual error was found through Dec. 23, 2026.
+    date: 2026-12-24
+  verdict: corrected
+  notes: Confirmed the ordinance, funding, project scope, commission and transportation-board actions, and August 2026 rollout. Corrected two credit issues without changing the core claim.
 source_key: richmond-ord-2024-290
 ---
 
@@ -87,6 +94,6 @@ Richmond is putting new signs and paint at up to 200 stop-sign intersections. Ea
 
 The money comes through Virginia's Highway Safety Improvement Program. The Commonwealth Transportation Board, chaired by Transportation Secretary W. Sheppard “Shep” Miller III, unanimously approved $3.53 million on Feb. 21, 2023. VDOT's final six-year program used federal and state safety funds, with no required Richmond match. Funding began in fiscal year 2025, which started July 1, 2024. The city approved an agreement with VDOT to use it.
 
-Mayor Levar Stoney was the ordinance's patron. Public Works Director Bobby Vincent Jr. led the department when it secured the grant. The city thanked the Safe and Healthy Streets Commission, chaired by Louise Lockett Gordon, for helping seek funding. The council's land use and transportation committee recommended the ordinance, and the full council adopted it Dec. 9, 2024.
+Mayor Levar Stoney was the ordinance's patron. Public Works Director Bobby Vincent Jr. led the department when it pursued the grant. The city thanked the Safe and Healthy Streets Commission, chaired by Louise Lockett Gordon, for helping seek funding. The council's land use and transportation committee recommended the ordinance, and the full council, led by President Kristen Nye, adopted it Dec. 9, 2024.
 
 In August 2026, Richmond's new Department of Transportation said the first phase was scheduled to start that fall. Its project map listed 186 stop-controlled intersections.

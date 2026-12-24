@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-23
+    date: 2026-12-24
   verdict: pass
-  notes: Confirmed the enacted law, $1 million appropriation, eligibility and distribution rules, sponsorship, parties, signing and effective dates, and both unanimous roll calls. The statute remains in force, and no later rollback or rollout report was found through Dec. 23, 2026.
+  notes: Confirmed the chapter law, current statute, $1 million appropriation, eligibility and distribution rules, sponsors, parties, signing date, and both unanimous roll calls. No later repeal, funding cut, court block, or rollout report was found through Dec. 24, 2026.
 source_key: fl-2026-172
 ---
 

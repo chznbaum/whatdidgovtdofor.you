@@ -109,9 +109,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-23
+    date: 2026-12-24
   verdict: pass
-  notes: Confirmed the ordinance, funding and scope, project agreements, CTB approval, 8–0 council vote, credits, and current status through Dec. 23, 2026. No later official source confirms completion or cancellation, so phasing-in remains the latest supported status.
+  notes: Confirmed the funding, four-project scope, ordinance dates and patrons, CTB approval, 8–0 council vote, credits, and construction evidence. No later official source confirms completion, cancellation, or a funding cut, so the conservative phasing-in status remains supported as of Dec. 24, 2026.
 source_key: richmond-ord-2025-141
 ---
 

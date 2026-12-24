@@ -63,9 +63,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-23
-  verdict: corrected
-  notes: Confirmed the award, city match, corridors, vote, credits, and current phasing-in status. Narrowed one claim about USF’s role to match the grant agreement.
+    date: 2026-12-24
+  verdict: pass
+  notes: Confirmed the grant agreement, amounts, four corridors, treatments, council vote, credits, and October implementation status. Searches through Dec. 24 found no later cancellation, repeal, funding cut, or court block affecting this award.
 source_key: tampa-council-2925-resolution-no-2026-770
 ---
 

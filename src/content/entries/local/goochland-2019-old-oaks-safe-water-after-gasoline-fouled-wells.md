@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-23
+    date: 2026-12-24
   verdict: pass
-  notes: Confirmed the contract, funding, contamination figures, completion and conveyance, credit, party, 5–0 result, and active water-system status against official records and the latest EPA data.
+  notes: Confirmed the contract, 5–0 vote, Alvarez’s chairmanship and party, the state-backed contamination response, completion and conveyance, and the latest active-system status against official records, county reports and current EPA data. The credit order, net impact and guide compliance check out.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

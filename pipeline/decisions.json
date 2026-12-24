@@ -217436,5 +217436,95 @@
   "reason": "triage: emergency order extension, routine",
   "impact": 1,
   "date": "2026-12-23"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-33": {
+  "decision": "skip",
+  "reason": "triage: Weather advisory notice, no enacted action",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "camden-county-news-overdoses-continue-to-decline-in-camden-county-3": {
+  "decision": "skip",
+  "reason": "triage: Statistics report, not an action",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "ga-eo-2026-12-23-01": {
+  "decision": "skip",
+  "reason": "triage: Bond issuance approval, procedural, no clear effect shown",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "ga-eo-2026-12-23-02": {
+  "decision": "skip",
+  "reason": "triage: Bond approval, procedural, no direct effect shown",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "newport-news-news-2607": {
+  "decision": "skip",
+  "reason": "triage: Scam alert, routine notice",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "nj-eo-057-36": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration, no direct benefit shown",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "ny-2025-a11560": {
+  "decision": "skip",
+  "reason": "Hochul signed A11560 (Ch. 595 of 2026) only on condition of 2027 chapter amendments whose terms are unpublished and expected to rewrite major parts (moratorium threshold, environmental review, possibly labor terms), so the provisions that will actually stand can't yet be verified; revisit after the chapter amendment passes.",
+  "impact": 3,
+  "date": "2026-12-24"
+ },
+ "richmond-news-22231": {
+  "decision": "skip",
+  "reason": "triage: Routine tax credit notices, unclear action",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "st-louis-county-news-4378771": {
+  "decision": "skip",
+  "reason": "triage: Crash incident report",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "us-fr-2026-26136": {
+  "decision": "skip",
+  "reason": "triage: Offshore lease financial assurance, industry-facing",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "us-fr-2026-26197": {
+  "decision": "skip",
+  "reason": "triage: TSCA procedural rule, likely weakens evaluations",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "us-fr-2026-26206": {
+  "decision": "skip",
+  "reason": "triage: Market structure rule for trading, no direct worker effect",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "va-gov-1131577": {
+  "decision": "skip",
+  "reason": "triage: Holiday novelty release",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "va-gov-1131579": {
+  "decision": "skip",
+  "reason": "triage: Holiday video message",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "va-gov-1131585": {
+  "decision": "skip",
+  "reason": "triage: Policy plan announcement, no enacted action",
+  "impact": 1,
+  "date": "2026-12-24"
  }
 }
