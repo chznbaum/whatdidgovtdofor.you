@@ -217526,5 +217526,54 @@
   "reason": "triage: Policy plan announcement, no enacted action",
   "impact": 1,
   "date": "2026-12-24"
+ },
+ "ga-eo-2026-12-24-01": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration, no summary, no direct benefit shown",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "ny-gov-governor-hochul-signs-nations-strongest-data-center-protections-law": {
+  "decision": "drafted",
+  "reason": "The law is signed as Chapter 595 of 2026. It makes large data centers carry their own grid costs in a separate utility rate class so other customers' charges don't rise, requires local hearings and community benefit funding, and applies prevailing wage to their construction. The costs fall on large tech developers, not working households.",
+  "file": "src/content/entries/state/ny-data-centers-pay-own-grid-costs.md",
+  "impact": 3,
+  "date": "2026-12-25"
+ },
+ "nyc-rule-dot-proposed-rule-dining-out-nyc-rule-amendments": {
+  "decision": "skip",
+  "reason": "triage: Outdoor dining program administration; benefits mostly restaurants",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "richmond-news-22246": {
+  "decision": "skip",
+  "reason": "triage: Payment register data posting, routine",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "richmond-news-22251": {
+  "decision": "skip",
+  "reason": "triage: Billing correction notice, routine administrative",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "union-county-news-126527": {
+  "decision": "skip",
+  "reason": "triage: Event announcement for senior resource kiosks",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "minneapolis-lims-2026-00942-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: Budget and levy adoption, vague; no specific action shown, net-impact unclear",
+  "impact": 2,
+  "date": "2026-12-25"
+ },
+ "minneapolis-lims-2026-01409-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: Directive for staffing study; procedural",
+  "impact": 1,
+  "date": "2026-12-25"
  }
 }

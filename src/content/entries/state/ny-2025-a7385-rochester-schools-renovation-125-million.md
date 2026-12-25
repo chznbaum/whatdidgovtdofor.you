@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
+    date: 2026-12-25
   verdict: pass
-  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, six-school plan, impact figures, and both final-passage votes. Late-2026 records and searches found the project still active, with no repeal, cancellation, court block, or funding withdrawal.
+  notes: Confirmed the enacted text, sponsors and cosponsors, signing date, six-school plan, impact figures, and both final-passage votes against the official legislative records. Searches through December 25, 2026 found no repeal, cancellation, court block, or funding withdrawal; the phasing-in status remains accurate.
 source_key: ny-2025-a7385
 ---
 

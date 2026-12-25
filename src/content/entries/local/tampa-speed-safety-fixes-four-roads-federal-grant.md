@@ -63,9 +63,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
+    date: 2026-12-25
   verdict: pass
-  notes: Confirmed the grant agreement, amounts, four corridors, treatments, council vote, credits, and October implementation status. Searches through Dec. 24 found no later cancellation, repeal, funding cut, or court block affecting this award.
+  notes: Confirmed the grant agreement, amounts, four corridors, treatments, unanimous council approval, credits, and implementation status. Searches through Dec. 25 found no later cancellation, funding cut, court block, or other material change.
 source_key: tampa-council-2925-resolution-no-2026-770
 ---
 

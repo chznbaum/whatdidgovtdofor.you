@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
+    date: 2026-12-25
   verdict: pass
-  notes: Confirmed the chapter law, current statute, $1 million appropriation, eligibility and distribution rules, sponsors, parties, signing date, and both unanimous roll calls. No later repeal, funding cut, court block, or rollout report was found through Dec. 24, 2026.
+  notes: Confirmed the law, appropriations, eligibility and distribution rules, sponsors, signing date, and both unanimous roll calls. The current statute remains in force, and no later repeal, funding cut, court block, or rollout report was found through Dec. 25, 2026.
 source_key: fl-2026-172
 ---
 

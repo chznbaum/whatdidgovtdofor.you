@@ -74,9 +74,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-14
-  verdict: corrected
-  notes: Confirmed the contract amount, scope, flood-mitigation purpose, funding, vote, and latest county timeline. Corrected the person-first credit, added the five named voters, and aligned the status date with the latest supporting update.
+    date: 2026-12-25
+  verdict: pass
+  notes: Confirmed the contract, scope, funding, 5-0 vote, credits and party breakdown. The latest county update still supports phasing-in status through December 2027, with no later cancellation or funding cut found.
 source_key: chesterfield-council-2029-funded-and-authorized-3-87m-contract-for-belmont-road-draina
 ---
 

@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
+    date: 2026-12-25
   verdict: pass
-  notes: Confirmed the loan terms, affordability restrictions, action date, unanimous consent vote, attribution, financing mismatch, and latest available project status against the city agreement, meeting record and transcript, and Florida Housing records.
+  notes: Confirmed the loan terms, affordability restrictions, unanimous approval, Alan Clendenin’s chair role, financing mismatch, and latest available project status through Dec. 25, 2026.
 source_key: tampa-council-2654-resolution-2026-504
 ---
 

@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
+    date: 2026-12-25
   verdict: pass
-  notes: Confirmed the consent order, eligibility, figures, action date, investigation, credits, and payment rollout. The June 6–7 payment evidence and status note match the Reddit timestamps, and no later official record confirms completion.
+  notes: Confirmed the consent order, eligibility, figures, investigation findings, credits, and payment rollout. Later searches found no official confirmation that every restitution payment was complete.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 

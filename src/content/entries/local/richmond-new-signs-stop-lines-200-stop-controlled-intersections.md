@@ -84,9 +84,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
-  verdict: corrected
-  notes: Confirmed the ordinance, funding, project scope, commission and transportation-board actions, and August 2026 rollout. Corrected two credit issues without changing the core claim.
+    date: 2026-12-25
+  verdict: pass
+  notes: Confirmed the ordinance, sponsor, project scope, funding, credited officials and bodies, and [August 2026 rollout](https://rva.gov/press-releases-and-announcements/news/city-richmond-continues-commitment-vision-zero). No later cancellation or funding withdrawal was found.
 source_key: richmond-ord-2024-290
 ---
 

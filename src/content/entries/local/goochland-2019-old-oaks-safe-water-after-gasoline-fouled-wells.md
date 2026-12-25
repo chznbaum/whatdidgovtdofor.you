@@ -35,6 +35,17 @@ votes:
     date: 2019-02-05
     yes: 5
     no: 0
+    members:
+      - official: susan-lascolette
+        vote: yes
+      - official: manuel-alvarez
+        vote: yes
+      - official: robert-minnick
+        vote: yes
+      - official: ken-peterson
+        vote: yes
+      - official: john-lumpkins
+        vote: yes
     source: https://goochlandcountyva.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1227
 sources:
   - title: Board of Supervisors Regular Meeting, Feb. 5, 2019
@@ -65,9 +76,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
-  verdict: pass
-  notes: Confirmed the contract, 5–0 vote, Alvarez’s chairmanship and party, the state-backed contamination response, completion and conveyance, and the latest active-system status against official records, county reports and current EPA data. The credit order, net impact and guide compliance check out.
+    date: 2026-12-25
+  verdict: corrected
+  notes: The core claims, funding, credit, completion, and latest EPA status check out. I added the five supervisors whom the official minutes name as voting yes.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

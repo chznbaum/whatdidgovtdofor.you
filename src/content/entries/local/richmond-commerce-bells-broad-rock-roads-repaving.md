@@ -62,6 +62,8 @@ votes:
         vote: yes
       - official: cynthia-newbille
         vote: yes
+      - official: katherine-jordan
+        vote: absent
     source: https://webapi.legistar.com/v1/richmondva/eventitems/240471/votes
 sources:
   - title: ORD. 2025-141, accept $1,385,900 from VDOT for the Complete Streets project
@@ -109,9 +111,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-24
-  verdict: pass
-  notes: Confirmed the funding, four-project scope, ordinance dates and patrons, CTB approval, 8–0 council vote, credits, and construction evidence. No later official source confirms completion, cancellation, or a funding cut, so the conservative phasing-in status remains supported as of Dec. 24, 2026.
+    date: 2026-12-25
+  verdict: corrected
+  notes: Confirmed the funding, scope, ordinance dates, patrons, CTB action, construction evidence, and current status. Added the council member whom the official minutes identify as absent from the 8–0 vote.
 source_key: richmond-ord-2025-141
 ---
 
