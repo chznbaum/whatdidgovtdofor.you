@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-22",
+ "synced": "2026-12-26",
  "state": "va",
  "members": [
   {
@@ -953,6 +953,14 @@
    "chamber": "lower",
    "district": "70",
    "url": "https://house.vga.virginia.gov/members/H0323"
+  },
+  {
+   "openstates": "ocd-person/12af054c-5d48-4ccf-9458-3f7501f1f664",
+   "name": "Sonia Vásquez Luna",
+   "party": "D",
+   "chamber": "lower",
+   "district": "20",
+   "url": "https://house.vga.virginia.gov/members/H0408"
   },
   {
    "openstates": "ocd-person/4caa245e-038f-4a7f-8cb3-ecd9da716885",

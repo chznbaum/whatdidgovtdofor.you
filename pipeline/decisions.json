@@ -217334,5 +217334,252 @@
   "reason": "triage: Plant building modification contract",
   "impact": 1,
   "date": "2026-12-22"
+ },
+ "essex-county-news-18509": {
+  "decision": "skip",
+  "reason": "triage: procurement notice, routine",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "hampton-news-6111": {
+  "decision": "skip",
+  "reason": "triage: museum exhibit event",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "minneapolis-lims-2026-00942-2026-12-22": {
+  "decision": "skip",
+  "reason": "triage: city budget passage; no specifics, how paid unclear",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "minneapolis-lims-2026-01416-2026-12-22": {
+  "decision": "skip",
+  "reason": "triage: non-binding resolution urging spending",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c117": {
+  "decision": "skip",
+  "reason": "triage: contractor status clarification, favors employers, unclear benefit",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c118": {
+  "decision": "skip",
+  "reason": "triage: pilot residential mental health treatment authorized; narrow",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c119": {
+  "decision": "skip",
+  "reason": "triage: procedural property valuation in distressed towns",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c120": {
+  "decision": "skip",
+  "reason": "triage: municipal notice to insurers; no direct worker benefit",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "nj-pl2026-c121": {
+  "decision": "skip",
+  "reason": "triage: casino property tax break extension, benefits business",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "st-louis-county-news-43740df": {
+  "decision": "skip",
+  "reason": "triage: police bust, no action",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131486": {
+  "decision": "skip",
+  "reason": "triage: plan announced, not enacted; praise release",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131487": {
+  "decision": "skip",
+  "reason": "triage: Main Street designations, technical help to businesses",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131506": {
+  "decision": "promising",
+  "reason": "triage: $5M loan repayment awards to 204 health workers, funded and awarded",
+  "impact": 2,
+  "date": "2026-12-23"
+ },
+ "va-gov-1131507": {
+  "decision": "skip",
+  "reason": "triage: request for disaster declaration, not granted",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "fl-eo-2026-266": {
+  "decision": "skip",
+  "reason": "triage: emergency order extension, routine",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "fl-eo-2026-267": {
+  "decision": "skip",
+  "reason": "triage: emergency order extension, routine",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "fl-eo-2026-268": {
+  "decision": "skip",
+  "reason": "triage: emergency order extension, routine",
+  "impact": 1,
+  "date": "2026-12-23"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-33": {
+  "decision": "skip",
+  "reason": "triage: Weather advisory notice, no enacted action",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "camden-county-news-overdoses-continue-to-decline-in-camden-county-3": {
+  "decision": "skip",
+  "reason": "triage: Statistics report, not an action",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "ga-eo-2026-12-23-01": {
+  "decision": "skip",
+  "reason": "triage: Bond issuance approval, procedural, no clear effect shown",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "ga-eo-2026-12-23-02": {
+  "decision": "skip",
+  "reason": "triage: Bond approval, procedural, no direct effect shown",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "newport-news-news-2607": {
+  "decision": "skip",
+  "reason": "triage: Scam alert, routine notice",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "nj-eo-057-36": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration, no direct benefit shown",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "ny-2025-a11560": {
+  "decision": "skip",
+  "reason": "Hochul signed A11560 (Ch. 595 of 2026) only on condition of 2027 chapter amendments whose terms are unpublished and expected to rewrite major parts (moratorium threshold, environmental review, possibly labor terms), so the provisions that will actually stand can't yet be verified; revisit after the chapter amendment passes.",
+  "impact": 3,
+  "date": "2026-12-24"
+ },
+ "richmond-news-22231": {
+  "decision": "skip",
+  "reason": "triage: Routine tax credit notices, unclear action",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "st-louis-county-news-4378771": {
+  "decision": "skip",
+  "reason": "triage: Crash incident report",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "us-fr-2026-26136": {
+  "decision": "skip",
+  "reason": "triage: Offshore lease financial assurance, industry-facing",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "us-fr-2026-26197": {
+  "decision": "skip",
+  "reason": "triage: TSCA procedural rule, likely weakens evaluations",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "us-fr-2026-26206": {
+  "decision": "skip",
+  "reason": "triage: Market structure rule for trading, no direct worker effect",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "va-gov-1131577": {
+  "decision": "skip",
+  "reason": "triage: Holiday novelty release",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "va-gov-1131579": {
+  "decision": "skip",
+  "reason": "triage: Holiday video message",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "va-gov-1131585": {
+  "decision": "skip",
+  "reason": "triage: Policy plan announcement, no enacted action",
+  "impact": 1,
+  "date": "2026-12-24"
+ },
+ "ga-eo-2026-12-24-01": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration, no summary, no direct benefit shown",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "ny-gov-governor-hochul-signs-nations-strongest-data-center-protections-law": {
+  "decision": "drafted",
+  "reason": "The law is signed as Chapter 595 of 2026. It makes large data centers carry their own grid costs in a separate utility rate class so other customers' charges don't rise, requires local hearings and community benefit funding, and applies prevailing wage to their construction. The costs fall on large tech developers, not working households.",
+  "file": "src/content/entries/state/ny-data-centers-pay-own-grid-costs.md",
+  "impact": 3,
+  "date": "2026-12-25"
+ },
+ "nyc-rule-dot-proposed-rule-dining-out-nyc-rule-amendments": {
+  "decision": "skip",
+  "reason": "triage: Outdoor dining program administration; benefits mostly restaurants",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "richmond-news-22246": {
+  "decision": "skip",
+  "reason": "triage: Payment register data posting, routine",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "richmond-news-22251": {
+  "decision": "skip",
+  "reason": "triage: Billing correction notice, routine administrative",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "union-county-news-126527": {
+  "decision": "skip",
+  "reason": "triage: Event announcement for senior resource kiosks",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "minneapolis-lims-2026-00942-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: Budget and levy adoption, vague; no specific action shown, net-impact unclear",
+  "impact": 2,
+  "date": "2026-12-25"
+ },
+ "minneapolis-lims-2026-01409-2026-12-15": {
+  "decision": "skip",
+  "reason": "triage: Directive for staffing study; procedural",
+  "impact": 1,
+  "date": "2026-12-25"
+ },
+ "nj-eo-057-37": {
+  "decision": "skip",
+  "reason": "triage: Ends an emergency declaration; procedural, no tangible benefit",
+  "impact": 1,
+  "date": "2026-12-26"
  }
 }

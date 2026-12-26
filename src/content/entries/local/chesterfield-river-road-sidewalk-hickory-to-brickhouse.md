@@ -54,9 +54,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-14
-  verdict: corrected
-  notes: Confirmed the contract award, project scope, unanimous vote, and Oct. 27 construction update. Added the Board chair before the collective body to meet the site’s credit standard.
+    date: 2026-12-26
+  verdict: pass
+  notes: Confirmed the contract award, scope, figures, 5–0 vote, chair credit, and construction schedule. No later cancellation, funding cut, or other status change was found through Dec. 26, 2026.
 source_key: chesterfield-council-2026-15-b-7
 ---
 

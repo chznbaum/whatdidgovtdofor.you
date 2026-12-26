@@ -62,6 +62,8 @@ votes:
         vote: yes
       - official: cynthia-newbille
         vote: yes
+      - official: katherine-jordan
+        vote: absent
     source: https://webapi.legistar.com/v1/richmondva/eventitems/240471/votes
 sources:
   - title: ORD. 2025-141, accept $1,385,900 from VDOT for the Complete Streets project
@@ -109,9 +111,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
+    date: 2026-12-26
   verdict: pass
-  notes: Confirmed the ordinance, VDOT allocations, project scope, credits and 8–0 council vote. No later official source confirms completion or cancellation through Dec. 22, 2026, so the supported status remains phasing-in.
+  notes: Confirmed the funding, scope, ordinance dates and patrons, CTB approval, council roll call, and latest documented construction status. No later official source confirmed completion or a rollback.
 source_key: richmond-ord-2025-141
 ---
 
