@@ -217575,5 +217575,11 @@
   "reason": "triage: Directive for staffing study; procedural",
   "impact": 1,
   "date": "2026-12-25"
+ },
+ "nj-eo-057-37": {
+  "decision": "skip",
+  "reason": "triage: Ends an emergency declaration; procedural, no tangible benefit",
+  "impact": 1,
+  "date": "2026-12-26"
  }
 }

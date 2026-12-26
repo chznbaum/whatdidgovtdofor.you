@@ -111,9 +111,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-25
-  verdict: corrected
-  notes: Confirmed the funding, scope, ordinance dates, patrons, CTB action, construction evidence, and current status. Added the council member whom the official minutes identify as absent from the 8–0 vote.
+    date: 2026-12-26
+  verdict: pass
+  notes: Confirmed the funding, scope, ordinance dates and patrons, CTB approval, council roll call, and latest documented construction status. No later official source confirmed completion or a rollback.
 source_key: richmond-ord-2025-141
 ---
 
