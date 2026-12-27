@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-26
+    date: 2026-12-27
   verdict: pass
-  notes: Confirmed the loan terms, affordability restrictions, unanimous approval, Alan Clendenin’s chair role, financing mismatch, and latest available project status through Dec. 26, 2026.
+  notes: Confirmed the loan terms, affordability restrictions, unanimous consent vote, credit order, and Alan Clendenin’s chair role. The latest records found still describe the project as proposed, with no later cancellation or construction start.
 source_key: tampa-council-2654-resolution-2026-504
 ---
 

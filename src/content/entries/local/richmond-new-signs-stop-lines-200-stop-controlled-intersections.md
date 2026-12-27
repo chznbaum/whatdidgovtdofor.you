@@ -84,9 +84,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-26
+    date: 2026-12-27
   verdict: pass
-  notes: Confirmed the ordinance, project scope, funding split, credited roles, and fall 2026 rollout. Current budget records still show the project funded, with no cancellation or withdrawal found.
+  notes: Confirmed the ordinance, project scope, $3.534 million allocation, funding mix, credited roles, and phased rollout. No cancellation, withdrawal, or material overstatement found.
 source_key: richmond-ord-2024-290
 ---
 

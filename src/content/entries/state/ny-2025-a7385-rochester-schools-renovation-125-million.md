@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-26
+    date: 2026-12-27
   verdict: pass
-  notes: Confirmed the figures, enactment, credits, and 141–3 and 54–5 votes against the official legislative records. The six-school project remained in design through late 2026; searches through December 26 found no repeal, block, cancellation, or funding withdrawal.
+  notes: Confirmed the enactment, figures, sponsors, votes, six-school scope, project details, and current status against the official bill record, district materials, and WXXI reporting. No repeal, block, cancellation, or funding withdrawal was found through December 27, 2026.
 source_key: ny-2025-a7385
 ---
 

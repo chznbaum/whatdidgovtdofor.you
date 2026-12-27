@@ -1,6 +1,6 @@
 ---
 title: A sidewalk with four crosswalks is coming to Chesterfield's River Road
-dek: In May 2026, Chesterfield's Board of Supervisors awarded a $2.56 million contract to build about 1,730 feet of sidewalk along River Road between Hickory Road and Brickhouse Drive, with four crosswalks.
+dek: In May 2026, Chesterfield's Board of Supervisors authorized the procurement director to award a $2.56 million contract to build about 1,730 feet of sidewalk along River Road between Hickory Road and Brickhouse Drive, with four crosswalks.
 level: local
 jurisdiction: chesterfield
 action:
@@ -54,9 +54,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-26
-  verdict: pass
-  notes: Confirmed the contract award, scope, figures, 5–0 vote, chair credit, and construction schedule. No later cancellation, funding cut, or other status change was found through Dec. 26, 2026.
+    date: 2026-12-27
+  verdict: corrected
+  notes: Confirmed the project scope, figures, 5–0 vote, chair credit, party, and current schedule. The [county project page](https://www.chesterfield.gov/m/newsflash/Home/Detail/4442) remains unchanged through Dec. 27, 2026.
 source_key: chesterfield-council-2026-15-b-7
 ---
 
@@ -64,4 +64,4 @@ Chesterfield County is building a new sidewalk on River Road, on the south side 
 
 The work goes beyond pouring concrete. The project adds curb and gutter, improves drainage, rebuilds driveway entrances, and repaves and re-marks the road. It also takes out an old asbestos-cement water line and adjusts the water main and service lines. Nobody has to apply. Once it's finished, the sidewalk is open to anyone.
 
-On May 27, 2026, the Board of Supervisors voted 5–0 to award a $2,564,589 construction contract to North Construction, Inc. The board also let the county's procurement director approve change orders up to the project's full budget. Supervisors Mark Miller, Kevin Carroll, Jim Ingle, Jessica Schneider and LeQuan Hylton all voted yes. The county's latest update, dated October 27, said the contractor was expected to start in early November 2026 and finish by August 2027.
+On May 27, 2026, the Board of Supervisors voted 5–0 to authorize the county's procurement director to award a $2,564,589 construction contract to North Construction, Inc. The board also let the procurement director approve change orders up to the project's full budget. Supervisors Mark Miller, Kevin Carroll, Jim Ingle, Jessica Schneider and LeQuan Hylton all voted yes. The county's latest update, dated October 27, said the contractor was expected to start in early November 2026 and finish by August 2027.
