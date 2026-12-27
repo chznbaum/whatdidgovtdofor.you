@@ -21,9 +21,9 @@ impact:
     label: Georgians newly diagnosed with HIV in 2024
 status:
   state: phasing-in
-  as_of: 2026-10-14
-  note: The law took effect July 1, 2026, but pharmacists cannot use this authority until they complete training approved by the Georgia State Board of Pharmacy. On Aug. 19, the board paused further PrEP work while seeking clarification from the Department of Public Health; its Oct. 14 agenda still listed HIV PEP therapy as work in progress.
-  source: https://gbp.georgia.gov/document/agenda/october-14-2026-pharmacy-board-meeting/download
+  as_of: 2026-12-23
+  note: The law took effect July 1, 2026, but pharmacists cannot use this authority until they complete training approved by the Georgia State Board of Pharmacy. The board paused further PrEP work in August while seeking clarification from the Department of Public Health; its Dec. 30 agenda, published Dec. 23, still listed HIV PEP therapy as work in progress.
+  source: https://gbp.georgia.gov/document/agenda/december-30-2026-pharmacy-board-meeting-websitepdf/download
 credit:
   - official: chuck-hufstetler
     role: sponsored
@@ -101,10 +101,10 @@ sources:
     publisher: Georgia State Board of Pharmacy
     url: https://gbp.georgia.gov/document/minutes/august-19-2026-pharmacy-board-meeting-open-session-minutes/download
     date: 2026-08-19
-  - title: October 14, 2026 Pharmacy Board Meeting Agenda
+  - title: December 30, 2026 Pharmacy Board Meeting Agenda
     publisher: Georgia State Board of Pharmacy
-    url: https://gbp.georgia.gov/document/agenda/october-14-2026-pharmacy-board-meeting/download
-    date: 2026-10-14
+    url: https://gbp.georgia.gov/document/agenda/december-30-2026-pharmacy-board-meeting-websitepdf/download
+    date: 2026-12-30
 featured: false
 verification:
   writer:
@@ -114,9 +114,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
-  verdict: pass
-  notes: Confirmed the enacted text, dates, impact figures, credited roles, and all three vote totals. The Pharmacy Board’s latest posted minutes still show implementation in progress.
+    date: 2026-12-23
+  verdict: corrected
+  notes: Confirmed the enacted text, dates, benefit limits, credited roles, and all three vote totals. Updated the implementation status using the Pharmacy Board agenda published today.
 source_key: ga-20252026-sb195
 ---
 

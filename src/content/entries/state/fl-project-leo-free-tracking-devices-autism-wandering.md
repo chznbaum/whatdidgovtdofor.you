@@ -102,9 +102,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
+    date: 2026-12-27
   verdict: pass
-  notes: Confirmed the enacted law, funding, eligibility, sponsor credits, parties, dates, and both unanimous roll calls. The statute remains in force, and no later rollback or rollout report was found through Dec. 22, 2026.
+  notes: Confirmed the enacted law, funding, eligibility and distribution rules, sponsors, signing date, unanimous roll calls, and current statute. No repeal, expiration, court block, funding cut, or later rollout report was found through Dec. 27, 2026.
 source_key: fl-2026-172
 ---
 

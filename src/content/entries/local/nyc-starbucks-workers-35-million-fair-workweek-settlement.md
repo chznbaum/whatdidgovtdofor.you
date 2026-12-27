@@ -21,7 +21,7 @@ impact:
 status:
   state: phasing-in
   as_of: 2026-06-08
-  note: Workers reported receiving initial checks in February 2026 and delayed checks as late as June 8. No later official record confirms that every payment is complete.
+  note: Workers reported receiving initial checks in February 2026 and a delayed reissued check on June 8 after a 14-week wait. No later official record confirms that every payment is complete.
   source: https://www.reddit.com/r/starbucksbaristas/comments/1sxfwqx/any_nyc_former_employees_having_trouble_getting/
 credit:
   - official: vilda-vera-mayuga
@@ -55,9 +55,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
+    date: 2026-12-27
   verdict: pass
-  notes: Confirmed the settlement terms, eligibility, figures, action date, credits, and payment rollout. No later official completion notice, rollback, or legal challenge was found.
+  notes: Confirmed the consent order, eligibility, figures, investigation findings, credits, payment rollout, and current status. No later official record confirms that every payment was completed.
 source_key: nyc-mayor-2025-12-mayor-adams-dcwp-announce-38-million-settlement-with-starbucks
 ---
 

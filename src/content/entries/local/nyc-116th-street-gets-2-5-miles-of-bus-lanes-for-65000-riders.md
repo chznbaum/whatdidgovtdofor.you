@@ -1,40 +1,39 @@
 ---
-title: Harlem's 116th Street is getting 2.5 miles of bus lanes for 65,000 riders
-dek: Since Aug. 31, 2026, NYC has been building 2.5 miles of bus lanes on 116th Street from Morningside to Pleasant Avenue, with signals that let buses go first. Its 10 routes carry 65,000+ riders a day, and buses on some stretches crawl below 4 mph.
+title: Harlem's 116th Street has 2.7 miles of bus lanes for 70,000+ daily riders
+dek: NYC completed 2.7 miles of bus lanes on 116th Street on Dec. 2, 2026. Ten routes serving more than 70,000 riders a day now use curbside and offset lanes, with signals that let buses move first at intersections.
 level: local
 jurisdiction: nyc
 action:
   type: program
   name: 116th Street Bus and Pedestrian Priority Project
   date: 2026-08-31
+  effective: 2026-12-02
 topics:
   - transit
   - safety
-who_benefits: More than 65,000 people who ride the M116, M3, M7, M102 and six Bronx express bus routes on 116th Street each day, plus people who walk and bike there.
+who_benefits: More than 70,000 people who ride the M116, M3, M7, M102 and six Bronx express bus routes on 116th Street each day, plus people who walk and bike there.
 impact:
-  - figure: 2.5 miles
-    label: new bus lanes on 116th Street
-  - figure: 65,000+
+  - figure: 2.7 miles
+    label: new bus lanes across the 116th Street corridor
+  - figure: 70,000+
     label: daily bus riders on the corridor's 10 routes
   - figure: under 4 mph
-    label: how slowly buses move on some stretches today
+    label: how slowly buses moved on some stretches before the redesign
 status:
-  state: phasing-in
-  as_of: 2026-10-27
-  note: Streetsblog described the redesign as under construction on Oct. 27, 2026; no completion report could be found through Nov. 25. State Sen. Cordell Cleare's S10717, introduced Oct. 7 and still in Senate Rules as of Nov. 25, would bar bus-lane and bus-operation photo enforcement on 116th Street but would not remove the lanes.
-  by:
-    - cordell-cleare
-  source: https://nyc.streetsblog.org/2026/10/27/tuesdays-headlines-justice-for-scofflaw-drivers-edition
+  state: delivered
+  as_of: 2026-12-26
+  note: NYC announced the redesign complete and the bus lanes fully operational on Dec. 2, 2026. Three midblock crosswalks, on-street bike parking and granite blocks are expected in 2027.
+  source: https://www.nyc.gov/mayors-office/news/2026/12/no-more-buses-at-a-walking-pace--mayor-mamdani-delivers-faster-s
 credit:
   - official: zohran-mamdani
     role: championed
-    note: Included 116th Street among 50 priority corridors in the joint city-state fast-buses plan and broke ground on the project
+    note: Revived the delayed project, included it among 50 priority corridors in the joint city-state fast-buses plan, and broke ground on it
   - official: mike-flynn
-    role: led
-    note: Commissioner of the Department of Transportation, which is building the redesign
+    role: implemented
+    note: Commissioner of the Department of Transportation when it built and completed the redesign
   - official: ydanis-rodriguez
     role: proposed
-    note: Led the Department of Transportation when it designed the project and took it to community boards in 2025
+    note: Commissioner when the Department of Transportation developed the design and presented it to community boards in 2025
   - official: nyc-dot
     role: implemented
 sources:
@@ -54,14 +53,14 @@ sources:
     publisher: amNY
     url: https://www.amny.com/nyc-transit/construction-manhattan-116th-street-bus-lanes/
     date: 2026-08-31
-  - title: "Tuesday's Headlines: Justice For Scofflaw Drivers Edition"
+  - title: "No More Buses at a Walking Pace: Mayor Mamdani Delivers Faster Service on 116th Street"
+    publisher: NYC Mayor's Office
+    url: https://www.nyc.gov/mayors-office/news/2026/12/no-more-buses-at-a-walking-pace--mayor-mamdani-delivers-faster-s
+    date: 2026-12-02
+  - title: "Cool Machine: Mayor Mamdani Completes Crosstown Bus Lane Project In Harlem"
     publisher: Streetsblog New York City
-    url: https://nyc.streetsblog.org/2026/10/27/tuesdays-headlines-justice-for-scofflaw-drivers-edition
-    date: 2026-10-27
-  - title: S10717, 2025–2026 session
-    publisher: New York State Senate
-    url: https://www.nysenate.gov/legislation/bills/2025/S10717
-    date: 2026-10-07
+    url: https://nyc.streetsblog.org/2026/12/02/cool-machine-mayor-mamdani-116th-street-harlem-done
+    date: 2026-12-02
 featured: false
 verification:
   writer:
@@ -71,14 +70,14 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-25
+    date: 2026-12-26
   verdict: corrected
-  notes: Confirmed the project scope, routes, figures, construction start, design details, and officials’ roles. Updated the latest confirmed construction status, disclosed a pending bill targeting camera enforcement, and corrected the fast-buses plan’s attribution.
+  notes: Confirmed the bus lanes are fully operational and updated the entry to NYC’s Dec. 2 completion figures. Distinguished the completed redesign from the crosswalks and bike parking still planned for 2027.
 source_key: nyc-mayor-2026-08-fast-buses-mayor-mamdani-breaks-ground-on-116th-street-overhaul
 ---
 
-If you ride a bus across Harlem on 116th Street, the trip should get faster. The city is building 2.5 miles of bus lanes along the street between Morningside and Pleasant avenues, a mix of lanes along the curb and lanes set off from it. Between Fifth and Pleasant avenues, red-painted lanes will run both ways 24 hours a day. New "queue jump" signals give buses a green light before other traffic. Today, buses on parts of the street move at under 4 miles an hour, nearly walking speed and about half the citywide average.
+If you ride a bus across Harlem on 116th Street, the trip now has dedicated space through the corridor. The city completed 2.7 miles of curbside and offset bus lanes on Dec. 2, 2026. Between Fifth and Pleasant avenues, red-painted lanes run both ways 24 hours a day. New queue-jump signals give buses a green light before other traffic. Before the redesign, buses on some stretches moved at under 4 miles an hour, nearly walking speed.
 
-You don't have to do anything to benefit. The changes help riders on 10 routes, including the M116, M3, M7 and M102 and six Bronx express buses, more than 65,000 people a day. The street links to the 2, 3, 6, B and C trains. The work also adds three midblock crosswalks, new traffic signals, pedestrian islands, a speed hump, and protected bike lanes on Pleasant Avenue from 116th to 120th Street.
+You do not have to apply or sign up. The changes serve more than 70,000 daily riders on 10 routes: the M116, M3, M7, M102 and six Bronx express buses. The corridor connects to the 2, 3, 6, B and C trains. The completed work also includes seven pedestrian islands, a new traffic signal, a speed hump and protected bike lanes on Pleasant Avenue from 116th to 120th Street. Three midblock crosswalks, on-street bike parking and granite blocks are due in 2027.
 
-The Department of Transportation designed the project under Commissioner Ydanis Rodriguez and showed it to community boards in 2025. Mayor Zohran Mamdani's administration included 116th Street among 50 priority corridors in a joint city-state fast-buses plan. His administration, with Transportation Commissioner Mike Flynn, broke ground on Aug. 31, 2026, and expected the work to last through the fall.
+The Department of Transportation identified 116th Street for bus improvements in 2021 and developed the design under Commissioner Ydanis Rodriguez, presenting it to community boards in 2025. Mayor Zohran Mamdani revived the delayed project, included it among 50 corridors in a joint city-state fast-buses plan, and broke ground with Transportation Commissioner Mike Flynn on Aug. 31, 2026. The bus lanes were fully operational by Dec. 2.

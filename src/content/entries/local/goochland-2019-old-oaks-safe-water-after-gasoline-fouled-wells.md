@@ -20,7 +20,7 @@ impact:
     label: Old Oaks wells confirmed contaminated with gasoline, with 18 more at risk
 status:
   state: delivered
-  as_of: 2026-10-14
+  as_of: 2026-12-26
   note: Completed in fiscal year 2020 and conveyed to Aqua Virginia in February 2020. EPA's 2026 third-quarter data, released Oct. 14, 2026, still lists Crozier as active.
   source: https://echo.epa.gov/detailed-facility-report?fid=VA4075100&sys=SDWIS
 credit:
@@ -65,9 +65,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-22
+    date: 2026-12-26
   verdict: corrected
-  notes: Confirmed the contract, funding, contamination figures, completion, transfer, credit, party, and 5–0 result. Removed individual vote attributions that the official record does not name.
+  notes: Confirmed the project, funding, completion, credit, and current water-system status. Removed an unsupported member-by-member roll call and refreshed the status check date.
 source_key: goochland-council-iqm2-1227-3063
 ---
 

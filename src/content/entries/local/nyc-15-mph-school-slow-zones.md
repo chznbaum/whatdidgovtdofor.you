@@ -21,9 +21,9 @@ impact:
     label: school locations set to get 15 mph limits by the end of 2029
 status:
   state: phasing-in
-  as_of: 2026-10-27
-  note: At an Oct. 27 City Council hearing, NYC DOT said it had completed more than 200 school slow zones and still expected about 800 new zones by the end of 2026. The administration plans to reach all 2,300 eligible school locations by the end of 2029. No later count was found.
-  source: https://nyc.legistar.com/LegislationDetail.aspx?G=2fd004f1-d85b-4588-a648-0a736c77d6e3&GUID=7EAE992D-1FE1-45E7-BCC3-371F405563B6&ID=8256075&Options=&Search=
+  as_of: 2026-12-26
+  note: NYC DOT's Dec. 1 Streets Plan says it installed hundreds of 15 mph School Slow Zones in 2026 and repeats the commitment to reach every eligible school location. At the Oct. 27 City Council hearing, DOT gave the latest numerical count found—more than 200—and said it still expected roughly 800 by the end of 2026.
+  source: https://www.nyc.gov/html/dot/downloads/pdf/nyc-streets-plan.pdf
 credit:
   - official: zohran-mamdani
     role: proposed
@@ -52,6 +52,10 @@ sources:
     publisher: New York City Council
     url: https://nyc.legistar.com/LegislationDetail.aspx?G=2fd004f1-d85b-4588-a648-0a736c77d6e3&GUID=7EAE992D-1FE1-45E7-BCC3-371F405563B6&ID=8256075&Options=&Search=
     date: 2026-10-27
+  - title: 2027–2031 NYC Streets Plan
+    publisher: New York City Department of Transportation
+    url: https://www.nyc.gov/html/dot/downloads/pdf/nyc-streets-plan.pdf
+    date: 2026-12-01
 verification:
   writer:
     model: claude-opus-5-5
@@ -60,9 +64,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-23
+    date: 2026-12-26
   verdict: corrected
-  notes: Confirmed the rollout numbers and updated the status with the Oct. 27 City Council hearing. Corrected the entry’s claim that Sammy’s Law created NYC’s authority to establish 15 mph school zones and limited credit to the officials responsible for this rollout.
+  notes: Confirmed the rollout, authority, figures, credit, and continuing implementation. Updated the status with NYC DOT’s newer December 2026 Streets Plan.
 source_key: nyc-mayor-2026-09-mayor-mamdani-puts-kids-first-with-hundreds-of-new-15-mph-slow-z
 ---
 
