@@ -75,9 +75,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-27
+    date: 2026-12-28
   verdict: pass
-  notes: Confirmed the $344,988 grant, June 2 approval and 5-0 vote, program mechanics, credits, and continued operation. No later cancellation, expiration, funding cut, or court block was found through Dec. 27, 2026.
+  notes: Confirmed the $344,988 grant, June 2 approval, program mechanics, credits and five-member vote against the [city meeting record](https://fortlauderdale.legistar.com/MeetingDetail.aspx?GUID=1949DFD9-F9EA-4F80-923D-60BBFDC305ED&ID=1339140&Options=info%7C&Search=). Later reporting confirms the programs remained operational, and no subsequent cancellation, expiration, funding cut or court block was found.
 source_key: fort-lauderdale-26-0084
 ---
 

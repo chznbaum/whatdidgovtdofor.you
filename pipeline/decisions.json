@@ -217581,5 +217581,23 @@
   "reason": "triage: Ends an emergency declaration; procedural, no tangible benefit",
   "impact": 1,
   "date": "2026-12-26"
+ },
+ "chesterfield-news-7736": {
+  "decision": "skip",
+  "reason": "triage: Sewage discharge incident notice, not an enacted action",
+  "impact": 1,
+  "date": "2026-12-28"
+ },
+ "nj-eo-057-38": {
+  "decision": "skip",
+  "reason": "triage: Storm emergency declaration, no lasting tangible benefit",
+  "impact": 1,
+  "date": "2026-12-28"
+ },
+ "nj-gov-20261227a": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration announcement for a storm, not a lasting benefit",
+  "impact": 1,
+  "date": "2026-12-28"
  }
 }
