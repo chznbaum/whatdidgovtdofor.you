@@ -217599,5 +217599,363 @@
   "reason": "triage: Emergency declaration announcement for a storm, not a lasting benefit",
   "impact": 1,
   "date": "2026-12-28"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026": {
+  "decision": "skip",
+  "reason": "split into 23 approved actions",
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026": {
+  "decision": "skip",
+  "reason": "split into 28 approved actions",
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-062": {
+  "decision": "skip",
+  "reason": "The minutes confirm Ordinance 26-062 passed on Nov. 17, 2026, but I couldn't open a source showing what the ADU rules actually allow (the ordinance text, staff report and coverage were unreadable or blocked), so I can't tell whether it opens up new housing or only adds restrictions, or name a credited official.",
+  "impact": 3,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-063": {
+  "decision": "promising",
+  "reason": "triage: Enacted code standards allowing tiny houses; cheaper housing option",
+  "impact": 2,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-064": {
+  "decision": "skip",
+  "reason": "triage: Police promotion rule, internal government procedure",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-064-7": {
+  "decision": "skip",
+  "reason": "triage: Police promotion rules, internal procedure",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-406-26": {
+  "decision": "skip",
+  "reason": "triage: City travel policy, government internal",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-406-26-9": {
+  "decision": "skip",
+  "reason": "triage: City travel policy, government internal",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-407-26": {
+  "decision": "skip",
+  "reason": "triage: Bank contract, administrative",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-408-26": {
+  "decision": "promising",
+  "reason": "triage: Funded construction contract for a public trail segment",
+  "impact": 2,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-409-26": {
+  "decision": "skip",
+  "reason": "triage: Equipment purchase, routine administrative",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-410-26": {
+  "decision": "skip",
+  "reason": "triage: Prison commissary contract extension, routine",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-411-26": {
+  "decision": "skip",
+  "reason": "triage: Garage equipment purchase, routine",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-412-26": {
+  "decision": "skip",
+  "reason": "triage: Truck repair payment, routine",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-413-26": {
+  "decision": "skip",
+  "reason": "triage: HVAC maintenance contract, routine",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-414-26": {
+  "decision": "skip",
+  "reason": "triage: Software purchase, government internal",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-415-26": {
+  "decision": "skip",
+  "reason": "triage: Pest control contract, routine",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-416-26": {
+  "decision": "skip",
+  "reason": "triage: Negotiation only, venue management, no enacted benefit",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-417-26": {
+  "decision": "skip",
+  "reason": "triage: Vehicle purchase for officials",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-resolution-420-26": {
+  "decision": "skip",
+  "reason": "triage: Excusing a councilor, procedural",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "camden-county-news-camden-county-office-of-emergency-management-issues-code-blue-34": {
+  "decision": "skip",
+  "reason": "triage: weather advisory, not enacted action",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "nj-eo-057-39": {
+  "decision": "skip",
+  "reason": "triage: ends emergency declaration; procedural",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "norfolk-news-10709": {
+  "decision": "skip",
+  "reason": "triage: event announcement",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "richmond-news-22256": {
+  "decision": "skip",
+  "reason": "triage: weather alert notice",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "richmond-news-22276": {
+  "decision": "skip",
+  "reason": "triage: storm service update, routine",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "va-gov-1131678": {
+  "decision": "skip",
+  "reason": "triage: emergency declaration; no concrete benefit shown",
+  "impact": 2,
+  "date": "2026-12-29"
+ },
+ "camden-county-news-commissioners-celebrate-grand-opening-of-el-centro-early-learning-center": {
+  "decision": "skip",
+  "reason": "triage: ribbon-cutting event",
+  "impact": 2,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-approved-travel-for-councilor-barnes-to-accg-kick-off-core-s": {
+  "decision": "skip",
+  "reason": "triage: council travel; government itself",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-approved-travel-for-councilor-cook-to-accg-kick-off-core-sou": {
+  "decision": "skip",
+  "reason": "triage: council travel; government itself",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-422-26": {
+  "decision": "skip",
+  "reason": "triage: internal audit",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-423-26": {
+  "decision": "skip",
+  "reason": "triage: internal audit",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-424-26": {
+  "decision": "skip",
+  "reason": "triage: internal audit",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-425-26": {
+  "decision": "skip",
+  "reason": "triage: grant policy procedure",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-426-26": {
+  "decision": "skip",
+  "reason": "triage: banking procurement",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-427-26": {
+  "decision": "skip",
+  "reason": "triage: banking contract extension",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-428-26": {
+  "decision": "skip",
+  "reason": "triage: pickleball facility; duplicates similar entry, low impact",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-429-26": {
+  "decision": "skip",
+  "reason": "triage: office lease",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-430-26": {
+  "decision": "skip",
+  "reason": "triage: office lease for shelter org; minor",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-431-26": {
+  "decision": "skip",
+  "reason": "triage: surfing wave subsidy, not working-people benefit",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-433-26": {
+  "decision": "skip",
+  "reason": "triage: routine safety plan update",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-434-26": {
+  "decision": "skip",
+  "reason": "triage: donation acceptance, vague use",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-435-26": {
+  "decision": "skip",
+  "reason": "triage: false alarm billing contract",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-436-26": {
+  "decision": "skip",
+  "reason": "triage: surplus vehicles",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-437-26": {
+  "decision": "skip",
+  "reason": "triage: equipment purchase",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-438-26": {
+  "decision": "skip",
+  "reason": "triage: equipment purchase",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-439-26": {
+  "decision": "skip",
+  "reason": "triage: routine insurance payment for first responders; state mandated",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-440-26": {
+  "decision": "skip",
+  "reason": "triage: vehicle for mayor",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-441-26": {
+  "decision": "skip",
+  "reason": "triage: civic center elevators, minor",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-442-26": {
+  "decision": "skip",
+  "reason": "triage: fee study, procedural",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-443-26": {
+  "decision": "skip",
+  "reason": "triage: training contract",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-445-26": {
+  "decision": "skip",
+  "reason": "triage: excused absence",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-446-26": {
+  "decision": "skip",
+  "reason": "triage: excused absence",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-447-26": {
+  "decision": "skip",
+  "reason": "triage: claim settlement",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-448-26": {
+  "decision": "skip",
+  "reason": "triage: claim settlement",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-12-08-2026-resolution-449-26": {
+  "decision": "skip",
+  "reason": "triage: claim settlement",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-move-forward-with-a-j-mcclung-stadium-renovation-plus-concep": {
+  "decision": "skip",
+  "reason": "triage: stadium concept vote, not funded action",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-058": {
+  "decision": "skip",
+  "reason": "triage: single-parcel rezoning",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-059": {
+  "decision": "skip",
+  "reason": "triage: commercial rezoning",
+  "impact": 1,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-060": {
+  "decision": "skip",
+  "reason": "triage: rezoning to multifamily, no affordability shown",
+  "impact": 2,
+  "date": "2026-12-29"
+ },
+ "columbus-ga-council-cg-meeting-minutes-11-17-2026-ordinance-26-061": {
+  "decision": "skip",
+  "reason": "triage: mill redevelopment zoning, unclear benefit",
+  "impact": 1,
+  "date": "2026-12-29"
  }
 }
