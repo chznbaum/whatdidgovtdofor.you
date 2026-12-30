@@ -217957,5 +217957,336 @@
   "reason": "triage: mill redevelopment zoning, unclear benefit",
   "impact": 1,
   "date": "2026-12-29"
+ },
+ "minneapolis-lims-2026-01380-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: legal services contract amendment, procedural",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01381-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: architect contract for government building",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01382-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: roof repair of city facility, government itself",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01383-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: EV charger operations contract, minor",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01384-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: contract cost increase on existing project",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01385-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: special assessments charged to property owners",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01386-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: special assessments on owners, procedural",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01387-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: design designation and hearing setting, not yet enacted",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01388-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: routine bid acceptance for sewer rehab",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01389-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: routine utility service relocation contract",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01390-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: grant application only, not awarded",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01393-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: consulting training contract for government staff",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01394-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: legislative directive, intent only",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01400-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: directive on data review, procedural",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01406-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: directive for utilization report, no enacted benefit",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "chesterfield-news-7738": {
+  "decision": "skip",
+  "reason": "triage: Incident notice, no action",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "essex-county-news-18513": {
+  "decision": "skip",
+  "reason": "triage: Procurement notice",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "st-louis-county-news-fdl-10": {
+  "decision": "skip",
+  "reason": "triage: No content",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "union-county-news-126568": {
+  "decision": "skip",
+  "reason": "triage: Event announcement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "union-county-news-126571": {
+  "decision": "skip",
+  "reason": "triage: Event announcement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "union-county-news-126573": {
+  "decision": "skip",
+  "reason": "triage: Event announcement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "us-fr-2026-26468": {
+  "decision": "skip",
+  "reason": "triage: Joint employer rule likely narrows worker liability protections",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "us-fr-2026-26472": {
+  "decision": "skip",
+  "reason": "triage: Agency procedure for AbilityOne fees",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-00436-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Easements, procedural",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-00798-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Business licensing for bounty hunters, unclear worker benefit",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-00842-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Convention center contract increase",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-00943-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Deadline extension for relocation plan, redevelopment-related",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01141-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Cable franchise renaming, administrative",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01191-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Government procurement accountability",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01335-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Individual settlement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01336-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Individual settlement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01337-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Individual settlement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01338-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Street rename",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01341-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Agency data agreement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01342-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Zoning rules for data centers, unclear effect",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01344-2026-12-17": {
+  "decision": "drafted",
+  "reason": "The council and mayor approved $4.9 million more for Minneapolis's 24/7 unarmed mental health crisis teams. That keeps the service running through Oct. 31, 2027. The existing entry for this program covers an earlier extension that ran through 2026.",
+  "file": "src/content/entries/local/minneapolis-crisis-response-teams-through-oct-2027.md",
+  "impact": 3,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01345-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Agency cooperation agreement",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01346-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Traffic enforcement grant, small",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01354-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Government software contract",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01355-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Land use plan amendment",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01356-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Consulting contract, internal",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01357-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Maintenance bid",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01358-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Business facade grants, mainly benefits businesses",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01359-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Directive on convention center security",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01362-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Development rights, no built outcome",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01364-2026-12-17": {
+  "decision": "promising",
+  "reason": "triage: Farmers market modernization construction bid, modest local benefit",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01368-2026-12-17": {
+  "decision": "promising",
+  "reason": "triage: Funds community mental health services at South Minneapolis safety center",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01369-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Animal shelter grant",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01370-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Animal shelter grant",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01372-2026-12-17": {
+  "decision": "promising",
+  "reason": "triage: Repaving of Shingle Creek streets, minor",
+  "impact": 2,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01373-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Audit settlement paid to government",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01374-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Fitness center contract, internal",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01375-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Water main valve maintenance contract",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01376-2026-12-17": {
+  "decision": "skip",
+  "reason": "triage: Design contract increase, no construction",
+  "impact": 1,
+  "date": "2026-12-30"
+ },
+ "minneapolis-lims-2026-01377-2026-12-17": {
+  "decision": "promising",
+  "reason": "triage: Safety construction project at Bloomington/Minnehaha intersection",
+  "impact": 2,
+  "date": "2026-12-30"
  }
 }
