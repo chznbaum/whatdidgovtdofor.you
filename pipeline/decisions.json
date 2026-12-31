@@ -218288,5 +218288,53 @@
   "reason": "triage: Safety construction project at Bloomington/Minnehaha intersection",
   "impact": 2,
   "date": "2026-12-30"
+ },
+ "richmond-news-22321": {
+  "decision": "skip",
+  "reason": "triage: Boil water advisory notice, not an enacted action",
+  "impact": 1,
+  "date": "2026-12-31"
+ },
+ "essex-county-news-18520": {
+  "decision": "skip",
+  "reason": "triage: Zoo attendance record, event",
+  "impact": 1,
+  "date": "2026-12-31"
+ },
+ "essex-county-news-18523": {
+  "decision": "skip",
+  "reason": "triage: Zoo accreditation award",
+  "impact": 1,
+  "date": "2026-12-31"
+ },
+ "essex-county-news-18526": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-31"
+ },
+ "newport-news-news-01052027-1154": {
+  "decision": "skip",
+  "reason": "triage: Meeting notice",
+  "impact": 1,
+  "date": "2026-12-31"
+ },
+ "savannah-news-3449": {
+  "decision": "skip",
+  "reason": "triage: Event traffic and parking notice",
+  "impact": 1,
+  "date": "2026-12-31"
+ },
+ "va-gov-1131733": {
+  "decision": "skip",
+  "reason": "triage: Roundup of laws already covered, e.g. va-2026-hb1 minimum wage",
+  "impact": 3,
+  "date": "2026-12-31"
+ },
+ "va-gov-1131734": {
+  "decision": "skip",
+  "reason": "triage: Single winery investment announcement",
+  "impact": 1,
+  "date": "2026-12-31"
  }
 }
