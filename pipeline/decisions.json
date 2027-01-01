@@ -218336,5 +218336,47 @@
   "reason": "triage: Single winery investment announcement",
   "impact": 1,
   "date": "2026-12-31"
+ },
+ "richmond-news-department-public-utilities-current-bill-inserts": {
+  "decision": "skip",
+  "reason": "triage: Bill inserts listing; routine administrative, no enacted action",
+  "impact": 1,
+  "date": "2027-01-01"
+ },
+ "chesterfield-news-7751": {
+  "decision": "skip",
+  "reason": "triage: Advisory notice that water is safe; no action",
+  "impact": 1,
+  "date": "2027-01-01"
+ },
+ "essex-county-news-18529": {
+  "decision": "skip",
+  "reason": "triage: Deer management announcement; no direct working-people benefit",
+  "impact": 1,
+  "date": "2027-01-01"
+ },
+ "ga-eo-2026-12-31-01": {
+  "decision": "skip",
+  "reason": "triage: Emergency extension, no summary; no shown tangible effect",
+  "impact": 1,
+  "date": "2027-01-01"
+ },
+ "hampton-news-6113": {
+  "decision": "skip",
+  "reason": "triage: Notice of payment delay from cyberattack; not a win",
+  "impact": 1,
+  "date": "2027-01-01"
+ },
+ "henrico-news-183689": {
+  "decision": "skip",
+  "reason": "triage: Advisory that county water is safe; no action",
+  "impact": 1,
+  "date": "2027-01-01"
+ },
+ "va-gov-1131771": {
+  "decision": "skip",
+  "reason": "triage: Emergency declaration about cyber threats; mainly government systems",
+  "impact": 1,
+  "date": "2027-01-01"
  }
 }
