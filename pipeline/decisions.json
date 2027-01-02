@@ -218378,5 +218378,11 @@
   "reason": "triage: Emergency declaration about cyber threats; mainly government systems",
   "impact": 1,
   "date": "2027-01-01"
+ },
+ "ny-gov-governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect": {
+  "decision": "skip",
+  "reason": "triage: AI developer safety rules; no direct tangible effect on working people yet",
+  "impact": 2,
+  "date": "2027-01-02"
  }
 }
