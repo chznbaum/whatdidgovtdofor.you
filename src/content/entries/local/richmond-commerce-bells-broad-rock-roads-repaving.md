@@ -111,9 +111,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-12-27
+    date: 2026-12-28
   verdict: pass
-  notes: Confirmed the funding, four-road scope, credits, CTB approval, 8-0 council vote, and latest documented construction status. No later official source showed completion, cancellation, or a funding rollback.
+  notes: Confirmed the ordinance, funding arithmetic, four-project scope, credits, 8–0 vote, and construction status against the official council, CTB, VDOT and Richmond DPW records. No later source showed completion, cancellation or deallocation.
 source_key: richmond-ord-2025-141
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: New Jersey kids can get covered mental health care without a diagnosis
+title: New Jersey kids can get covered mental health care without a formal diagnosis
 dek: A 2026 law requires NJ FamilyCare, state-regulated insurers and public employee plans to cover preventive mental health care for at-risk children 18 and under without a formal diagnosis. Insured plans phase in at renewal; NJ FamilyCare implementation is still underway.
 level: state
 jurisdiction: nj
@@ -79,9 +79,9 @@ verification:
   verifier:
     model: gpt-5.6-sol
     via: codex-cli
-    date: 2026-11-14
+    date: 2026-12-28
   verdict: corrected
-  notes: Confirmed the law, sponsors, effective date, and both final votes, and found no repeal or court block. Corrected the rollout because New Jersey’s latest implementation update says NJ FamilyCare guidance was still being developed on October 29, 2026.
+  notes: Confirmed the law, sponsors, votes, effective date, bipartisan passage, and latest NJ FamilyCare implementation update, and found no later repeal or court block. Narrowed the headline to match the law’s requirement for an “at-risk diagnosis.”
 source_key: nj-pl2025-c369
 ---
 
